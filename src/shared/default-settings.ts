@@ -7,6 +7,12 @@ import { SYSTEM_LANGUAGE } from './i18n/languages'
 import { DEFAULT_KEYBOARD_SHORTCUTS } from './keyboard-shortcuts'
 import { DEFAULT_VOICE_SERVER } from './voice-server'
 
+/**
+ * Schema version of settings.json, bumped when a new release changes a default
+ * for existing users. Files written before the field existed count as version 0.
+ */
+export const CURRENT_SETTINGS_VERSION = 2
+
 export const GIT_COMMIT_MESSAGE_CONFIG = {
   maxMessageLength: 10_000,
   maxSuggestionLength: 120,
@@ -27,6 +33,7 @@ export const GIT_CONVEYOR_NOTICE_TIMEOUT_MS = {
  * and it applies everywhere.
  */
 export const DEFAULT_SETTINGS: AppSettings = {
+  settingsVersion: CURRENT_SETTINGS_VERSION,
   piExecutablePath: 'pi',
   piEngine: 'auto',
   defaultArgs: [],
@@ -54,7 +61,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   sidebarWidth: DEFAULT_SIDEBAR_WIDTH,
   openToHomeOnLaunch: true,
   runOnStartup: false,
-  minimizeToTrayOnClose: false,
+  minimizeToTrayOnClose: true,
   keepAwakeMode: DEFAULT_KEEP_AWAKE_MODE,
   hasSeenTrayHint: false,
   desktopNotifications: true,

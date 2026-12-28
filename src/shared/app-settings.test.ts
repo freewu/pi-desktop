@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { normalizeStoredSettings } from './app-settings'
-import { DEFAULT_SETTINGS } from './default-settings'
+import { CURRENT_SETTINGS_VERSION, DEFAULT_SETTINGS } from './default-settings'
 
 const LANGUAGES = ['en']
 
@@ -116,6 +116,18 @@ test('keep-awake mode defaults to off and keeps a known value', () => {
 test('normalizeStoredSettings resets an invalid keep-awake mode', () => {
   for (const keepAwakeMode of ['on', true, null, 3])
     assert.equal(normalizeStoredSettings({ keepAwakeMode }, LANGUAGES).keepAwakeMode, DEFAULT_SETTINGS.keepAwakeMode)
+})
+
+test('minimize to tray on close defaults on and migrates old settings files', () => {
+  assert.equal(DEFAULT_SETTINGS.minimizeToTrayOnClose, true)
+  const migrated = normalizeStoredSettings({ minimizeToTrayOnClose: false }, LANGUAGES)
+  assert.equal(migrated.minimizeToTrayOnClose, true)
+  assert.equal(migrated.settingsVersion, CURRENT_SETTINGS_VERSION)
+  const explicitOff = normalizeStoredSettings(
+    { settingsVersion: CURRENT_SETTINGS_VERSION, minimizeToTrayOnClose: false },
+    LANGUAGES,
+  )
+  assert.equal(explicitOff.minimizeToTrayOnClose, false)
 })
 
 test('preferredEditor defaults to null and drops unknown ids', () => {

@@ -7,7 +7,7 @@ import type { AppSettings } from '../../shared/ipc-contracts'
 import { IPC_CHANNELS } from '../../shared/ipc-contracts'
 import { QUICK_CHAT_CHANNELS } from '../../shared/quick-chat'
 import { getQuickChatWindow, openQuickChatWindow } from '../quick-chat-window'
-import { DEFAULT_SETTINGS } from '../../shared/default-settings'
+import { CURRENT_SETTINGS_VERSION, DEFAULT_SETTINGS } from '../../shared/default-settings'
 import { shortcutAccelerator, shortcutProblem } from '../../shared/keyboard-shortcuts'
 import { availableLanguages } from '../../shared/i18n'
 import { normalizeStoredSettings } from '../../shared/app-settings'
@@ -117,7 +117,20 @@ async function mergeIntoSettingsFile(settings: Partial<AppSettings>): Promise<vo
     // A file that exists but cannot be read is refused: writing over it would
     // replace every setting the user has with the defaults.
     const existing = await readStoredSettings(settingsPath)
-    const merged = { ...DEFAULT_SETTINGS, ...existing, ...settings }
+    const existingVersion = typeof existing?.settingsVersion === 'number' && Number.isFinite(existing.settingsVersion)
+      ? existing.settingsVersion
+      : 0
+    const merged = {
+      ...DEFAULT_SETTINGS,
+      ...existing,
+      ...settings,
+      settingsVersion: CURRENT_SETTINGS_VERSION,
+    }
+    // An old file has the previous close-to-tray default baked in; migrate it
+    // unless this save is the user explicitly changing that setting.
+    if (existingVersion < CURRENT_SETTINGS_VERSION && !('minimizeToTrayOnClose' in settings)) {
+      merged.minimizeToTrayOnClose = true
+    }
     await writeJsonFileAtomic(settingsPath, merged)
     const normalized = normalizeStoredSettings(merged, availableLanguages(isPseudoLanguageEnabled()))
     for (const listener of settingsSavedListeners) listener(normalized)

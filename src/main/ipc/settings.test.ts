@@ -71,6 +71,20 @@ test('concurrent saves keep every change and leave no temp files', async () => {
   assert.deepEqual(await readdir(dir), [SETTINGS_FILE_NAME])
 })
 
+test('an old settings file gets the close-to-tray default once, then honors an opt-out', async () => {
+  const dir = await freshDataDir()
+  const settingsPath = join(dir, SETTINGS_FILE_NAME)
+  await writeFile(settingsPath, JSON.stringify({ minimizeToTrayOnClose: false }), 'utf-8')
+
+  assert.equal((await settingsModule.loadAppSettings(noWorkspaces)).minimizeToTrayOnClose, true)
+
+  await settingsModule.saveAppSettings({ hasSeenTrayHint: true })
+  assert.equal((await settingsModule.loadAppSettings(noWorkspaces)).minimizeToTrayOnClose, true)
+
+  await settingsModule.saveAppSettings({ minimizeToTrayOnClose: false })
+  assert.equal((await settingsModule.loadAppSettings(noWorkspaces)).minimizeToTrayOnClose, false)
+})
+
 test('a load started after a save sees that save', async () => {
   await freshDataDir()
 

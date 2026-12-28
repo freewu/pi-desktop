@@ -1502,6 +1502,8 @@ export interface AgentDetectionOptions {
 }
 
 export interface AppSettings {
+  /** settings.json schema version; files without it predate version 1. */
+  settingsVersion: number
   shortcuts: import('./keyboard-shortcuts').KeyboardShortcuts
   piExecutablePath: string
   /** Explicit engine identity; auto preserves legacy Pi/OMP detection. */

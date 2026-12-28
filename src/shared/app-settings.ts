@@ -1,5 +1,5 @@
 import type { AgentEngine, AppSettings } from './ipc-contracts'
-import { DEFAULT_SETTINGS } from './default-settings'
+import { CURRENT_SETTINGS_VERSION, DEFAULT_SETTINGS } from './default-settings'
 import { normalizeLanguageSetting } from './i18n/resolve'
 import { isPermissionMode } from './permission-mode'
 import { getVoiceModel, type VoicePrecision } from './voice-models'
@@ -30,6 +30,15 @@ function isVoicePrecision(value: unknown): value is VoicePrecision {
  */
 export function normalizeStoredSettings(stored: Record<string, unknown>, languages: readonly string[]): AppSettings {
   const merged: AppSettings = { ...DEFAULT_SETTINGS, ...stored }
+  const storedVersion = typeof stored.settingsVersion === 'number' && Number.isFinite(stored.settingsVersion)
+    ? stored.settingsVersion
+    : 0
+  if (storedVersion < CURRENT_SETTINGS_VERSION) {
+    // Version 1 defaulted minimizeToTrayOnClose to false; closing the window
+    // now minimizes to the tray unless the user turns the setting off again.
+    merged.minimizeToTrayOnClose = true
+    merged.settingsVersion = CURRENT_SETTINGS_VERSION
+  }
   if (!isEngineSetting(merged.piEngine)) merged.piEngine = DEFAULT_SETTINGS.piEngine
   if (!isPermissionMode(merged.permissionMode)) merged.permissionMode = DEFAULT_SETTINGS.permissionMode
   if (!isChatWidth(merged.chatWidth)) merged.chatWidth = DEFAULT_SETTINGS.chatWidth
