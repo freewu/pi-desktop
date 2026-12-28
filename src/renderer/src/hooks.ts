@@ -31,6 +31,10 @@ export function usePiEvents(): void {
     const unsubscribeActivity = window.piDesktop.onWorkspaceActivity(handleWorkspaceActivity)
     const unsubscribeUnread = window.piDesktop.onUnreadSessions(handleUnreadSessions)
     const unsubscribeSessionRuntime = window.piDesktop.onSessionRuntime(handleSessionRuntime)
+    // A setting changed by the tray menu or another app window (language, theme).
+    const unsubscribeSettings = window.piDesktop.onSettingsChanged(() => {
+      void useAppStore.getState().loadSettings()
+    })
     const unsubscribeRuntimeState = window.piDesktop.onRuntimeState(({ runtimeId }) => {
       // A model/thinking switch made in another window (e.g. secondary view) changed
       // engine state for that runtime. Re-read get_state so the model button
@@ -118,6 +122,7 @@ export function usePiEvents(): void {
       unsubscribeActivity()
       unsubscribeUnread()
       unsubscribeSessionRuntime()
+      unsubscribeSettings()
       unsubscribeRuntimeState()
       unsubscribeActivate()
     }

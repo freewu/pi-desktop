@@ -7,7 +7,7 @@ import { registerPiHandlers } from './ipc/pi-handlers'
 import { registerTerminalHandlers } from './ipc/terminal-handlers'
 import { registerSessionHandlers } from './ipc/session-handlers'
 import { registerModelHandlers } from './ipc/model-handlers'
-import { registerSettingsHandlers } from './ipc/settings'
+import { broadcastSettingsChanged, registerSettingsHandlers } from './ipc/settings'
 import { registerKeepAwakeHandlers } from './ipc/keep-awake-handlers'
 import { registerPermissionRulesHandlers } from './ipc/permission-rules-handlers'
 import { registerThemeHandlers } from './ipc/theme-handlers'
@@ -36,10 +36,10 @@ import { registerSubagentHandlers } from './ipc/subagent-handlers'
 import { requestWorkspaceActivation, wireWorkspaceActivity, type WindowControls } from './ipc/workspace-activity-wiring'
 import { wireSessionUnread } from './ipc/session-unread-wiring'
 import type { WorkspaceTerminals } from './workspace-terminals'
-import type { WorkspaceActivationIntent } from '../shared/ipc-contracts'
+import type { AppSettings, WorkspaceActivationIntent } from '../shared/ipc-contracts'
 import { createQuickChatHandlers } from './ipc/quick-chat-handlers'
 
-export { loadAppSettings, saveAppSettings } from './ipc/settings'
+export { broadcastSettingsChanged, loadAppSettings, saveAppSettings } from './ipc/settings'
 
 /**
  * Registers all IPC handlers that the renderer can invoke.
@@ -52,6 +52,7 @@ export { loadAppSettings, saveAppSettings } from './ipc/settings'
 export interface IpcRegistration {
   terminals: WorkspaceTerminals
   requestWorkspaceActivation(intent: WorkspaceActivationIntent): void
+  broadcastSettings(settings: AppSettings): void
 }
 
 export function registerIpcHandlers(
@@ -134,5 +135,6 @@ export function registerIpcHandlers(
   return {
     terminals: ctx.terminalService,
     requestWorkspaceActivation: (intent) => requestWorkspaceActivation(ctx, windowControls, intent),
+    broadcastSettings: (settings) => broadcastSettingsChanged(ctx, settings),
   }
 }

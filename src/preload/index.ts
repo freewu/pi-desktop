@@ -522,6 +522,7 @@ interface PiDesktopAPI {
   onPendingPrompts(callback: (counts: PendingPromptCounts) => void): () => void
   onWorkspaceActivity(callback: (map: WorkspaceActivityMap) => void): () => void
   onUnreadSessions(callback: (map: UnreadSessionsMap) => void): () => void
+  onSettingsChanged(callback: (settings: AppSettings) => void): () => void
   onKeepAwakeStatus(callback: (status: KeepAwakeStatus) => void): () => void
   onSessionRuntime(callback: (runtime: SessionRuntimeInfo) => void): () => void
   onRuntimeState(callback: (payload: { runtimeId: string }) => void): () => void
@@ -909,6 +910,14 @@ const api: PiDesktopAPI = {
     ipcRenderer.on(IPC_CHANNELS.EVENT_UNREAD_SESSIONS, handler)
     return () => {
       ipcRenderer.removeListener(IPC_CHANNELS.EVENT_UNREAD_SESSIONS, handler)
+    }
+  },
+
+  onSettingsChanged: (callback) => {
+    const handler = (_event: Electron.IpcRendererEvent, settings: AppSettings) => callback(settings)
+    ipcRenderer.on(IPC_CHANNELS.EVENT_SETTINGS_CHANGED, handler)
+    return () => {
+      ipcRenderer.removeListener(IPC_CHANNELS.EVENT_SETTINGS_CHANGED, handler)
     }
   },
 

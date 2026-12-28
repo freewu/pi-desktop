@@ -79,6 +79,7 @@ src/
 │   ├── repo-set-draft.ts         # Repo set editing: unique names; the first repository is the main one
 │   ├── subagent-task.ts          # Subagent rows for the Subagents panel, rail badge and composer strip: parsers and reducers
 │   ├── extension-status.ts       # Extension statuses (ctx.ui.setStatus) of one runtime: apply one setStatus request; tell a statuses-only snapshot change apart
+│   ├── tray-preferences.ts       # Tray language list and theme-to-appearance mapping
 │   ├── untrusted-data.ts         # Wrap file/agent text as a labeled untrusted-data block
 │   ├── agent-engine-label.ts     # Display names for the Pi/OMP engines (every surface reads this one map)
 │   ├── product-name.ts           # "Pi Desktop" display name (a named constant, never a translation key)
@@ -205,6 +206,7 @@ src/
 │   ├── global-dictation-shortcut.ts # System-wide dictation key (Electron globalShortcut), toggles the composer mic
 │   ├── workflow-monitor.ts       # ~/.pi/workflows run and project discovery
 │   ├── tray-manager.ts           # System-tray lifecycle (minimize to tray on close)
+│   ├── tray-menu.ts              # Tray context-menu template: language and appearance submenus
 │   ├── tray-decision.ts          # Pure tray-availability decision
 │   ├── dbus-probe.ts             # Session-bus probes shared by tray and keep-awake
 │   ├── keep-awake.ts             # Sleep-block layer: Electron power-save blocker
@@ -572,7 +574,7 @@ Click the status icon in the sidebar header to see:
 - UI font (a font list; empty uses the bundled defaults) and independent UI / Terminal / Code Editor font size sliders
 - Chat width: Normal (readable middle column) or Full width (messages and composer fill the chat area)
 - Show thinking blocks, auto-scroll
-- Run on startup, Minimize to tray on close (Windows/Linux), Resume last session, desktop notifications
+- Run on startup, Minimize to tray on close (Windows/Linux; the tray menu switches interface language and dark/light appearance), Resume last session, desktop notifications
 - Keyboard shortcuts (see Keyboard shortcuts above)
 - Custom theme editor: create, edit, import/export, install from URL, browse the community gallery (theme files live in the GUI data dir `themes/`)
 - Voice dictation: where speech becomes text (`voiceTranscriber`, `local` by default, or `server`). Local: speech model, precision, and device; models download into `<GUI data dir>/speech-models/`. Server: `voiceServer` (`baseUrl`, `model`, `language`, `prompt`; empty language and prompt are not sent). The main process makes the call, since the renderer CSP allows no network: each segment the dictation hook cuts goes as 16 kHz mono 16-bit WAV in a multipart `POST {baseUrl}/audio/transcriptions`, one at a time, with `VOICE_SERVER_TIMEOUT_MS`, and the answer is `{ text }`. An optional API key goes in `<GUI data dir>/voice-server-api-key` and is sent as a Bearer token; it is read again on each request, so another program may write it (and `settings.json`) while the app runs

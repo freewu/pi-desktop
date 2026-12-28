@@ -2261,6 +2261,10 @@
     }
   },
   "tray": {
+    "appearance": "Görünüm",
+    "appearanceDark": "Koyu",
+    "appearanceLight": "Açık",
+    "language": "Dil",
     "show": "Pi Desktop'ı göster",
     "stillRunningBody": "Pencere sistem tepsisine gizlendi. Yeniden açmak için tepsi simgesine tıklayın ya da çıkmak için Çık'ı kullanın.",
     "stillRunningTitle": "Pi Desktop hâlâ çalışıyor",

@@ -2261,6 +2261,10 @@
     }
   },
   "tray": {
+    "appearance": "Appearance",
+    "appearanceDark": "Dark",
+    "appearanceLight": "Light",
+    "language": "Language",
     "show": "Show Pi Desktop",
     "stillRunningBody": "The window was hidden to the system tray. Click the tray icon to reopen it, or use Quit to exit.",
     "stillRunningTitle": "Pi Desktop is still running",

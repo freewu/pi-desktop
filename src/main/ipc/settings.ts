@@ -38,6 +38,15 @@ export function getSettingsPath(): string {
 // time makes each save merge onto the file the previous save wrote.
 const runSettingsFileTask = createSerialQueue()
 
+type SettingsSavedListener = (settings: AppSettings) => void
+const settingsSavedListeners = new Set<SettingsSavedListener>()
+
+/** Subscribe to every successful save of settings.json (e.g. the tray menu's check marks). */
+export function onSettingsSaved(listener: SettingsSavedListener): () => void {
+  settingsSavedListeners.add(listener)
+  return () => { settingsSavedListeners.delete(listener) }
+}
+
 /** Told when settings.json exists but cannot be read; see onUnreadableSettings. */
 export type UnreadableSettingsListener = (settingsPath: string) => void
 
@@ -108,7 +117,10 @@ async function mergeIntoSettingsFile(settings: Partial<AppSettings>): Promise<vo
     // A file that exists but cannot be read is refused: writing over it would
     // replace every setting the user has with the defaults.
     const existing = await readStoredSettings(settingsPath)
-    await writeJsonFileAtomic(settingsPath, { ...DEFAULT_SETTINGS, ...existing, ...settings })
+    const merged = { ...DEFAULT_SETTINGS, ...existing, ...settings }
+    await writeJsonFileAtomic(settingsPath, merged)
+    const normalized = normalizeStoredSettings(merged, availableLanguages(isPseudoLanguageEnabled()))
+    for (const listener of settingsSavedListeners) listener(normalized)
   } catch (err) {
     // Still propagate to the caller (the Settings panel surfaces it); the log
     // keeps a trace for diagnostics in packaged builds.
@@ -119,6 +131,18 @@ async function mergeIntoSettingsFile(settings: Partial<AppSettings>): Promise<vo
 
 export function saveAppSettings(settings: Partial<AppSettings>): Promise<void> {
   return runSettingsFileTask(() => mergeIntoSettingsFile(settings))
+}
+
+/**
+ * Tell every app window (main and Quick Chat) that settings changed, so a
+ * preference changed from the tray icon or another surface takes effect live.
+ */
+export function broadcastSettingsChanged(ctx: Pick<IpcContext, 'broadcast'>, updated: AppSettings): void {
+  ctx.broadcast(IPC_CHANNELS.EVENT_SETTINGS_CHANGED, updated)
+  const quickChatWindow = getQuickChatWindow()
+  if (quickChatWindow && !quickChatWindow.isDestroyed()) {
+    quickChatWindow.webContents.send(QUICK_CHAT_CHANNELS.update, { type: 'settings', settings: updated })
+  }
 }
 
 /**
@@ -185,10 +209,7 @@ export function registerSettingsHandlers(ctx: IpcContext): void {
       globalDictationShortcut.apply(updated.shortcuts.globalDictation)
       quickChatShortcut.apply(updated.shortcuts.quickChat)
     }
-    const quickChatWindow = getQuickChatWindow()
-    if (quickChatWindow && !quickChatWindow.isDestroyed()) {
-      quickChatWindow.webContents.send(QUICK_CHAT_CHANNELS.update, { type: 'settings', settings: updated })
-    }
+    broadcastSettingsChanged(ctx, updated)
     return updated
   })
 

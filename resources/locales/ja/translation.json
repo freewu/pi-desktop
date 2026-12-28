@@ -1,0 +1,2358 @@
+{
+  "activity": {
+    "completed": "バックグラウンドで完了しました",
+    "completedInAnotherWorkspace": "別のワークスペースでバックグラウンド完了しました",
+    "failed": "エラーで停止しました",
+    "failedInAnotherWorkspace": "別のワークスペースでエラーにより停止しました",
+    "working": "Pi が作業中です",
+    "workingInAnotherWorkspace": "Pi が別のワークスペースで作業中です"
+  },
+  "app": {
+    "crashScreen": {
+      "copyDetails": "詳細をコピー",
+      "message": "{{product}} でエラーが発生し、このウィンドウの描画が停止しました。セッションは引き続き実行中です。続行するには再読み込みしてください。",
+      "reload": "再読み込み",
+      "title": "問題が発生しました"
+    },
+    "dropFolder": {
+      "description": "そのフォルダをワークスペースとして開きます (必要に応じて作成します)",
+      "title": "フォルダをドロップしてプロジェクトとして開く"
+    },
+    "errorBoundary": {
+      "fallback": "コンテンツの表示に失敗しました"
+    },
+    "quit": "Pi Desktop を終了",
+    "resizeHandle": {
+      "title": "ドラッグしてサイズ変更"
+    },
+    "updateBanner": {
+      "available": "Pi Desktop <strong>v{{latestVersion}}</strong> が利用可能です — 現在は v{{currentVersion}} です。",
+      "dismissAriaLabel": "更新通知を閉じる",
+      "downloadButton": "ダウンロード"
+    }
+  },
+  "browserPane": {
+    "addressLabel": "アドレス",
+    "addressPlaceholder": "Web アドレスまたは localhost:port を入力",
+    "back": "戻る",
+    "close": "ブラウザを閉じる",
+    "downloadRefused": "ブラウザペインではダウンロードが無効になっています。ダウンロードするには、既定のブラウザでページを開いてください。",
+    "emptyHint": "Web アドレスを入力してここでページを開きます。「選択」は何も送信せず、要素をメッセージに追加します。",
+    "forward": "進む",
+    "invalidAddress": "ここでは http および https のページのみ開けます。",
+    "loadFailed": "{{url}} を読み込めませんでした。",
+    "openExternal": "既定のブラウザで開く",
+    "pick": "要素を選択",
+    "pickImageTooLarge": "要素のスクリーンショットが大きすぎて添付できません。テキストは追加されました。",
+    "reload": "再読み込み",
+    "stopPicking": "選択を停止 (Esc)"
+  },
+  "chat": {
+    "activity": {
+      "stalled": "{{silent}} の間、モデルからの応答がありません。プロバイダーが遅い可能性があります。",
+      "stop": "停止",
+      "working": "作業中…",
+      "workingFor": "作業中 · {{elapsed}}"
+    },
+    "attach": {
+      "allFilesFilter": "すべてのファイル",
+      "attachFailed": "ファイルを添付できませんでした",
+      "dropHint": "ファイルをドロップして添付",
+      "imagesFilter": "画像",
+      "onlyImagesPasted": "コンポーザーには画像のみ貼り付けできます",
+      "pasteFailed": "画像を貼り付けできませんでした",
+      "readImageFailed": "画像データを読み取れませんでした",
+      "reading": "添付を追加中…",
+      "unknownMimeType": "不明",
+      "unsupportedImageType": "サポートされていない画像タイプ ({{mimeType}}) です。PNG、JPEG、GIF、または WebP を使用してください。"
+    },
+    "closeFileTree": "ファイルツリーを閉じる",
+    "commandPopup": {
+      "selectHint": "↑↓ 移動 · Enter/Tab 選択 · Esc 閉じる"
+    },
+    "composer": {
+      "placeholderIdle": "{{agent}} に何でも質問 — / でコマンド",
+      "placeholderNotRunning": "{{agent}} エージェントは実行されていません...",
+      "placeholderQueue": "メッセージをキューに入力 — Ctrl+Enter ですぐに送信"
+    },
+    "continueTurn": {
+      "hint": "停止したターンを続ける (または . か c を入力)",
+      "label": "続ける"
+    },
+    "council": {
+      "planWithCouncil": "Council で計画",
+      "startEngineFirst": "Council で計画する前に Pi/OMP を開始してください"
+    },
+    "emptyState": {
+      "chooseProject": "プロジェクトを選択 — {{agent}} は送信時に開始されます。",
+      "pickProject": "プロジェクトを選び、してほしいことを説明してください。",
+      "startFailed": "{{agent}} を開始できませんでした。設定を確認してください。",
+      "starting": "{{agent}} エージェントを開始中…",
+      "title": "{{agent}} に何をしてもらいますか?",
+      "waitingOnEngine": "{{agent}} は起動しました — エンジンの読み込み完了を待っています。ローカルモデルは時間がかかることがあります…"
+    },
+    "extensionUi": {
+      "editFallbackTitle": "編集",
+      "hideForNowWithShortcut": "今は非表示 ({{shortcut}})",
+      "inputFallbackTitle": "入力",
+      "notificationFallback": "通知",
+      "selectFallbackTitle": "選択",
+      "showWithShortcut": "表示 ({{shortcut}})",
+      "waitingForAnswer": "Pi が回答を待っています"
+    },
+    "insertNote": {
+      "ariaLabel": "ノートを挿入",
+      "titleWithShortcut": "ノートを挿入 (Ctrl+Shift+P)"
+    },
+    "loadingSession": "セッションを読み込み中…",
+    "mentionPopup": {
+      "insertHint": "↑↓ 移動 · Enter/Tab パスを挿入 · Esc 閉じる"
+    },
+    "message": {
+      "branchFromHere": "ここから分岐",
+      "editAndResend": "編集して再送信",
+      "stopped": "停止しました"
+    },
+    "nextSteps": {
+      "title": "おすすめの次のステップ"
+    },
+    "permissionModeRestart": {
+      "idle": "{{agent}} はまだ古い権限モードで実行されています。{{mode}} を使用するには再起動してください。",
+      "restart": "{{agent}} を再起動",
+      "working": "{{agent}} はまだ作業中です。再起動するまで古い権限モードのままです。作業が完了したら再起動して {{mode}} を使用してください。"
+    },
+    "projectPicker": {
+      "noProject": "プロジェクトなし",
+      "noProjectHomeDirectory": "プロジェクトなし — ホームディレクトリ",
+      "openFolder": "フォルダを開く…",
+      "yourHomeDirectory": "ホームディレクトリ"
+    },
+    "reattached": {
+      "responseWillAppear": "応答は完了するとすぐにここに表示されます。",
+      "stillWorking": "{{agent}} はこのセッションでまだ作業中です。"
+    },
+    "scrollToBottom": "最下部へスクロール",
+    "search": {
+      "closeWithShortcut": "閉じる (Esc)",
+      "nextMatch": "次の一致 (Enter)",
+      "placeholder": "ページ内を検索",
+      "previousMatch": "前の一致 (Shift+Enter)"
+    },
+    "searchWorkspace": {
+      "ariaLabel": "ワークスペースを検索",
+      "titleWithShortcut": "ワークスペースを検索 (Ctrl+Shift+F)"
+    },
+    "sendButton": {
+      "ariaLabel": "メッセージを送信",
+      "titleWithShortcut": "送信 (Enter)"
+    },
+    "sendQueue": {
+      "count_other": "{{count}} 件をキュー",
+      "edit": "編集",
+      "files_other": "{{count}} ファイル",
+      "held": "一時停止中です。次のメッセージまたは「今すぐ送信」で再開します",
+      "heldOffScreen": "離席中に一時停止しました。「今すぐ送信」を押して送信してください",
+      "next": "エージェントの完了時に送信",
+      "sendNow": "今すぐ送信",
+      "sendNowHint": "このメッセージを実行中のターンに今すぐ送信",
+      "title": "キューのメッセージ"
+    },
+    "startingAgent": "エージェントを開始中…",
+    "stopButton": {
+      "ariaLabel": "生成を停止",
+      "title": "停止",
+      "titleWithShortcut": "停止 (Esc)"
+    },
+    "subagentPanel": {
+      "back": "一覧に戻る",
+      "close": "閉じる",
+      "empty": "このチャットにはまだサブエージェントがありません。",
+      "finalOutput": "最終出力",
+      "finished": "完了",
+      "liveViewUnavailable": "この実行のライブビューは利用できません。",
+      "loading": "読み込み中…",
+      "progressOnly": "この実行が完了すると、完全なトランスクリプトが表示されます。",
+      "refreshFailed": "更新できませんでした。",
+      "running": "実行中",
+      "status": {
+        "done": "完了",
+        "failed": "失敗",
+        "running": "実行中",
+        "stopped": "停止"
+      },
+      "title": "サブエージェント",
+      "transcriptUnavailable": "トランスクリプトは利用できません。"
+    },
+    "subagentProgress": {
+      "done_other": "{{count}} サブエージェント完了",
+      "finishedWithFailures_other": "{{count}} サブエージェント完了、{{failed}} 失敗",
+      "openPanel": "サブエージェントパネルを開く",
+      "running_other": "{{count}} サブエージェント実行中"
+    },
+    "svgBlock": {
+      "renderedSvgAlt": "描画された SVG",
+      "renderSvg": "SVG を描画",
+      "viewSource": "ソースを表示"
+    },
+    "toolbar": {
+      "browser": "ブラウザ",
+      "diffViewer": "差分ビューアー",
+      "fileTree": "ファイルツリー",
+      "reviewPanel": "レビューパネル",
+      "subagents": "サブエージェント",
+      "subagentsRunning_other": "サブエージェント、{{count}} 実行中",
+      "terminal": "ターミナル"
+    },
+    "toolCall": {
+      "status": {
+        "done": "完了",
+        "error": "エラー",
+        "running": "実行中"
+      }
+    },
+    "voice": {
+      "errorTitle": "音声ディクテーションに失敗しました: {{error}}",
+      "needsGpu": "このモデルバージョンにはグラフィックスカード (GPU) が必要ですが、見つかりませんでした。CPU 版を入手するには「設定」>「音声」で CPU を選択してください。",
+      "setUpTitle": "設定で音声ディクテーションをセットアップ",
+      "startTitle": "音声ディクテーションを開始",
+      "stopTitle": "停止してテキストを挿入",
+      "transcribing": "音声を文字起こし中"
+    },
+    "waitingForResponse": "応答を待っています..."
+  },
+  "commandGroups": {
+    "commands": "コマンド",
+    "extensions": "拡張機能",
+    "other": "その他",
+    "prompts": "プロンプト"
+  },
+  "commands": {
+    "addRepo": {
+      "description": "このリンクされたタスクにリポジトリを追加"
+    },
+    "clone": {
+      "description": "現在のブランチを新しいセッションにクローン"
+    },
+    "compact": {
+      "description": "会話を圧縮してコンテキストを解放します"
+    },
+    "fork": {
+      "description": "メッセージから分岐するためにブランチを開きます"
+    },
+    "linkedTask": {
+      "description": "リポジトリセットをまたいでリンクされたタスクを開始します"
+    },
+    "model": {
+      "description": "モデルを選択します"
+    },
+    "new": {
+      "description": "新しいセッションを開始します"
+    },
+    "newRepoSet": {
+      "description": "リポジトリセットを作成します: リンクされたタスク用のリポジトリグループ"
+    },
+    "resume": {
+      "description": "セッション一覧を開きます"
+    },
+    "settings": {
+      "description": "設定を開きます"
+    },
+    "task": {
+      "description": "新しい {{agent}} セッションでタスクを起動します"
+    }
+  },
+  "commandSources": {
+    "builtin": "組み込み",
+    "extension": "拡張機能",
+    "prompt": "プロンプト",
+    "skill": "スキル"
+  },
+  "common": {
+    "attachFile": "ファイルを添付",
+    "cancel": "キャンセル",
+    "changedFilesHeading": "変更されたファイル",
+    "close": "閉じる",
+    "collapse": "折りたたむ",
+    "confirm": "確認",
+    "copied": "コピーしました",
+    "copy": "コピー",
+    "cut": "切り取り",
+    "delete": "削除",
+    "dismiss": "閉じる",
+    "export": "エクスポート",
+    "global": "グローバル",
+    "import": "インポート",
+    "install": "インストール",
+    "installed": "インストール済み",
+    "loading": "読み込み中…",
+    "moreCount_other": "+{{count}} 件",
+    "newSession": "新しいセッション",
+    "no": "いいえ",
+    "noWorkingTreeChanges": "作業ツリーの変更はありません。",
+    "paste": "貼り付け",
+    "project": "プロジェクト",
+    "refresh": "更新",
+    "remove": "削除",
+    "retry": "再試行",
+    "save": "保存",
+    "selectAll": "すべて選択",
+    "send": "送信",
+    "settings": "設定",
+    "showSidebar": "サイドバーを表示",
+    "skills": "スキル",
+    "submit": "送信",
+    "thinking": "思考中",
+    "workflowRuns": "ワークフロー実行",
+    "yes": "はい"
+  },
+  "composer": {
+    "permissionMenu": {
+      "title": "権限"
+    }
+  },
+  "contextMenu": {
+    "addMessageToNotes": "メッセージをノートに追加",
+    "addSelectionToNotes": "選択範囲をノートに追加",
+    "archive": "アーカイブ",
+    "copyAbsolutePath": "絶対パスをコピー",
+    "copyAllVisibleText": "表示されているすべてのテキストをコピー",
+    "copyCodeBlock": "コードブロックをコピー",
+    "copyLink": "リンクをコピー",
+    "copyMessage": "メッセージをコピー",
+    "copyPath": "パスをコピー",
+    "copySelection": "選択範囲をコピー",
+    "deleteSessionConfirmMessage": "セッション「{{name}}」を削除しますか？\n\n.jsonl セッションファイルはシステムのごみ箱に移動されるため、復元できます。ごみ箱が利用できない場合、ファイルは完全に削除されます。",
+    "deleteSessionConfirmTitle": "セッションを削除",
+    "deleteSessionLabel": "削除…",
+    "openLink": "リンクを開く",
+    "openSession": "セッションを開く",
+    "pin": "ピン留め",
+    "rename": "名前を変更…",
+    "searchSelection": "選択範囲を検索",
+    "shortcuts": {
+      "copy": "Ctrl+C",
+      "copyCodeBlock": "Ctrl+Shift+C",
+      "cut": "Ctrl+X",
+      "paste": "Ctrl+V",
+      "selectAll": "Ctrl+A"
+    },
+    "unarchive": "アーカイブを解除",
+    "unpin": "ピン留めを解除",
+    "workflowRuns": "ワークフロー実行"
+  },
+  "conveyor": {
+    "branches": {
+      "agentWorking": "ブランチを切り替える前に、このワークスペース内のすべてのエージェントが完了するまで待ってください。",
+      "createBranch": "ブランチを作成",
+      "description": "変更を強制したりスタッシュしたりせずに、プロジェクトのローカルブランチを切り替えます",
+      "label": "プロジェクトのブランチ",
+      "nameRequired": "新しいブランチの名前を入力してください。",
+      "newBranchHint": "{{branch}} から開始します。未コミットの変更は新しいブランチに移動します。",
+      "newBranchOption": "新しいブランチ…",
+      "newBranchPlaceholder": "feature/my-change",
+      "newBranchTitle": "新しいブランチ",
+      "saveEditor": "ブランチを切り替える前に、エディターの変更を保存または元に戻してください。"
+    },
+    "branchStatusClean": "{{branch}}",
+    "branchStatusDirty_other": "{{branch}} · {{count}} 件変更",
+    "commit": "コミット",
+    "commitAndPush": "コミット + プッシュ",
+    "commitAndPushTitle": "変更をコミットし、ブランチを一度にプッシュします",
+    "commitButtonTitle": "ステージされた変更またはこのワークスペースの変更をコミットします",
+    "createPrButton": "PR を作成",
+    "detachedBranch": "デタッチ",
+    "dialog": {
+      "baseBranchLabel": "ベースブランチ",
+      "baseBranchPlaceholder": "空欄の場合はリポジトリのデフォルト",
+      "closeAriaLabel": "ダイアログを閉じる",
+      "commitMessageLabel": "コミットメッセージ",
+      "commitTitle": "変更をコミット",
+      "descriptionLabel": "説明",
+      "newFilesLabel": "新しいファイル: 含めるファイルを選択してください",
+      "newFilesLeftOut_other": "{{count}} 件の新しいファイルはコミットされません。",
+      "prTitle": "プルリクエストを作成",
+      "titleLabel": "タイトル"
+    },
+    "draft": {
+      "engineUnavailable": "エージェントの実行ファイルを利用できません。エージェント設定を確認するか、メッセージを手動で入力してください。",
+      "failed": "メッセージを生成できませんでした。もう一度「提案」を試すか、ご自身で入力してください。",
+      "generating": "英語のコミットメッセージを生成中…",
+      "suggest": "メッセージを提案",
+      "suggestTitle": "選択した変更をセッションモデルに送信し、コミットメッセージを提案します",
+      "timedOut": "メッセージの生成がタイムアウトしました。もう一度「提案」を試すか、ご自身で入力してください。"
+    },
+    "errors": {
+      "branchRequired": "プルリクエストを作成するには、名前付きブランチが必要です。",
+      "chooseNewFiles": "コミットする新しいファイルを少なくとも 1 つ選択してください。",
+      "commitBeforePr": "プルリクエストを作成する前に変更をコミットしてください。",
+      "commitBeforePush": "プッシュする前に作業ツリーをコミットしてください。",
+      "commitMessageRequired": "コミットメッセージは必須です。",
+      "committedPushFailed": "コミット {{sha}} はローカルに保存されましたが、プッシュは完了しませんでした: {{detail}}",
+      "operationInProgress": "別の Git 操作が進行中です。完了するまで待ってください。",
+      "prBaseMissing": "リモートにはまだベースブランチがありません。先にベースブランチをプッシュするか、git remote set-head origin --auto を実行してください。",
+      "prNeedsGitHub": "プルリクエストには GitHub のリモートが必要です。このブランチは GitHub 上にないリモートにプッシュします。",
+      "prNothingToMerge": "このブランチには {{base}} にないコミットがないため、マージするものはありません。",
+      "prOnBaseBranch": "現在ベースブランチ {{base}} にいます。プルリクエストを作成するには別のブランチに切り替えてください。",
+      "prTitleRequired": "プルリクエストのタイトルは必須です。",
+      "pushBeforePr": "プルリクエストを作成する前にブランチをプッシュしてください。",
+      "workspaceChanged": "アクティブなワークスペースが変更されました。Git 操作は停止されました。"
+    },
+    "feedback": {
+      "branchPushed": "ブランチをプッシュしました。",
+      "committed": "{{sha}} をコミットしました。",
+      "committedAndPushed": "{{sha}} をコミットし、ブランチをプッシュしました。",
+      "openLinkTitle": "ブラウザで開く",
+      "prCreated": "プルリクエストを作成しました。",
+      "pushedCommits_other": "{{count}} 件のコミットをプッシュしました。"
+    },
+    "openPrButtonLabel": "PR #{{number}} を開く",
+    "openPrButtonTitle": "このブランチのプルリクエスト #{{number}} を GitHub で開く",
+    "openRepositoryTitle": "リポジトリを GitHub で開く",
+    "prButtonLabel": "PR",
+    "prButtonTitle": "GitHub CLI でプルリクエストを作成します",
+    "push": "プッシュ",
+    "pushButtonTitle": "確認後に現在のブランチをプッシュします",
+    "pushConfirm": {
+      "branchNameFallback": "現在のブランチ",
+      "currentBranchFallback": "現在のブランチ",
+      "message": "{{branch}} を {{target}} にプッシュしますか？",
+      "remoteFallback": "リモート",
+      "title": "ブランチをプッシュしますか？"
+    }
+  },
+  "council": {
+    "consensusPlan": {
+      "heading": "合意プラン",
+      "implementButton": "これを実装",
+      "reviseButton": "修正",
+      "reviseInputPlaceholder": "プランの変更をリクエスト…"
+    },
+    "header": "Council プランニング — {{phase}}",
+    "phase": {
+      "awaitingApproval": "承認待ち",
+      "consulting": "協議中",
+      "detecting": "検出中",
+      "merging": "統合中",
+      "refused": "拒否"
+    },
+    "status": {
+      "contributed": "提出済み",
+      "errored": "エラー",
+      "merging": "統合中…",
+      "readyForReview": "レビュー準備完了",
+      "streaming": "ストリーミング中…",
+      "timedOut": "タイムアウト",
+      "working": "作業中…"
+    }
+  },
+  "crashRecovery": {
+    "detail": "理由: {{reason}}",
+    "message": "{{product}} のウィンドウが再読み込み直後に再び停止しました。",
+    "title": "ウィンドウが停止しました"
+  },
+  "customModels": {
+    "addModelButton": "モデルを追加",
+    "addProviderButton": "プロバイダーを追加",
+    "apiKeyPlaceholder": "apiKey — リテラル、$ENV_VAR、または !shell-command",
+    "baseUrlPlaceholder": "baseUrl",
+    "capabilityHint": "注意：インポートしたモデルは機能フラグが未設定のまま読み込まれる場合があります。モデルが思考に対応している場合は<reasoning>reasoning</reasoning>を、画像を受け付ける場合は<vision>vision</vision>をオンにしてください。反映するには{{engine}}を再起動してください。",
+    "contextWindowLabel": "ctx",
+    "defaultFileName": "モデルファイル",
+    "description": "<code>{{path}}</code>のカスタムプロバイダーとモデル。{{engine}}の再起動時に適用されます。",
+    "errors": {
+      "duplicateKeys": "プロバイダーキーは一意である必要があります",
+      "emptyKey": "すべてのプロバイダーには空でないキーが必要です",
+      "saveFailed": "保存に失敗しました"
+    },
+    "loadError": {
+      "message": "{{fileName}}を安全に読み込めなかったため、上書きを避けるために編集は無効になっています。"
+    },
+    "maxTokensLabel": "max",
+    "modelIdPlaceholder": "モデルID（必須）",
+    "modelNamePlaceholder": "名前",
+    "providerKeyPlaceholder": "プロバイダーキー（例：ollama）",
+    "reasoningLabel": "推論",
+    "removeModelTitle": "モデルを削除",
+    "removeProviderTitle": "プロバイダーを削除",
+    "saveButton": "{{fileName}}を保存",
+    "savedRestartButton": "保存済み — {{engine}}を再起動して適用",
+    "supportsReasoningEffortLabel": "推論の強度に対応",
+    "visionLabel": "ビジョン"
+  },
+  "diagnostics": {
+    "exportLogs": "ログをエクスポート",
+    "exportLogsFailed": "ログをエクスポートできませんでした: {{error}}",
+    "exportLogsSaved": "ログを{{path}}に保存しました",
+    "fields": {
+      "appVersion": "アプリバージョン",
+      "binaryFound": "バイナリが見つかりました",
+      "chromium": "Chromium",
+      "electron": "Electron",
+      "engineVersion": "{{agent}}バージョン",
+      "gitFailed": "実行されませんでした: {{detail}}",
+      "gitNotFound": "見つかりません",
+      "gitVersion": "Gitバージョン",
+      "globalRules": "グローバルルール",
+      "globalRulesInvalid": "無効なファイル: {{error}}",
+      "guiDataDir": "GUIデータディレクトリ",
+      "mode": "モード",
+      "needsShell": "シェルが必要",
+      "node": "Node",
+      "nodeBinary": "Nodeバイナリ",
+      "pathEntriesSearched": "検索したPATHエントリ",
+      "platform": "プラットフォーム",
+      "rejectedOverride": "設定されたパスは無視されました（存在しません）: {{path}}",
+      "resolutionSource": "解決ソース",
+      "script": "スクリプト",
+      "sessionsRoot": "セッションルート",
+      "settingsFile": "設定ファイル",
+      "unknownError": "不明なエラー",
+      "unknownVersion": "不明",
+      "workspaceRules": "ワークスペースルール",
+      "workspaceRulesNone": "なし",
+      "workspaceRulesPresent": "あり",
+      "workspaceRulesPresentWithAllowRules": "あり、許可ルールを含む",
+      "workspaceTrust": "ワークスペースの信頼"
+    },
+    "keyState": {
+      "envMissing": "環境変数未設定",
+      "envSet": "環境変数設定済み",
+      "literal": "キー設定済み",
+      "none": "キーなし",
+      "shell": "シェルコマンド"
+    },
+    "loadErrorTitle": "レポートを作成できませんでした",
+    "noCustomProviders": "カスタムプロバイダーは設定されていません（models.json）。",
+    "noRecentErrors": "この実行で記録された警告やエラーはありません。",
+    "noWorkspaces": "ワークスペースはありません。",
+    "providerModelCount_other": "{{count}}モデル",
+    "refreshAriaLabel": "診断を更新",
+    "resolutionSource": {
+      "commonLocation": "一般的なインストール場所",
+      "engineInstall": "{{agent}}のインストール場所",
+      "fallback": "フォールバック（見つかりません）",
+      "npmPrefix": "npmグローバルプレフィックス",
+      "override": "設定されたパス",
+      "path": "PATH",
+      "versionManager": "バージョンマネージャー"
+    },
+    "sections": {
+      "application": "アプリケーション",
+      "binaryTitle": "{{agent}}バイナリ",
+      "git": "Git",
+      "permissions": "権限",
+      "providers": "プロバイダー",
+      "recentErrors": "最近のエラー",
+      "storage": "ストレージ",
+      "workspaces": "ワークスペース"
+    },
+    "title": "診断",
+    "workspaceNotTrustedBadge": "信頼されていません",
+    "workspacePathMissing": "見つかりません",
+    "workspaceTrustedBadge": "信頼済み"
+  },
+  "dialogs": {
+    "logExport": {
+      "fileFilterName": "JSON",
+      "title": "ログをエクスポート"
+    },
+    "openFolder": {
+      "title": "フォルダーを開く"
+    },
+    "openProject": {
+      "title": "プロジェクトを開く"
+    },
+    "permissionRules": {
+      "exportTitle": "権限ルールをエクスポート",
+      "fileFilterName": "権限ルール",
+      "importTitle": "権限ルールをインポート"
+    },
+    "selectWorkspaceFolder": {
+      "title": "ワークスペースフォルダーを選択"
+    },
+    "theme": {
+      "exportTitle": "テーマをエクスポート",
+      "fileFilterName": "テーマ",
+      "importTitle": "テーマをインポート"
+    }
+  },
+  "diff": {
+    "closeAriaLabel": "差分ビューアーを閉じる",
+    "deletedFileBadge": "削除済み",
+    "discard": {
+      "agentWorking": "変更を破棄する前に、このプロジェクトのすべてのエージェントが完了するのを待ってください。",
+      "all": "表示中のファイルの変更を破棄",
+      "busy": "破棄操作はすでに実行中です。",
+      "confirm": "拒否",
+      "failed": "Gitは選択した変更を破棄できませんでした。差分を更新してもう一度確認してください。",
+      "file": "{{path}}の変更を破棄",
+      "message_other": "表示中のこれらのファイルの未ステージの変更を破棄しますか？これには同じファイルに対する他のセッションの変更も含まれます。新規ファイルは削除されます。ステージ済みの変更とコミットには影響しません。この操作は元に戻せません。\n\n{{files}}",
+      "saveEditor": "変更を破棄する前に、未保存のエディターを保存するか閉じてください。",
+      "stale": "選択した変更は最新ではありません。差分を更新してもう一度確認してください。",
+      "title_other": "表示中の変更を破棄しますか？",
+      "unsupported": "この差分はここでは破棄できません。バイナリファイル、シンボリックリンク、サブモジュール、および有効なUTF-8ではないファイル名はサポートされていません。",
+      "workingOnly": "未ステージの変更を破棄するには「作業中」に切り替えてください。"
+    },
+    "fileCount_other": "{{count}}ファイル",
+    "heading": "差分ビューアー",
+    "loadErrorTitle": "差分を読み込めませんでした",
+    "newFileBadge": "新規",
+    "noChanges": "変更なし",
+    "noStagedChanges": "ステージ済みの変更なし",
+    "openFile": "ファイルを開く",
+    "refreshAriaLabel": "差分を更新",
+    "sessionFilter": {
+      "description": "このチャットの編集/書き込み呼び出しで触れられたファイルに絞り込みます。ファイル全体の差分には他のセッションが含まれる場合があります。シェルやサブエージェントの変更は含まれない場合があります。プロジェクト全体を表示するにはオフにしてください。プッシュは常にブランチ全体に適用されます。",
+      "label": "このセッションで触れられたファイル",
+      "noMatches": "このセッションに一致する変更はありません"
+    },
+    "stagedToggle": "ステージ済み",
+    "workingToggle": "作業中",
+    "workingTreeClean": "作業ツリーはクリーンです"
+  },
+  "editorGuard": {
+    "discard": "未保存の変更を破棄しますか？",
+    "discardButton": "変更を破棄",
+    "discardFile": "{{fileName}}の未保存の変更を破棄しますか？",
+    "keepEditing": "編集を続ける",
+    "title": "未保存の変更"
+  },
+  "errors": {
+    "attachments": {
+      "notText": "添付ファイルはテキストファイルまたは対応画像ではありません",
+      "pathNotPermitted": "添付ファイルのパスは許可されていません",
+      "tooLarge": "添付ファイルが大きすぎます（最大{{limit}} MB）"
+    },
+    "chatImport": {
+      "busy": "チャットのインポートはすでに実行中です。"
+    },
+    "council": {
+      "agentNotFound": "{{agent}}が見つかりませんでした。インストールするか、設定の評議会メンバーから削除してください。",
+      "arbiterFailed": "アービターが失敗しました",
+      "arbiterTimedOut": "アービターがタイムアウトしました",
+      "cancelled": "評議会の実行がキャンセルされました",
+      "notEnoughMembers": "評議会には少なくとも{{min}}個のエージェントが必要です。Pi、Claude、またはCodexをインストール/有効化するか、評議会をオフにしてください。",
+      "planningDisabled": "評議会の計画は設定で無効になっています。",
+      "timeoutNotNumber": "評議会のタイムアウトは有限の数値である必要があります",
+      "timeoutRange": "評議会のタイムアウトは{{min}}～{{max}}秒の間である必要があります",
+      "unknownConsensusMode": "不明な合意モード: {{mode}}",
+      "unknownError": "不明なエラー"
+    },
+    "fileService": {
+      "refusedRead": "アクティブなワークスペース外の読み取りは拒否されました",
+      "refusedWrite": "アクティブなワークスペース外への書き込みは拒否されました"
+    },
+    "fs": {
+      "blockedWrite": "\"{{path}}\" に書き込めませんでした ({{code}})。Windows では通常、コントロールされたフォルダー アクセス (ランサムウェア保護) が変更をブロックしています。Windows セキュリティ → ウイルスと脅威の保護 → ランサムウェア保護 → \"コントロールされたフォルダー アクセスを通じてアプリを許可する\" で Pi Desktop を許可するか、このプロジェクトをドキュメント/デスクトップから保護されていないフォルダー (例: C:\\dev) に移動してください。"
+    },
+    "git": {
+      "branchExists": "\"{{name}}\" という名前のブランチは既に存在します。ブランチ メニューで選択して切り替えてください",
+      "branchNameInvalid": "\"{{name}}\" は有効なブランチ名ではありません",
+      "commandFailed": "{{command}} に失敗しました",
+      "commandFailedWithDetail": "{{command}} に失敗しました: {{detail}}",
+      "commitBeforePullRequest": "プルリクエストを作成する前に作業ツリーをコミットしてください",
+      "commitBeforePush": "プッシュする前に作業ツリーをコミットしてください",
+      "commitBeforeSwitch": "ブランチを切り替える前に変更をコミットまたは破棄してください",
+      "commitMessageRequired": "コミット メッセージは必須です",
+      "commitMessageTooLong": "コミット メッセージは {{max}} 文字以内で入力してください",
+      "commitSelectionEmpty": "コミットするファイルが選択されていません",
+      "commitSelectionOutsideWorkspace": "コミットするために選択したファイルは、アクティブなワークスペース内にある必要があります",
+      "detachedHeadCommit": "切り離された HEAD からはコミットできません",
+      "detachedHeadPush": "切り離された HEAD からはプッシュできません",
+      "ignoredFilesBlockSwitch": "{{branch}} に切り替えると、Git が変更として表示しない次のローカル ファイルが上書きまたは削除されます。ファイルをどけてから、もう一度切り替えてください:\n{{files}}",
+      "localBranchRequired": "既存のローカル ブランチを選択してください",
+      "namedBranchRequired": "プルリクエストを作成するには名前付きブランチが必要です",
+      "newFileNotCommittable": "{{path}} はコミットできません: 選択された変更に新しいファイルとして含まれていないか、Git で無視されています",
+      "notInstalled": "Git がインストールされていません",
+      "noTrackedChanges": "このワークスペースにはコミットする追跡対象の変更がありません。未追跡ファイルを含めるには、先にステージしてください。",
+      "operationInProgressCommit": "Git の {{operation}} が進行中のためコミットできません",
+      "operationInProgressCreateBranch": "Git の {{operation}} が進行中のためブランチを作成できません",
+      "operationInProgressPush": "Git の {{operation}} が進行中のためプッシュできません",
+      "operationInProgressSwitch": "Git の {{operation}} が進行中のためブランチを切り替えられません",
+      "pullRequestBaseMissing": "リモートにプルリクエストのベース ブランチがありません。先にベース ブランチをプッシュするか、ベース ブランチを入力してください",
+      "pullRequestExists": "このブランチのプルリクエスト #{{number}} は既にオープンしています: {{url}}",
+      "pullRequestTitleRequired": "プルリクエストのタイトルは必須です",
+      "pushBeforePullRequest": "プルリクエストを作成する前にブランチをプッシュしてください",
+      "pushUpstreamIsLocal": "上流がローカル リポジトリであるブランチはプッシュできません",
+      "stagedOutsideWorkspace": "インデックスにアクティブなワークスペース外のステージ済みファイルが含まれています",
+      "subprocessTimedOut": "{{command}} がタイムアウトしました",
+      "workingTreeClean": "作業ツリーはクリーンです"
+    },
+    "models": {
+      "duplicateModelId": "プロバイダー \"{{key}}\": モデル ID \"{{id}}\" が重複しています",
+      "fieldNotFiniteNumber": "プロバイダー \"{{key}}\"、モデル \"{{id}}\": {{field}} は有限数値である必要があります",
+      "modelMissingId": "プロバイダー \"{{key}}\": ID のないモデルがあります",
+      "providerKeyEmpty": "プロバイダー キーは空にできません"
+    },
+    "notes": {
+      "bodyRequired": "ノートの本文は必須です",
+      "notFound": "ノートが見つかりません: {{id}}",
+      "titleRequired": "ノートのタイトルは必須です"
+    },
+    "ompUsage": {
+      "unreadable": "OMP が出力した使用状況をアプリで読み取れませんでした"
+    },
+    "packages": {
+      "invalidSpec": "無効なパッケージ指定です",
+      "listFailed": "OMP プラグイン リストを読み取れませんでした: {{detail}}",
+      "missingBun": "OMP が npm プラグインをインストールまたは更新するには bun が必要です。https://bun.sh から bun をインストールして、再試行してください。",
+      "pinnedOrNotFromNpm": "{{spec}} は固定されているか、npm からインストールされていないため、ここでは更新できません。"
+    },
+    "permissionRules": {
+      "fileTooLarge": "ルール ファイルが大きすぎます (上限 {{limit}} バイト)"
+    },
+    "pi": {
+      "commandFailedFallback": "コマンドに失敗しました",
+      "commandTimedOut": "コマンド {{commandType}} が {{timeoutMs}}ms 後にタイムアウトしました",
+      "configuredPathMissing": "{{settingsHint}} で設定された Pi 実行ファイルのパスが存在しません:\n  {{path}}\n\nPi の cli.js (またはインストール ディレクトリ) を指定するか、フィールドをクリアして自動検出してください。自動検出でも何も見つかりませんでした。\n\n{{installHint}}",
+      "crashedBeforeReady": "Pi は準備完了になる前にクラッシュしました。",
+      "cwdMissing": "Pi の作業ディレクトリが存在しないか、ディレクトリではありません:\n  {{cwd}}",
+      "exitedBeforeReady": "Pi は準備完了になる前にコード {{code}} で終了しました。",
+      "failedToCreateManager": "Pi マネージャーの作成に失敗しました",
+      "installHint": "Pi をインストールするには:\n  {{npmCommand}}\nまたは OMP をインストールするには:\n  {{bunCommand}}",
+      "nodeNotFound": "解決されたパスに Node バイナリが見つかりません:\n  {{node}}\n\nPi の .js エントリ ポイントには Node が必要です。https://nodejs.org から Node をインストールするか、NODE 環境変数に Node バイナリのパスを設定してください。",
+      "noManagerForWorkspace": "ワークスペースの Pi マネージャーがありません",
+      "notFound": "Pi バイナリが見つかりませんでした。ログイン シェルの PATH、npm のグローバル プレフィックス、Node バージョン マネージャー (nvm、fnm、volta、asdf、mise、nodenv、n) および一般的なインストール場所を検索しました。\n\n{{installHint}}\n\n既にインストール済みですか? {{settingsHint}} で Pi の cli.js のフル パスを設定してください。",
+      "nothingToContinue": "続行するものがまだありません: このセッションにはメッセージがありません。",
+      "processExited": "Pi プロセスが終了しました",
+      "processKilled": "Pi プロセスが強制終了されました",
+      "processNotRunning": "Pi プロセスは実行されていません",
+      "settingsHint": "設定 > エージェント設定 > エージェントのインストール",
+      "spawnError": "起動エラー: {{detail}}",
+      "startupTimeoutBusy": "Pi は起動しましたが、{{seconds}} 秒以内に準備完了になりませんでした。\n\nPi は生存して出力を生成していましたが、準備完了チェックに応答しませんでした。拡張機能の起動フックは Pi がコマンドを読み取る前に実行され、ローカル モデル サーバーを呼び出すフックはモデルの読み込み中または大きなプロンプトのプリフィル中にこれだけ待機することがあります。エンジンとモデル サーバーのログを確認してから、再試行してください。",
+      "startupTimeoutBusyWithStderr": "{{message}}\n\n起動中に取得された Pi の stderr:\n{{detail}}",
+      "startupTimeoutSilentNoOutput": "Pi は {{seconds}} 秒以内に出力を生成しませんでした。\n\n出力は取得されませんでした。アプリ ログで正確な起動コマンドを確認し、ターミナルで `pi --mode rpc` を直接実行してみてください。",
+      "startupTimeoutSilentWithStderr": "Pi は {{seconds}} 秒以内に出力を生成しませんでした。\n\n起動中に取得された Pi の stderr:\n{{detail}}"
+    },
+    "session": {
+      "alreadyAttached": "セッション ファイルは既にライブ ランタイムにアタッチされています",
+      "attachedToDifferentWorkspace": "セッションは既に別のワークスペース ランタイムにアタッチされています",
+      "ompNoClone": "OMP エンジンはセッションの複製をサポートしていません",
+      "openInAnotherWindow": "このセッションは別の Pi Desktop ウィンドウで開かれています。先にそちらを閉じてください。",
+      "pathMustExist": "{{field}} は既存の Pi セッション ファイルを指す必要があります",
+      "projectMismatch": "セッションのプロジェクトがアクティブなワークスペースと一致しません",
+      "runtimeNotFound": "セッション ランタイムが見つかりません: {{runtimeId}}"
+    },
+    "settings": {
+      "unreadable": "設定は保存されませんでした: \"{{path}}\" を読み取れません。そのファイルを修正または削除してから、再度保存してください。"
+    },
+    "system": {
+      "externalUrlHttpOnly": "http(s) URL のみ許可されています"
+    },
+    "theme": {
+      "downloadFailed": "テーマのダウンロードに失敗しました: {{status}}",
+      "exportWriteFailed": "テーマを {{path}} に書き込めませんでした",
+      "fileTooLarge": "テーマ ファイルが大きすぎます (上限 {{limit}} バイト)",
+      "galleryIndexDownloadFailed": "ギャラリー インデックスのダウンロードに失敗しました: {{status}}",
+      "galleryIndexNotArray": "ギャラリー インデックスが JSON 配列ではありません",
+      "hostBlockedIPv4": "テーマ URL のホスト \"{{host}}\" はブロックされています (プライベート/予約済み IPv4 アドレス)",
+      "hostBlockedIPv6": "テーマ URL のホスト \"{{host}}\" はブロックされています (プライベート/予約済み IPv6 アドレス)",
+      "hostBlockedLocal": "テーマ URL のホスト \"{{host}}\" はブロックされています (ローカル/ループバック ホスト名)",
+      "kindInvalid": "kind は \"dark\" または \"light\" である必要があります",
+      "missingKey": "{{label}} に \"{{key}}\" がありません",
+      "mustBeJsonObject": "テーマは JSON オブジェクトである必要があります",
+      "mustBeObject": "{{label}} はオブジェクトである必要があります",
+      "mustUseHttps": "テーマ URL は https を使用する必要があります ({{protocol}} が指定されました)",
+      "notValidColor": "{{label}}.{{key}} は有効な色ではありません",
+      "redirectMissingLocation": "テーマ URL のリダイレクト ({{status}}) に location ヘッダーがありませんでした",
+      "screenshotDownloadFailed": "スクリーンショットのダウンロードに失敗しました: {{status}}",
+      "screenshotPathNotAllowed": "スクリーンショット URL は許可されたギャラリー パスではありません",
+      "screenshotTooLarge": "スクリーンショットが大きすぎます (上限 {{limit}} バイト)",
+      "screenshotTypeMissing": "スクリーンショットは許可された画像形式ではありません（content-type: なし）",
+      "screenshotTypeNotAllowed": "スクリーンショットは許可された画像形式ではありません（content-type: {{contentType}}）",
+      "textFieldInvalid": "{{label}} は空でない文字列で、最大 {{max}} 文字にしてください",
+      "tooManyRedirects": "テーマ URL のリダイレクトが {{max}} 回を超えました",
+      "unknownKey": "{{label}} に不明なキー \"{{key}}\" があります",
+      "unsupportedSchema": "サポートされていない $schema です（{{expected}} が必要です）"
+    },
+    "typesafe": {
+      "skillChecksumMismatch": "{{file}} が期待されたチェックサムと一致しなかったため、Pi Desktop はインストールしませんでした。",
+      "skillDownloadFailed": "{{file}} をダウンロードできませんでした（HTTP {{status}}）。",
+      "skillInstalledElsewhere": "Pi Desktop がインストールしていない TypeSafe スキルがすでに {{directory}} にあります。Pi Desktop は変更していません。"
+    },
+    "voice": {
+      "serverBadResponse": "音声サーバーの応答にテキストがありません。",
+      "serverNotConfigured": "設定 > 音声入力 で音声サーバーのアドレスとモデルを入力してください。",
+      "serverNotSelected": "音声入力はこのコンピューターで実行する設定です。音声サーバーを使用するには、設定 > 音声入力 で「選択したサーバーで実行」を選んでください。",
+      "serverStatus": "音声サーバーがエラー {{status}} で応答しました: {{detail}}",
+      "serverTimeout": "{{url}} の音声サーバーが {{seconds}} 秒以内に応答しませんでした。",
+      "serverUnreachable": "{{url}} の音声サーバーに接続できませんでした（{{reason}}）。"
+    },
+    "workflow": {
+      "runNotFound": "ワークフローの実行が見つかりません"
+    },
+    "workspace": {
+      "folderMissing": "フォルダーが存在しません: {{path}}",
+      "managedWorktreeCannotChangeFolder": "管理されたワークツリーのタブはフォルダーを変更できません。タブを閉じて別のタブを作成してください",
+      "noneActive": "アクティブなワークスペースがありません",
+      "noSourceForNewTab": "新しいタブのソースとなるワークスペースがありません",
+      "notFound": "ワークスペースが見つかりません: {{workspaceId}}",
+      "notFoundPlain": "ワークスペースが見つかりません",
+      "pullRequestNotCheckedOut": "このタスクは、ローカルワークツリーにチェックアウトされていない GitHub プルリクエストを参照しています",
+      "repoSetCannotChangeFolder": "リンクされたタスクタブはリポジトリのフォルダーを保持します。別のフォルダーを使用するには、新しいリンクタスクを開始してください",
+      "sourceFolderMissing": "ソースフォルダーが存在しません: {{path}}"
+    }
+  },
+  "files": {
+    "preview": {
+      "closeTitle": "エディターを閉じる",
+      "modifiedBadge": "変更済み",
+      "previewViewTitle": "プレビュー",
+      "readFailed": "ファイルを読み込めませんでした",
+      "revertTitle": "変更を元に戻す",
+      "savedBadge": "保存済み",
+      "saveFailed": "ファイルを保存できませんでした",
+      "saveTitle": "ファイルを保存",
+      "scriptsDisabledNotice": "信頼されていないワークスペースのプレビューではスクリプトが無効です。",
+      "sourceViewTitle": "ソース"
+    },
+    "search": {
+      "contentPlaceholder": "ファイルの内容を検索...",
+      "contentToggle": "内容",
+      "escToClose": "Esc で閉じる",
+      "filesToggle": "ファイル",
+      "lineSnippet": "行 {{line}}: {{snippet}}",
+      "namePlaceholder": "ファイル名で検索...",
+      "noResults": "結果が見つかりません",
+      "resultCount_other": "{{count}} 件の結果",
+      "typeToSearch": "入力して検索..."
+    },
+    "tree": {
+      "folderMissingHint": "フォルダーは移動または削除された可能性があります。サイドバーのワークスペースを右クリックし、「フォルダーを変更…」を選択して別の場所を指定してください。",
+      "folderNotFound": "フォルダーが見つかりません",
+      "noWorkspaceHint": "サイドバーのワークスペース切り替えからプロジェクトフォルダーに切り替えてください。",
+      "noWorkspaceOpen": "開いているワークスペースがありません"
+    }
+  },
+  "gitCheck": {
+    "banner": {
+      "checkAgain": "再確認",
+      "dismissAriaLabel": "Git の通知を閉じる",
+      "failedTitle": "Git を実行できませんでした",
+      "howToInstall": "インストール方法",
+      "missingDescription": "コミット、ブランチ、差分、ワークツリーには Git が必要です。インストールしてから再確認してください。"
+    }
+  },
+  "home": {
+    "actions": {
+      "linkedTask": {
+        "description": "複数のリポジトリにまたがる 1 つのタスク",
+        "title": "リンクタスク"
+      },
+      "newSession": {
+        "inWorkspace": "{{project}} 内",
+        "pickFolderFirst": "先にフォルダーを選択してください"
+      },
+      "newTask": {
+        "description": "新しい {{agent}} セッションで作業を開始",
+        "title": "新しいタスク"
+      },
+      "openFolder": {
+        "description": "プロジェクトを参照してワークスペースとして開く",
+        "title": "フォルダーを開く"
+      }
+    },
+    "changedFiles": {
+      "moreOpenDiff_other": "他 {{count}} 件 — 差分レビューを開く",
+      "noWorkspace": "ワークスペースが選択されていません。"
+    },
+    "errorBanner": {
+      "checkInstalled": "{{agent}} がインストールされていることと、パスが正しいことを確認してください。",
+      "couldntStart": "{{agent}} を開始できませんでした"
+    },
+    "recentSessions": {
+      "empty": "セッションはまだありません。",
+      "title": "最近のセッション"
+    },
+    "recentWorkspaces": {
+      "empty": "ワークスペースはまだありません。",
+      "last": "前回",
+      "title": "最近のワークスペース"
+    },
+    "subtitle": "ワークスペースを開くか、前回の続きから再開しましょう。"
+  },
+  "imageViewer": {
+    "closeTitle": "画像を閉じる",
+    "readFailed": "画像を読み込めませんでした",
+    "unsupportedFile": "サポートされていない画像ファイルです"
+  },
+  "language": {
+    "nativeName": "日本語"
+  },
+  "menu": {
+    "actualSize": "実際のサイズ",
+    "close": "ウィンドウを閉じる",
+    "edit": "編集",
+    "file": "ファイル",
+    "forceReload": "強制再読み込み",
+    "minimize": "最小化",
+    "newWorkspace": "新しいワークスペース...",
+    "openProject": "プロジェクトを開く...",
+    "redo": "やり直す",
+    "reload": "再読み込み",
+    "toggleDevTools": "開発者ツールを切り替え",
+    "toggleFullScreen": "フルスクリーンを切り替え",
+    "undo": "元に戻す",
+    "view": "表示",
+    "window": "ウィンドウ",
+    "zoom": "ズーム",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小"
+  },
+  "missionControl": {
+    "controlUnavailable": "操作できません",
+    "idle": "{{agent}} はアイドル状態です",
+    "liveSessions": "ライブセッション",
+    "needsAttention_other": "{{count}} 件が要対応",
+    "newTask": "新しいタスク",
+    "noLiveRuntimes": "ライブセッションのランタイムはまだありません。タスクを開始して Pi をバックグラウンドで実行しましょう。",
+    "noWorkflowRuns": "ワークフローの実行はまだありません。",
+    "open": "開く",
+    "openAllWorkflows": "すべてのワークフローを開く",
+    "proceed": "続行",
+    "proceedWithWorkflow": "このワークフローで続行",
+    "refreshWorkflowRuns": "ワークフローの実行を更新",
+    "resumeFailed": "{{workflow}} で続行できませんでした: {{reason}}",
+    "resumeFailedGeneric": "{{workflow}} で続行できませんでした。詳細は実行を開いて確認してください。",
+    "retryWithWorkflow": "このワークフローを再試行",
+    "review": "レビュー",
+    "runtimeState": {
+      "completed": "完了",
+      "failed": "失敗",
+      "idle": "アイドル",
+      "needsApproval": "承認待ち",
+      "stopped": "停止",
+      "working": "実行中"
+    },
+    "startingSession": "セッションを開始中",
+    "subtitle": "すべてのプロジェクトのバックグラウンドセッションとワークフロー実行",
+    "title": "ミッションコントロール",
+    "unknownProject": "不明なプロジェクト",
+    "workflowActivity": "ワークフローアクティビティ",
+    "workflowStatus": {
+      "aborted": "中断",
+      "completed": "完了",
+      "failed": "失敗",
+      "paused": "一時停止",
+      "pending": "保留中",
+      "running": "実行中",
+      "unknown": "不明"
+    }
+  },
+  "models": {
+    "readFailure": {
+      "invalidJson": "{{file}} は有効な JSON ではありません: {{detail}}",
+      "invalidJsonNoDetail": "{{file}} は有効な JSON ではありません",
+      "invalidYaml": "{{file}} は有効な YAML ではありません: {{detail}}",
+      "invalidYamlNoDetail": "{{file}} は有効な YAML ではありません",
+      "missingProviders": "{{file}} は有効なモデル設定ではありません（\"providers\" がありません）",
+      "unreadable": "{{file}} を読み込めませんでした: {{detail}}"
+    },
+    "selector": {
+      "current": "現在",
+      "currentModelTitle": "{{model}}\n{{hint}}",
+      "loadFailed": "モデルを読み込めませんでした",
+      "noModelsMatch": "一致するモデルがありません",
+      "searchPlaceholder": "モデルを検索…",
+      "selectModel": "モデルを選択",
+      "selectModelCycleHint": "モデルを選択（{{agent}} の実行中は Ctrl+P で切り替え）",
+      "selectModelWithShortcut": "モデルを選択（{{shortcut}}、または {{agent}} の実行中は Ctrl+P で切り替え）"
+    }
+  },
+  "notes": {
+    "backButton": "戻る",
+    "backTitle": "ノートに戻る",
+    "deleteNoteTitle": "ノートを削除",
+    "editNoteTitle": "ノートを編集",
+    "empty": {
+      "noMatch": "検索に一致するノートはありません。",
+      "noneYet": "ノートはまだありません。プロンプトを再利用できるように作成しましょう。"
+    },
+    "form": {
+      "bodyLabel": "プロンプト / コマンド",
+      "bodyPlaceholder": "再利用可能なプロンプトまたはコマンドのテキスト...",
+      "editHeading": "ノートを編集",
+      "saveFailed": "ノートの保存に失敗しました",
+      "saving": "保存中...",
+      "scopeLabel": "スコープ",
+      "tagsLabel": "タグ",
+      "tagsPlaceholder": "スペースまたはカンマ区切り",
+      "thisWorkspaceFallback": "このワークスペース",
+      "titleLabel": "タイトル",
+      "titlePlaceholder": "例: テスト付きでリファクタリング"
+    },
+    "insertButton": "挿入",
+    "insertIntoChatTitle": "チャット入力欄に挿入",
+    "newNoteButton": "新しいノート",
+    "picker": {
+      "createNote": "ノートを作成",
+      "navigationHint": "↑↓ で移動 · Enter で挿入 · Esc で閉じる",
+      "noMatchingNotes": "一致するノートがありません",
+      "noSavedNotes": "保存されたノートはまだありません。",
+      "notComposeBox": "このピッカーは保存したノートを挿入するものです。入力欄ではありません。",
+      "searchPlaceholder": "保存したノートを検索して挿入..."
+    },
+    "scope": {
+      "other": "その他のワークスペース",
+      "workspaceFallback": "ワークスペース"
+    },
+    "searchPlaceholder": "タイトル、本文、タグを検索...",
+    "title": "ノート",
+    "viewNoteTitle": "ノートを表示"
+  },
+  "notifications": {
+    "completed": "Pi が作業を完了しました。",
+    "failed": "Pi がエラーで停止しました。",
+    "needs-approval": "Pi が承認を待っています。",
+    "withSession": "{{body}} クリックして完了したセッションを開きます。"
+  },
+  "openPath": {
+    "followUp": {
+      "reveal": "フォルダーで表示",
+      "system": "システムアプリで開く"
+    },
+    "openInEditor": "エディターで開く",
+    "openWithSystem": "システムアプリで開く",
+    "refusal": {
+      "editorRunning": "このプロジェクトのターミナルでエディターが既に開いています。閉じてから再試行してください。",
+      "launchFailed": "エディターを起動できませんでした。",
+      "noTerminalWorkspace": "先にプロジェクトを開いてください。ターミナルエディターはプロジェクトのターミナルパネルで開きます。",
+      "notFound": "このファイルまたはフォルダーは存在しなくなりました。",
+      "outsideRoots": "このパスは開いているプロジェクトの外部にあります。",
+      "runnableFile": "このファイルはプログラムとして実行できるため、システムアプリでは開きません。",
+      "systemOpenFailed": "このファイルまたはフォルダーをシステムで開けませんでした。"
+    },
+    "refusalTitle": "開けませんでした",
+    "showInFolder": "フォルダーで表示"
+  },
+  "packages": {
+    "catalog": {
+      "emptyHint": "閲覧するには <link>pi.dev/packages</link> にアクセスしてください",
+      "emptyTitle": "パッケージが見つかりません",
+      "resultsCap": "{{shown}} / {{total}} 件を表示中 — 検索を絞り込んで結果を減らしてください。",
+      "searchPlaceholder": "パッケージを検索...",
+      "viewRepo": "リポジトリを表示"
+    },
+    "installBar": {
+      "placeholder": "npm:package-name または git:github.com/user/repo"
+    },
+    "installed": {
+      "checkingUpdates": "更新を確認中…",
+      "checkUpdatesButton": "更新を確認",
+      "emptyHint": "カタログを参照するか、上のインストールバーを使用してください",
+      "emptyTitle": "インストールされているパッケージはありません",
+      "removeButton": "パッケージを削除",
+      "updateAllButton": "すべて更新",
+      "updatePackageAria": "{{name}} を更新",
+      "updatesAvailable_other": "{{count}} 件の更新が利用可能",
+      "updateToVersion": "v{{version}} に更新",
+      "versionUpdateArrow": "v{{from}} → v{{to}}"
+    },
+    "tabs": {
+      "catalog": "カタログ",
+      "installed": "インストール済み"
+    },
+    "title": "パッケージとスキル",
+    "type": {
+      "extension": "拡張機能",
+      "package": "パッケージ",
+      "prompt": "プロンプト",
+      "skill": "スキル",
+      "theme": "テーマ"
+    },
+    "viewOnNpm": "npm で表示"
+  },
+  "palette": {
+    "navigationHint": "↑↓ で移動 · Enter/Tab で実行 · / でコマンドのみ · Esc で閉じる",
+    "noMatches": "一致する項目がありません",
+    "searchPlaceholder": "コマンド、ワークスペース、セッション、ファイルを検索...",
+    "sections": {
+      "files": "ファイル",
+      "sessions": "セッション",
+      "workspaces": "ワークスペース"
+    }
+  },
+  "permissionMode": {
+    "ask-commands": {
+      "description": "{{agent}} はシェルコマンドを実行する前に確認します。",
+      "label": "コマンド実行前に確認",
+      "shortLabel": "コマンド確認"
+    },
+    "ask-edits": {
+      "description": "{{agent}} はファイル編集とファイルを変更する可能性のあるシェルコマンドの前に確認します。",
+      "label": "編集前に確認",
+      "shortLabel": "編集確認"
+    },
+    "plan-readonly": {
+      "description": "読み取り/検索/一覧表示ツールのみ有効です。ファイル編集とシェルコマンドはブロックされます。",
+      "label": "プラン / 読み取り専用",
+      "shortLabel": "読み取り専用"
+    },
+    "trusted": {
+      "description": "信頼するワークフロー向けに {{agent}} のすべてのツールが有効です。",
+      "label": "信頼済み",
+      "shortLabel": "信頼済み"
+    }
+  },
+  "permissionRules": {
+    "action": {
+      "allow": "許可",
+      "deny": "拒否"
+    },
+    "addRuleButton": "ルールを追加",
+    "copyFromGlobalButton": "グローバルからコピー",
+    "copyFromGlobalTitle": "グローバルのルール一覧をこのワークスペースにコピーします（保存するまで下の一覧が置き換わります）",
+    "exportTitle": "下の一覧を JSON ファイルにエクスポートします",
+    "importTitle": "JSON ファイルからルールをインポートします（保存するまで下の一覧が置き換わります）",
+    "legend": "拒否が常に優先され、次に許可、それ以外は上のモードで決定されます。* をワイルドカードとして使用できます。",
+    "loadErrorMessage": "保存されたルールファイルが無効なため無視されています: {{error}}",
+    "noRules": "ルールはまだありません — 上のモードがすべてを決定します。",
+    "patternPlaceholder": "パターン例: npm test*（空 = 任意の入力）",
+    "removeRuleAria": "ルール {{index}} を削除",
+    "removeRuleTitle": "ルールを削除",
+    "removeWorkspaceRulesButton": "ワークスペースのルールを削除",
+    "removeWorkspaceRulesTitle": "このワークスペースの .pi-desktop/permission-rules.json を削除します。グローバルルールが再び適用されます",
+    "revokeTrustButton": "信頼を取り消す",
+    "rowActionAria": "ルール {{index}} のアクション",
+    "rowPatternAria": "ルール {{index}} のパターン",
+    "rowToolAria": "ルール {{index}} のツール",
+    "toolPlaceholder": "ツール（* = すべて）",
+    "toolRequiredError": "ルール {{index}}: ツールは必須です（すべてのツールには * を使用）",
+    "trustedMessage": "信頼済み — このワークスペースの許可ルールが適用され、HTML プレビューでスクリプトが実行されます。",
+    "trustWorkspaceButton": "ワークスペースを信頼",
+    "untrustedMessage": "このワークスペースの HTML プレビューは静的です（スクリプト無効）。信頼するとインタラクティブなプレビューと許可ルールが有効になります。",
+    "untrustedWithAllowRulesMessage": "信頼するまで、このワークスペースの許可ルールは無効で HTML プレビューは静的です。拒否ルールは引き続き適用されます。信頼できるソースのワークスペースのみを信頼してください。",
+    "workspaceOverrideNotice": "このワークスペースには独自のルールファイル（.pi-desktop/permission-rules.json）があります。その拒否ルールはこのグローバルルールに追加で適用され、許可ルールはワークスペースを信頼した場合にのみ適用されます — 「このワークスペース」タブを参照してください。"
+  },
+  "permissions": {
+    "prompt": {
+      "body": "{{agent}} が {{tool}} ツールを実行しようとしています。",
+      "command": "コマンド:\n{{command}}",
+      "target": "対象: {{path}}",
+      "title": "{{tool}} を許可しますか？"
+    }
+  },
+  "quickChat": {
+    "activeTasksCount_other": "{{count}} 件のタスクが実行中",
+    "chooseProject": "プロジェクトを選択",
+    "chooseProjectFirst": "送信する前にプロジェクトフォルダーを選択してください。",
+    "chooseSession": "セッションを選択",
+    "completed": "完了",
+    "errors": {
+      "runtimeBusy": "セッションがビジー、停止中、または回答待ちのため切り替えできませんでした。",
+      "staleApproval": "この確認は利用できなくなりました。",
+      "staleBinding": "選択したセッションが変更されました。もう一度お試しください。",
+      "stateUnavailable": "セッションの状態を読み取れませんでした。もう一度お試しください。",
+      "submitting": "メッセージはすでに送信中です。",
+      "targetUnavailable": "このセッションは利用できなくなりました。別のセッションを選択してください。"
+    },
+    "failed": "失敗",
+    "hide": "クイックチャットを隠す（タスクは実行を続けます）",
+    "loading": "セッションを読み込み中…",
+    "needsApproval": "回答待ち",
+    "newTask": "新しいタスク",
+    "newTaskDescription": "実行内容を説明してください。エージェントがバックグラウンドで作業します。",
+    "noMatchingSessions": "一致するセッションがありません",
+    "noProject": "プロジェクトなし",
+    "open": "開く",
+    "openInMain": "メインウィンドウで表示",
+    "pickWorkspace": "プロジェクトフォルダーを開く…",
+    "ready": "準備完了",
+    "retry": "再試行",
+    "savedSession": "保存済みセッション",
+    "searchSessions": "セッションを検索",
+    "sendRejected": "エンジンがこのメッセージを受け付けませんでした。",
+    "sessions": "セッション",
+    "startConversation": "このセッションにメッセージを送信してください。",
+    "starting": "開始中…",
+    "steerHint": "現在の実行に指示を追加します。新しいタスクはキューに追加されません。",
+    "stopFailed": "タスクを停止できませんでした。もう一度お試しください。",
+    "stopped": "あなたが停止しました",
+    "targetUnavailable": "このセッションは利用できなくなりました。セッションを選択し直してください。下書きは保持されています。",
+    "title": "クイックチャット",
+    "untitledSession": "無題のセッション",
+    "working": "処理中"
+  },
+  "repoSets": {
+    "bar": {
+      "addRepository": "リポジトリを追加",
+      "addRepositoryTitle": "このタスクにリポジトリを追加",
+      "ariaLabel": "このタスクのリポジトリ",
+      "changed_other": "{{count}} 件の変更",
+      "clean": "クリーン",
+      "main": "メイン",
+      "missing": "フォルダが見つかりません",
+      "openPullRequest": "プルリクエストを開く",
+      "openPullRequestAriaLabel": "{{name}} のプルリクエストを開く",
+      "shipAll": "すべて出荷",
+      "shipAllTitle": "変更がある各リポジトリでコミット、プッシュ、リンクされたプルリクエストの作成を行います",
+      "sourceWasDirty": "自分のチェックアウトに未コミットの変更がありました。このワークツリーは最後のコミットから開始するため、それらの変更は含まれていません。"
+    },
+    "dialog": {
+      "closeAriaLabel": "閉じる"
+    },
+    "edit": {
+      "addRepository": "リポジトリを追加",
+      "back": "戻る",
+      "delete": "セットを削除",
+      "deleteConfirmMessage": "「{{name}}」を削除しますか? 開いているリンク済みタスクは引き続き動作し、リポジトリは変更されません。",
+      "deleteConfirmTitle": "リポジトリセットを削除しますか?",
+      "editTitle": "リポジトリセットを編集",
+      "hint": "2 つ以上の git リポジトリを追加し、メインのものを選択してください。",
+      "mainLabel": "メイン",
+      "mainTitle": "エージェントはメインリポジトリで開始し、そのプロジェクトルールに従います。",
+      "nameLabel": "セット名",
+      "newTitle": "新しいリポジトリセット",
+      "pickFolderTitle": "git リポジトリを選択",
+      "removeRepositoryAriaLabel": "{{name}} を削除",
+      "repositoriesLabel": "リポジトリ",
+      "repositoryNameAriaLabel": "リポジトリ名"
+    },
+    "errors": {
+      "alreadyInTask": "このリポジトリはすでにタスクに含まれています: {{path}}",
+      "checkoutFailed": "「{{name}}」をタスク用に準備できませんでした。リポジトリは変更されていません。{{detail}}",
+      "duplicateFolder": "このフォルダがセットに 2 回含まれています: {{path}}",
+      "duplicateName": "2 つのリポジトリが「{{name}}」という名前です。それぞれ異なる名前を付けてください。",
+      "folderMissing": "このフォルダは存在しません: {{path}}",
+      "nameRequired": "セットに名前を付けてください。",
+      "notFound": "このリポジトリセットはすでに存在しません。",
+      "notGitRepository": "このフォルダは git リポジトリ内にありません: {{path}}",
+      "notLinkedTask": "このタブはリンク済みタスクではありません。",
+      "oneMainRepository": "メインリポジトリを 1 つ選択してください。",
+      "repositoryNameRequired": "各リポジトリに名前を付けてください。",
+      "repositoryNotInTask": "「{{name}}」はこのタスクに含まれていません。",
+      "sameRepository": "「{{name}}」はすでにセットに含まれているリポジトリの 2 つ目のチェックアウトです。",
+      "tooFewRepositories": "少なくとも {{minimum}} 個のリポジトリを追加してください。"
+    },
+    "mode": {
+      "inPlace": {
+        "description": "エージェントは自分のチェックアウトを現在のブランチのまま編集します。",
+        "label": "その場で",
+        "short": "その場で"
+      },
+      "isolated": {
+        "description": "各リポジトリに新しいワークツリーを作成し、すべてを 1 つの新しいブランチにまとめます。チェックアウトは変更されません。",
+        "label": "分離 (推奨)",
+        "short": "分離"
+      }
+    },
+    "ship": {
+      "errors": {
+        "agentWorking": "エージェントがまだ作業中です。停止してから出荷してください。",
+        "onBaseBranch": "変更はベースブランチ {{branch}} にあります。先に別のブランチを作成してください: すべて出荷はプルリクエストを開き、ベースブランチにはプッシュしません。"
+      },
+      "intro": "変更がある各リポジトリにコミット、プッシュ、プルリクエストが作成されます。プルリクエストは相互にリンクされます。",
+      "outcome": {
+        "failed": "{{step}}の手順で失敗しました",
+        "missing": "フォルダが見つかりません",
+        "shipped": "出荷済み",
+        "unchanged": "出荷するものはありません"
+      },
+      "repositoriesLabel": "リポジトリ",
+      "resultsLabel": "各リポジトリの結果",
+      "retry": "失敗分を再試行",
+      "shipping": "出荷中…",
+      "step": {
+        "commit": "コミット",
+        "link": "リンク",
+        "pullRequest": "プルリクエスト",
+        "push": "プッシュ"
+      },
+      "submit": "すべて出荷",
+      "title": "すべてのリポジトリを出荷"
+    },
+    "start": {
+      "editSet": "編集",
+      "editSetAriaLabel": "{{name}} を編集",
+      "empty": "リポジトリセットはまだありません。開始するには作成してください。",
+      "modeLabel": "エージェントの作業場所",
+      "nameLabel": "タスク名",
+      "namePlaceholder": "空欄の場合はセット名を使用します",
+      "newSet": "新しいリポジトリセット",
+      "repositoryCount_other": "{{count}} 件のリポジトリ",
+      "setLabel": "リポジトリセット",
+      "starting": "リポジトリを準備中…",
+      "submit": "タスクを開始",
+      "subtitle": "複数の git リポジトリにまたがる 1 つのタスクを、リンクされたプルリクエストとして出荷します。",
+      "title": "新しいリンク済みタスク"
+    }
+  },
+  "review": {
+    "gitStatusUnavailable": "Git ステータスを利用できません",
+    "heading": "レビュー",
+    "openDiffButton": "差分レビューを開く",
+    "openDiffHint": "作業ツリーの変更を確認します。",
+    "pendingApprovals": {
+      "none": "待機中の承認リクエストはありません。",
+      "queued_other": "アクティブなセッションを待つキュー内の項目が {{count}} 件あります。"
+    },
+    "pendingApprovalsHeading": "保留中の承認",
+    "permissionsHeading": "権限",
+    "sessionStatus": {
+      "idle": "アクティブなセッションで {{agent}} はアイドル状態です。",
+      "working": "アクティブなセッションで {{agent}} が作業中です。"
+    },
+    "sessionStatusHeading": "セッションステータス",
+    "subtitle": "変更を進める前に、{{agent}} が実行できる操作を制御します。"
+  },
+  "sessions": {
+    "activeBadge": "アクティブ",
+    "archivedBadge": "アーカイブ済み",
+    "archivedToggle": {
+      "hideTitle": "アーカイブ済みセッションを非表示",
+      "hidingNone": "非表示にしているものはありません",
+      "showTitle": "アーカイブ済みセッションを表示"
+    },
+    "currentProjectBadge": "現在",
+    "currentWorkspaceLabel": "現在のワークスペース:",
+    "deleteConfirm": {
+      "message": "このセッションを削除しますか? システムのゴミ箱に移動します。ゴミ箱が利用できない場合は完全に削除されます。"
+    },
+    "deleteEllipsis": "削除...",
+    "empty": {
+      "createFirst": "最初のセッションを作成",
+      "noMatch": "検索に一致するセッションはありません",
+      "noneInProject": "このプロジェクトにはまだセッションがありません",
+      "noneYet": "セッションはまだありません",
+      "openProjectToSee": "プロジェクトを開いてセッションを表示"
+    },
+    "engineSession": "{{engine}} セッション",
+    "header": {
+      "projectCount_other": "{{count}} 件のプロジェクト",
+      "sessionCount_other": "{{count}} 件のセッション"
+    },
+    "pinnedBadge": "ピン留め",
+    "runtime": {
+      "completed": "{{agent}} が完了しました",
+      "failed": "{{agent}} がエラーで停止しました",
+      "needsApproval": "{{agent}} が承認を待っています",
+      "working": "{{agent}} が作業中です"
+    },
+    "scopeToggle": {
+      "allSessions": "すべてのセッション",
+      "currentOnly": "現在のみ",
+      "showCurrentProjectOnly": "現在のプロジェクトのセッションのみ表示",
+      "showEveryProject": "すべてのプロジェクトのセッションを表示"
+    },
+    "searchPlaceholder": "セッションまたはプロジェクトを検索...",
+    "sessionActions": {
+      "ariaLabel": "セッションの操作",
+      "title": "セッションの操作 (または行を右クリック)"
+    },
+    "tags": {
+      "add": "追加",
+      "addPlaceholder": "タグを追加...",
+      "addTag": "タグを追加",
+      "autoTagHint": "チャットの内容から自動タグ付けされました。独自のタグを追加すると置き換わります",
+      "removeAutoTag": "自動タグ {{tag}} を削除",
+      "removeTag": "タグ {{tag}} を削除"
+    },
+    "time": {
+      "days_other": "{{count}} 日前",
+      "hours_other": "{{count}} 時間前",
+      "minutes_other": "{{count}} 分前"
+    },
+    "title": "セッション",
+    "unknownProject": "不明",
+    "unreadDot": "新しいアクティビティ"
+  },
+  "settings": {
+    "actions": {
+      "reset": "デフォルトにリセット",
+      "save": "設定を保存",
+      "saved": "保存しました!"
+    },
+    "agentInstallation": {
+      "appliesToNewSessions": "この変更は新しいセッションに適用されます。開いているセッションは開始時のエンジンを維持します。",
+      "autoDetectOption": "自動検出 (Pi を優先し、次に OMP)",
+      "chooseExecutableTitle": "実行ファイルまたはインストールディレクトリを選択",
+      "customPathOption": "カスタムパス…",
+      "description": "Pi と OMP を自動検出するか、インストール済みのエンジンを選択するか、カスタムの実行ファイル/パスを使用します。",
+      "detectedCount_other": "{{count}} 個のインストール済みエンジンを検出しました",
+      "engineAriaLabel": "エージェントエンジン",
+      "engineAutoOption": "自動",
+      "installedOption": "{{engine}} — {{path}}",
+      "label": "エージェントのインストール",
+      "noneDetected": "Pi または OMP のインストールはまだ検出されていません",
+      "ompNotFoundOption": "OMP（見つかりません）",
+      "pathPlaceholder": "実行ファイル、cli.js、またはインストールディレクトリのパス",
+      "rescanTitle": "インストール済みエージェントを再スキャン",
+      "scanningStatus": "一般的なインストール場所と PATH をスキャンしています…",
+      "selectDialogTitle": "エージェントの実行ファイルまたはディレクトリを選択"
+    },
+    "autoScroll": {
+      "description": "新しいメッセージに自動スクロール",
+      "label": "自動スクロール"
+    },
+    "chatImport": {
+      "alreadyImported": "インポート済み",
+      "empty": "チャットが見つかりません。",
+      "engine": "インポート先",
+      "failure": {
+        "folderMissing": "チャットのプロジェクトフォルダが存在しません。",
+        "invalidPath": "このファイルはチャットフォルダ内にありません。",
+        "noMessages": "このチャットにはインポートするメッセージがありません。",
+        "unreadable": "チャットファイルを読み取れませんでした。",
+        "writeFailed": "セッションファイルを書き込めませんでした。"
+      },
+      "folderMissing": "フォルダが見つかりません",
+      "import_other": "{{count}} 件のチャットをインポート",
+      "intro": "チャットを {{agent}} のセッションにコピーします。元のファイルは読み取られるだけです。",
+      "loading": "チャットを検索しています…",
+      "progress": "{{done}} / {{total}}",
+      "results": {
+        "failed_other": "失敗: {{count}}",
+        "imported_other": "インポート済み: {{count}}",
+        "skipped_other": "スキップ（インポート済み）: {{count}}"
+      },
+      "selectFolder": "このフォルダ内のすべてのチャットを選択",
+      "sourceRoot": "{{path}} を読み取ります",
+      "unknownFolder": "不明なフォルダ",
+      "untitled": "無題のチャット"
+    },
+    "chatWidth": {
+      "description": "メッセージとプロンプトボックスの最大幅",
+      "fullOption": "全幅",
+      "label": "チャット幅",
+      "normalOption": "標準"
+    },
+    "codeEditorFontSize": {
+      "description": "コードエディタ / ファイルビューアのフォントサイズ",
+      "label": "コードエディタのフォントサイズ"
+    },
+    "consensusMode": {
+      "arbiterOption": "アービター統合（高速）",
+      "debateOption": "ディベート 1 ラウンド（低速、コスト約 2 倍）",
+      "description": "評議会メンバーが合意に至る方法",
+      "label": "合意モード"
+    },
+    "councilEnabled": {
+      "confirmButton": "有効にする",
+      "confirmMessage": "実行ごとに {{engine}} に加えて Claude と Codex が起動されます。トークン使用量とクレジット/API コストが大幅に増加する可能性があります。追加の費用を許容できる場合のみ有効にしてください。",
+      "confirmTitle": "評議会プランニングを有効にしますか？",
+      "description": "タスクの計画のために Pi と一緒に Claude/Codex を起動します。トークン使用量とクレジット/API コストが増加します。",
+      "label": "評議会プランニングを有効にする"
+    },
+    "councilMembers": {
+      "description": "評議会プランニングに参加するエージェント",
+      "label": "メンバー",
+      "notDetected": "（未検出）"
+    },
+    "councilTimeout": {
+      "description": "各エージェントを待機する時間（{{min}}〜{{max}}）",
+      "label": "メンバーごとのタイムアウト（秒）"
+    },
+    "customTheme": {
+      "createButton": "テーマを作成",
+      "description": "現在のテーマを複製するか、作成したテーマを編集します",
+      "editButton": "テーマを編集",
+      "label": "カスタムテーマ"
+    },
+    "darkTheme": {
+      "description": "システムがダークモードのときに使用されます",
+      "label": "ダークテーマ"
+    },
+    "desktopNotifications": {
+      "description": "表示していないワークスペースで Pi が完了、失敗、または承認待ちになったときに通知します",
+      "label": "デスクトップ通知"
+    },
+    "editor": {
+      "description": "このコンピュータで検出されたエディタ。ターミナルエディタはプロジェクトのターミナルパネルのエディタタブで開きます。",
+      "label": "ファイルを開くエディタ",
+      "missingNote": "保存されたエディタが見つかりません。ファイルはシステムの既定のエディタで開きます。",
+      "rescan": "再スキャン",
+      "systemDefault": "システムの既定",
+      "terminalOption": "{{name}}（{{tag}}）",
+      "terminalTag": "ターミナル"
+    },
+    "keepAwake": {
+      "description": "このコンピュータのスリープを防止します。画面のオフは許可されます。ノートパソコンの蓋を閉じた場合はスリープします。",
+      "label": "このコンピュータをスリープさせない",
+      "modes": {
+        "always": "常時",
+        "off": "オフ",
+        "whileWorking": "エージェントの作業中"
+      },
+      "status": {
+        "holding": "状態: このコンピュータをスリープさせていません",
+        "off": "状態: オフ",
+        "unsupported": "状態: このシステムでは Pi Desktop はスリープを防止できません。電源マネージャーも systemd のスリープロックも見つかりませんでした。",
+        "waitingForWork": "状態: 作業待ち"
+      }
+    },
+    "language": {
+      "description": "メニュー、ボタン、メッセージの言語",
+      "label": "言語",
+      "labelWithEnglish": "{{label}}（{{english}}）",
+      "optionLabel": "{{nativeName}}（{{name}}）",
+      "system": "システムの既定（{{language}}）"
+    },
+    "lightTheme": {
+      "description": "システムがライトモードのときに使用されます",
+      "label": "ライトテーマ"
+    },
+    "minimizeToTrayOnClose": {
+      "description": "ウィンドウを閉じたときに終了せず、システムトレイで Pi Desktop を実行し続けます（Windows および Linux）",
+      "label": "閉じるときにトレイに最小化"
+    },
+    "openToHomeOnLaunch": {
+      "description": "オン: フルのホームランチャー（統計、最近の項目、フォルダを開く）。オフ: 空のセッションの中央プロンプトとプロジェクトピッカー付きでチャットを開きます。",
+      "label": "起動時にホーム画面を開く"
+    },
+    "permissionMode": {
+      "description": "Pi のアクションに対する既定の安全モード",
+      "label": "権限モード"
+    },
+    "permissionRules": {
+      "description": "上記のモードに対するツールごとの詳細な上書き設定",
+      "exportFailed": "エクスポートに失敗しました",
+      "importFailed": "インポートに失敗しました",
+      "label": "権限ルール",
+      "removeWorkspaceConfirmMessage": "このワークスペースの .pi-desktop/permission-rules.json を削除しますか？グローバルの権限ルールが再び適用されます。",
+      "removeWorkspaceConfirmTitle": "ワークスペースのルールを削除",
+      "saveError_global": "設定は保存されましたが、グローバルの権限ルールが保存されませんでした: {{error}}",
+      "saveError_workspace": "設定は保存されましたが、ワークスペースの権限ルールが保存されませんでした: {{error}}",
+      "scopeTabListAriaLabel": "権限ルールのスコープ",
+      "workspaceScopeTab": "このワークスペース"
+    },
+    "resumeLastSession": {
+      "description": "ワークスペースを開くときに、新しいセッションを開始せず最新のセッションを続行します",
+      "label": "最後のセッションを再開"
+    },
+    "runOnStartup": {
+      "description": "コンピュータにログインしたときに Pi Desktop を自動的に起動します（インストール版で有効）",
+      "label": "スタートアップで実行",
+      "ownDataFolder": "このウィンドウは独自のデータフォルダを使用しています。ログイン時に起動できるのはメインの Pi Desktop のみです。"
+    },
+    "sections": {
+      "agentConfiguration": "エージェント設定",
+      "appearance": "外観",
+      "behavior": "動作",
+      "chatImport": "チャットのインポート",
+      "customModels": "カスタムモデル",
+      "editor": "エディタ",
+      "multiAgentCouncilPlanning": "マルチエージェント評議会プランニング",
+      "typesafe": "TypeSafe Jev",
+      "voiceDictation": "音声入力"
+    },
+    "shortcuts": {
+      "actionWithShortcut": "{{action}}（{{shortcut}}）",
+      "commandPalette": "コマンドパレット",
+      "commitPush": "レビュー / コミットしてプッシュ",
+      "description": "ショートカットをクリックし、Cmd または Ctrl を含む新しい組み合わせを押します。変更は即時に適用され、保存すると再起動後も維持されます。セッションナビゲーションは現在のプロジェクトで開いているセッションを巡回します。その他のネイティブメニューおよびエディタのショートカットは変更されません。Esc で記録をキャンセルします。任意のアプリからの音声入力ショートカットは、他のアプリが前面にある場合でも動作し、保存時に適用されます。",
+      "disable": "無効にする",
+      "disableAction": "{{action}} のショートカットを無効にする",
+      "disabled": "無効",
+      "duplicate": "{{action}} と {{other}} が同じショートカットを使用しています。別の組み合わせを選択してください。",
+      "globalDictation": "どのアプリからでも音声入力: 押して開始または停止",
+      "globalUnsaved": "この変更を適用するには保存してください。下のシステム登録は保存済みの設定のままです。",
+      "heading": "キーボードショートカット",
+      "inUse": "{{shortcut}} は既に {{action}} で使用されています。別の組み合わせを選択してください。",
+      "invalid": "Cmd または Ctrl と、英字、数字、記号キー、Space、または F1〜F12 を組み合わせてください。",
+      "modelSelector": "モデルセレクター",
+      "nextProject": "次のプロジェクト",
+      "nextSession": "次の開いているセッション",
+      "notes": "ノートピッカー",
+      "openQuickChat": "Quick Chat を開く",
+      "pressKeys": "組み合わせを押してください…",
+      "previousProject": "前のプロジェクト",
+      "previousSession": "前の開いているセッション",
+      "pushToTalk": "音声入力: 押している間だけ話す",
+      "quickChat": "Quick Chat (グローバル)",
+      "quickChatDescription": "どのアプリからでも Quick Chat を表示または非表示にします。ショートカットを選択するまでオフです。",
+      "registrationActive": "保存および登録済みのシステムショートカット: {{shortcut}}",
+      "registrationDisabled": "保存済みのショートカット: 無効。システムショートカットは登録されていません。",
+      "registrationFailed": "保存済みのショートカット {{shortcut}} は有効ではありません。別のアプリが使用しているか、システムショートカットの登録が利用できない可能性があります。別のショートカットを選択するか、保存して再試行してください。",
+      "registrationLoading": "システムショートカットの登録を確認しています…",
+      "registrationUnknown": "システム登録の状態を読み取れませんでした。ショートカットを保存しても有効になるとは限りません。",
+      "reserved": "この組み合わせはネイティブメニューまたはエディターの操作に予約されています。",
+      "reset": "ショートカットをリセット",
+      "sidebar": "サイドバー",
+      "thinkingBlocks": "シンキングブロック: すべて折りたたむ/展開する"
+    },
+    "showThinking": {
+      "description": "応答にモデルのシンキングブロックを表示します",
+      "label": "シンキングを表示"
+    },
+    "singleDollarMath": {
+      "description": "$x$ のような単一のドル記号で囲まれたテキストを数式として解釈します。そのため、$5 や $10 のような金額が誤って数式として表示されることがあります。",
+      "label": "単一 $ の数式"
+    },
+    "suggestNextSteps": {
+      "description": "ターンの終了時に、{{agent}} が最大 3 つの次のステップ (不足しているテストや確認できなかった作業など) を提案できます。ステップをクリックするとメッセージボックスに入力されます。保存後に開始するセッションに適用されます。",
+      "label": "次のステップを提案"
+    },
+    "terminalFontSize": {
+      "description": "ターミナルパネルのフォントサイズ",
+      "label": "ターミナルのフォントサイズ"
+    },
+    "theme": {
+      "deleteConfirmMessage": "テーマ \"{{themeName}}\" を削除しますか？この操作は元に戻せません。",
+      "deleteConfirmTitle": "テーマを削除",
+      "description": "アプリケーションの配色",
+      "editNotFoundError": "編集する現在のテーマが見つかりませんでした",
+      "exportNotFoundError": "エクスポートする現在のテーマが見つかりませんでした",
+      "label": "テーマ",
+      "systemOption": "システム"
+    },
+    "themeActions": {
+      "browseGalleryButton": "ギャラリーを見る",
+      "description": "URL からテーマをインポート、エクスポート、またはインストールします",
+      "label": "テーマの操作"
+    },
+    "typesafe": {
+      "apiKey": {
+        "environment": "TYPESAFE_API_KEY は Pi Desktop の起動環境に既に設定されています。Pi と OMP はその値を使用します。",
+        "invalid": "有効な API キーではありません。スペースを入れずにもう一度貼り付けてください。",
+        "label": "API キー",
+        "nextSession": "新しいセッションにキーが適用されます。開いているセッションにキーを適用するには再起動してください。",
+        "placeholder": "TypeSafe API キーを貼り付けてください",
+        "remove": "キーを削除",
+        "save": "保存",
+        "saved": "保存しました。あなたのユーザーアカウントのみが読み取れます。"
+      },
+      "intro": "Jev は TypeSafe の判断モデルです。API キーを保存し、ここで Jev スキルをインストールします。Pi と OMP はキーを尋ねずに使用します。Pi Desktop 自体は TypeSafe を呼び出しません。",
+      "links": {
+        "agentSkill": "Jev スキルガイド",
+        "apiKeys": "API キーを取得",
+        "introduction": "TypeSafe ドキュメント"
+      },
+      "skill": {
+        "install": "インストール",
+        "installed": "インストール済み ({{version}})",
+        "installedElsewhere": "Pi Desktop 外でインストールされています。インストールしたツールで管理してください。",
+        "label": "Jev スキル",
+        "location": "場所: {{directory}}",
+        "notInstalled": "未インストールです。Pi と OMP に TypeSafe の使用方法を教えます。",
+        "remove": "スキルを削除",
+        "update": "{{version}} に更新"
+      }
+    },
+    "uiFontFamily": {
+      "description": "リストからフォントを選択します。インストールされていないフォントはシステムフォントにフォールバックします。「デフォルトフォント」を選択するとデフォルトに戻ります。ターミナルとコードエディターは変更されません。",
+      "label": "UI フォント",
+      "placeholder": "デフォルトフォント"
+    },
+    "uiFontSize": {
+      "description": "チャット、パネル、サイドバー — ターミナルとコードエディターを除く",
+      "label": "UI フォントサイズ"
+    },
+    "unreadableFile": {
+      "detail": "ファイル: {{path}}\n\nこのファイルを修正するか、削除してデフォルト設定でやり直してください。",
+      "message": "{{product}} は設定ファイルを読み取れません。デフォルト設定を使用しており、設定への変更を保存できません。",
+      "title": "設定ファイルの問題"
+    },
+    "voice": {
+      "device": {
+        "auto": "自動",
+        "cpu": "CPU",
+        "gpu": "GPU"
+      },
+      "downloading": "{{done}} / {{total}} ファイルをダウンロード中",
+      "englishOnly": "英語のみ",
+      "getVersion": "{{version}} を入手",
+      "gpuUnnamed": "GPU",
+      "install": "インストール",
+      "intro": "マイクに向かって話すと、Pi Desktop がコンピューター上で音声をテキストに変換します。ダウンロードするモデルを選択してください。選択するまでモデルはダウンロードされません。",
+      "multilingual": "多言語",
+      "precision": {
+        "fp16": "GPU バージョン (fp16)",
+        "int8": "CPU バージョン (int8)"
+      },
+      "remove": "削除",
+      "restartRequired": "この変更を適用するには Pi Desktop を再起動してください。",
+      "runOn": "実行環境",
+      "runtimeCpu": "各モデルの CPU バージョンを使用してプロセッサ (CPU) で実行されます。",
+      "runtimeCpuNoGpu": "使用可能なグラフィックスカードが見つからないため、各モデルの CPU バージョンを使用してプロセッサ (CPU) で音声機能を実行します。",
+      "runtimeGpu": "各モデルの GPU バージョンを使用してグラフィックスカード ({{name}}) で実行されます。",
+      "selected": "使用中",
+      "server": {
+        "address": "サーバーアドレス",
+        "addressInvalid": "ユーザー名、クエリ、または # を含まない http:// または https:// のアドレスを入力してください。",
+        "addressPlaceholder": "https://speech.example.com/v1",
+        "addressTip": "録音した音声はテキストに変換するためにこのアドレスに送信されます。",
+        "intro": "話すのをやめるたびに、Pi Desktop は発言内容をこのサーバーに送信し、返されたテキストを追加します。サーバーは OpenAI 互換の文字起こしリクエストを受け付ける必要があります。",
+        "key": "API キー (任意)",
+        "keyInvalid": "API キーのようには見えません。スペースや改行を含めずに貼り付けてください。",
+        "keyPlaceholder": "サーバーの API キーを貼り付けてください",
+        "keyRemove": "削除",
+        "keySave": "キーを保存",
+        "keySaved": "キーを保存しました",
+        "language": "言語",
+        "languagePlaceholder": "自動検出",
+        "model": "モデル",
+        "modelPlaceholder": "サーバー上のモデル名",
+        "notReady": "このサーバーで音声入力するには、アドレスとモデルを入力してください。",
+        "prompt": "プロンプト",
+        "promptPlaceholder": "文字起こし用の任意の単語やスタイル",
+        "ready": "音声入力はこのサーバーを使用します。",
+        "save": "保存"
+      },
+      "sizeMb": "約 {{mb}} MB",
+      "transcribe": "文字起こし",
+      "transcriber": {
+        "local": "このコンピューター上",
+        "server": "選択したサーバー上"
+      },
+      "use": "使用"
+    }
+  },
+  "sidebar": {
+    "archived": {
+      "collapseTitle": "アーカイブ済みセッションを折りたたむ",
+      "expandTitle": "アーカイブ済みセッションを展開",
+      "heading_other": "アーカイブ済み ({{count}})"
+    },
+    "header": {
+      "closeSidebar": "サイドバーを閉じる",
+      "homeAriaLabel": "ホーム",
+      "homeTitle": "ホーム (Esc でランチャー)"
+    },
+    "nav": {
+      "activitySection": "アクティビティ",
+      "chat": "チャット",
+      "missionControl": "ミッションコントロール",
+      "missionControlTitle": "すべてのバックグラウンド セッションとワークフロー",
+      "newTaskTitle": "新しい {{agent}} セッションでタスクを開始",
+      "sessions": "セッション",
+      "sessionsTitle": "このプロジェクトのセッション",
+      "timeline": "タイムライン",
+      "timelineTitleWithProject": "{{project}} のタイムライン",
+      "workflows": "ワークフロー",
+      "workflowsTitleNoProject": "すべてのワークフロー実行（プロジェクトが開かれていません）",
+      "workflowsTitleWithProject": "{{project}} のワークフロー実行",
+      "workspaceSection": "ワークスペース"
+    },
+    "newSessionButton": {
+      "label": "新しいセッション",
+      "openProjectToBegin": "開始するにはプロジェクトを開いてください",
+      "shortcutKbd": "Ctrl N",
+      "startsIn": "{{project}} で開始",
+      "titleNoProject": "先にプロジェクトを開いてください",
+      "titleWithShortcut": "このプロジェクトで新しいセッションを開始 (Ctrl/Cmd+N)"
+    },
+    "openProjectFolder": {
+      "ariaLabel": "プロジェクト フォルダーを開く",
+      "titleWithShortcut": "プロジェクト フォルダーを開く (Ctrl/Cmd+O)"
+    },
+    "promptsWaitingInOtherWorkspaces_other": "他のワークスペースで {{count}} 件の Pi プロンプトが待機中",
+    "recentSessions": {
+      "emptyInProject": "このプロジェクトにはまだセッションがありません。",
+      "emptyNoProject": "プロジェクトを開くとセッションが表示されます。",
+      "headingNoProject": "最近のセッション",
+      "headingWithProject": "{{project}} の最近のセッション",
+      "startOneNow": "今すぐ開始",
+      "viewAll": "すべて表示"
+    },
+    "sessionNamePlaceholder": "セッション名",
+    "sessionRow": {
+      "tooltipActive": "{{title}}\n\nクリックで開く · ダブルクリックで名前変更 · 右クリックで操作",
+      "tooltipInactive": "{{title}}\n\nクリックで開く · 右クリックで操作"
+    },
+    "tools": {
+      "allWorkflows": "すべてのワークフロー",
+      "allWorkflowsTitle": "すべてのプロジェクトのワークフロー実行",
+      "diagnostics": "診断",
+      "notes": "ノート",
+      "packages": "パッケージ",
+      "quickChatTitleNoShortcut": "クイック チャットを開きます。設定 > キーボード ショートカットでショートカットを設定してください。",
+      "quickChatTitleWithShortcut": "クイック チャットを開く ({{shortcut}})",
+      "sectionLabel": "ツール"
+    },
+    "workflowRunsForSession": "このセッションのワークフロー実行",
+    "workspaceMenu": {
+      "changeFolder": "フォルダーを変更…",
+      "rename": "名前を変更"
+    },
+    "workspaceSwitcher": {
+      "namePlaceholder": "ワークスペース名",
+      "noWorkspace": "ワークスペースなし",
+      "openProjectEllipsis": "プロジェクトを開く…",
+      "tabClosedTitle": "タブは閉じられました · クリックして再度開く",
+      "triggerTitle": "クリックで切り替え · ダブルクリックで名前変更 · 右クリックでオプション"
+    }
+  },
+  "skills": {
+    "emptyHint": "スキル パッケージをインストールするか、.pi/skills/ にスキルを作成してください",
+    "emptyOmp": "~/.omp/agent/skills、~/.claude/skills、またはプロジェクトの .omp/skills にスキルが見つかりません",
+    "emptyPi": "~/.pi/agent/skills またはプロジェクトの .pi/skills にスキルが見つかりません",
+    "emptyTitle": "スキルが見つかりません",
+    "groups": {
+      "actions": "グループの操作",
+      "delete": "グループを削除",
+      "deleteConfirmMessage": "グループ「{{name}}」を削除しますか？スキルはインストールされたままで、メイン リストに戻ります。",
+      "deleteConfirmTitle": "グループを削除しますか？",
+      "emptyGroup": "スキルはまだありません。スキルを選択して、このグループを選んでください。",
+      "groupLabel": "グループ",
+      "moveDown": "下に移動",
+      "moveUp": "上に移動",
+      "namePlaceholder": "グループ名",
+      "newGroup": "新しいグループ",
+      "newGroupOption": "新しいグループ…",
+      "noGroup": "グループなし",
+      "noMatches": "検索に一致するスキルはありません",
+      "noneAvailable": "現在のエンジンには、これらのスキルのいずれもインストールされていません。",
+      "rename": "グループ名を変更",
+      "searchPlaceholder": "スキルを検索",
+      "tip": "スキルをグループに整理できます。"
+    },
+    "providedByPlugin": "インストール済みプラグインによって提供",
+    "refreshAriaLabel": "スキルを更新",
+    "runButton": "実行",
+    "selectPrompt": "スキルを選択して SKILL.md を表示"
+  },
+  "stats": {
+    "heatmap": {
+      "dayTooltip_other": "{{date}} — {{count}} 件のメッセージ"
+    },
+    "modelLegend": {
+      "empty": "この期間のモデル使用量はありません。",
+      "tokenBreakdown": "{{input}} 入力 · {{output}} 出力 · {{cache}} キャッシュ"
+    },
+    "overview": {
+      "activeDaysLabel": "アクティブ日数",
+      "currentStreakLabel": "現在の連続日数",
+      "favoriteModelLabel": "お気に入りモデル",
+      "longestStreakLabel": "最長連続日数",
+      "messagesLabel": "メッセージ",
+      "peakHourLabel": "ピーク時間",
+      "sessionsLabel": "セッション",
+      "streakDays_other": "{{count}} 日",
+      "totalTokensLabel": "合計トークン"
+    },
+    "ranges": {
+      "oneYear": "1年",
+      "sevenDays": "7日",
+      "sixMonths": "6か月",
+      "thirtyDays": "30日",
+      "threeMonths": "3か月"
+    },
+    "tabs": {
+      "models": "モデル",
+      "overview": "概要"
+    },
+    "tokenChart": {
+      "barTooltip": "{{label}} — {{tokens}} トークン",
+      "empty": "この期間のトークン使用量はありません。"
+    }
+  },
+  "status": {
+    "agentSection": {
+      "title": "{{agent}} エージェント"
+    },
+    "compactButton": {
+      "compact": "コンテキストを圧縮",
+      "compacting": "圧縮中…",
+      "title": "会話を要約して圧縮し、コンテキストを解放します"
+    },
+    "contextSection": {
+      "title": "コンテキスト使用量"
+    },
+    "errorCopied": "コピーしました",
+    "errorCopy": "コピー",
+    "extensionsSection": {
+      "title": "拡張機能"
+    },
+    "header": {
+      "title": "システム ステータス"
+    },
+    "mcpSection": {
+      "title": "MCP サーバー"
+    },
+    "noExtensionsOrSkills": "読み込まれている拡張機能やスキルはありません",
+    "noMcpServers": "MCP サーバーは設定されていません",
+    "pidLabel": "(PID: {{pid}})",
+    "processStatus": {
+      "error": "エラー",
+      "running": "実行中",
+      "starting": "起動中",
+      "stopped": "停止"
+    },
+    "promptTemplatesSection": {
+      "title": "プロンプト テンプレート"
+    },
+    "row": {
+      "cost": "コスト",
+      "error": "エラー",
+      "messages": "メッセージ",
+      "model": "モデル",
+      "name": "名前",
+      "path": "パス",
+      "provider": "プロバイダー",
+      "session": "セッション",
+      "status": "ステータス",
+      "tokens": "トークン",
+      "usage": "使用量",
+      "window": "ウィンドウ"
+    },
+    "scope": {
+      "cli": "CLI",
+      "global": "グローバル",
+      "package": "パッケージ",
+      "project": "プロジェクト"
+    },
+    "skillCommandsSection": {
+      "title": "スキル コマンド"
+    },
+    "trigger": {
+      "title": "システム ステータス"
+    },
+    "usage": {
+      "accountNumber": "アカウント {{number}}",
+      "accountsWithoutUsage_other": "使用量データのないアカウント {{count}} 件",
+      "capacity_other": "{{used}} / {{count}} アカウントを使用中",
+      "disabled": "無効になっています。再度サインインして復元してください。",
+      "disabledSince": "{{time}} に無効になりました。再度サインインして復元してください。",
+      "fetched": "{{time}} に取得",
+      "noAccounts": "使用量を報告するサインイン済みアカウントはありません",
+      "noLimits": "制限は報告されていません",
+      "resetsExpire": "最も早い有効期限は {{duration}} 後",
+      "resetsIn": "{{duration}} 後にリセット",
+      "savedResets_other": "保存済みリセット {{count}} 件",
+      "unknownAmount": "不明",
+      "usableNow_other": "現在使用可能 {{count}} 件"
+    },
+    "usageSection": {
+      "title": "使用量制限"
+    },
+    "workspaceSection": {
+      "title": "ワークスペース"
+    }
+  },
+  "statusBar": {
+    "compact": "圧縮",
+    "compactContextTitle": "コンテキストを圧縮 — 会話を要約して空き容量を増やします",
+    "compacting": "圧縮中…",
+    "contextUsage": "コンテキスト: {{tokens}} / {{contextWindow}} トークン",
+    "followUpQueued_other": "フォローアップ {{count}} 件が待機中",
+    "gitBranch": "Git ブランチ: {{branch}}",
+    "hideTerminal": "ターミナルを非表示",
+    "openWorkflowRuns": "ワークフロー実行を開く",
+    "piError": "{{agent}} エラー",
+    "piRunning": "{{agent}} 実行中 (PID: {{pid}})",
+    "piStarting": "{{agent}} 起動中",
+    "piStopped": "{{agent}} 停止",
+    "showTerminal": "ターミナルを表示",
+    "steerQueued_other": "ステア {{count}} 件が待機中",
+    "streaming": "ストリーミング中",
+    "waitingOnPromptElsewhere": "{{agent}} は別のワークスペースでプロンプトの回答を待っています。切り替えて回答してください",
+    "workflowCount_other": "{{count}} 件のワークフロー",
+    "workflowsFallback": "ワークフロー"
+  },
+  "store": {
+    "confirm": {
+      "changeAnywayLabel": "このまま変更",
+      "changeFolderMessage": "このセッションで Pi の応答がまだ完了していません。プロジェクト フォルダーを変更すると Pi が再起動し、応答が停止します。Pi が既にセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "cloneAnywayLabel": "このままクローン",
+      "cloneMessage": "このセッションで Pi の応答がまだ完了していません。このブランチをクローンすると応答が停止します。Pi がすでにセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "closeInPlaceLinkedTaskMessage": "「{{name}}」を閉じますか？リポジトリとそのファイルは変更されません。",
+      "closeIsolatedLinkedTaskMessage": "「{{name}}」を閉じますか？このタスクのクリーンなワークツリーは削除されます。未コミットの変更があるワークツリーはディスクに残ります。ブランチは保持されます。",
+      "closeManagedWorktreeMessage": "「{{name}}」を閉じますか？クリーンなワークツリーは削除されます。未コミットの変更があるタブはディスクに保持されます。",
+      "closeSessionTabMessage": "このセッションで Pi はまだ作業中です。タブを閉じるとランタイムが停止します。保存されたメッセージはセッションから引き続き利用できます。",
+      "closeSessionTabTitle": "セッションタブを閉じますか？",
+      "closeTabLabel": "タブを閉じる",
+      "closeUnmanagedWorktreeMessage": "「{{name}}」を閉じますか？この既存のワークツリーとそのファイルはディスクに残ります。",
+      "forkAnywayLabel": "それでもフォーク",
+      "forkMessage": "このセッションで Pi の応答がまだ完了していません。このセッションをフォークすると応答が停止します。Pi がすでにセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "keepInSidebarHint": "「サイドバーに残す」はタブのみを閉じます。「{{name}}」はサイドバーに残り、{{agent}} は実行を続けます。タブを再度開くには、サイドバーで選択してください。",
+      "keepInSidebarLabel": "サイドバーに残す",
+      "keepUntrustedLabel": "信頼しないままにする",
+      "keepWorkingLabel": "作業を続ける",
+      "newMessage": "このセッションで Pi の応答がまだ完了していません。新しいセッションを開始すると応答が停止します。Pi がすでにセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "okLabel": "OK",
+      "permissionModeMessage": "このセッションで Pi の応答がまだ完了していません。権限モードを変更すると Pi が再起動して応答が停止します。Pi がすでにセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "removeWorkspaceMessage": "サイドバーから「{{name}}」を削除しますか？{{agent}} プロセスは停止しますが、ディスク上のファイルは変更されません。",
+      "removeWorkspaceTitle": "ワークスペースを削除",
+      "startAnywayLabel": "それでも開始",
+      "stillWorkingTitle": "Pi はまだ作業中です",
+      "switchAnywayLabel": "それでも切り替える",
+      "switchMessage": "このセッションで Pi の応答がまだ完了していません。別のセッションを開くと応答が停止します。Pi がすでにセッションに書き込んだ内容は保持されますが、応答の残り（実行中のツール呼び出しを含む）は破棄されます。",
+      "trustWorkspaceMessage": "このワークスペースは、Pi が確認プロンプトをスキップできるようにする許可ルールを含む権限ルール（.pi-desktop/permission-rules.json）を定義しています。このワークスペースを信頼するまで、これらの許可ルールは無視されます。拒否ルールは常に適用されます。信頼できるソースのワークスペースのみを信頼してください。",
+      "trustWorkspaceTitle": "このワークスペースを信頼しますか？",
+      "workspaceMessage": "このセッションで Pi の応答がまだ完了していません。切り替え後も作業は続きます。応答はセッションに保存され、戻ると復元されます。離れている間に Pi が表示したプロンプトは保留され、戻ったときに表示されます。",
+      "workspaceRulesNoticeMessage": "このワークスペースは独自の権限ルール（.pi-desktop/permission-rules.json）を定義しています。ここで作業している間は拒否ルールが Pi を制限し、それ以外ではグローバルルールが適用されます。",
+      "workspaceRulesNoticeTitle": "ワークスペースの権限ルール"
+    },
+    "messages": {
+      "addRepositoryError": "リポジトリを追加できませんでした：{{detail}}",
+      "arbiterFailed": "Arbiter が失敗しました：{{detail}}",
+      "archiveError": "アーカイブエラー：{{detail}}",
+      "cannotActivateSession": "セッションをアクティブにできません",
+      "cannotCreateSession": "セッションを作成できません",
+      "changeFolderError": "フォルダー変更エラー：{{detail}}",
+      "cloneError": "セッションをクローンできませんでした：{{detail}}",
+      "closeSessionError": "セッションを閉じる際のエラー：{{detail}}",
+      "compactingContext": "コンテキストを圧縮中（{{reason}}）...",
+      "compactionAborted": "圧縮を中止しました。",
+      "contextCompacted": "コンテキストを圧縮しました。",
+      "councilFailed": "Council が失敗しました：{{detail}}",
+      "councilNoQuorum": "どのコンサルタントも計画を作成できませんでした（すべてタイムアウトまたはエラー）。Council を中止しました。",
+      "councilOpenElsewhere": "別のチャットで Council の実行が開いています。先にそこで承認またはキャンセルしてください。",
+      "createWorkspaceError": "ワークスペース作成エラー：{{detail}}",
+      "defaultTaskLabel": "タスク",
+      "deleteError": "削除エラー：{{detail}}",
+      "editedSessionName": "{{title}}（編集済み）",
+      "editResendError": "メッセージを編集して再送信できませんでした：{{detail}}",
+      "error": "エラー：{{detail}}",
+      "followUpError": "フォローアップエラー：{{detail}}",
+      "forkError": "セッションを分岐できませんでした：{{detail}}",
+      "imageFallbackName": "画像 {{index}}",
+      "installedPackage": "{{spec}} をインストールしました。読み込むには Pi を再起動してください。",
+      "installFailed": "インストールに失敗しました",
+      "messageNotInSession": "保存されたセッションにこのメッセージは含まれていません。",
+      "modelError": "モデルエラー：{{detail}}",
+      "modelsFileNotLoaded": "モデルファイルはまだ読み込まれていません。もう一度お試しください。",
+      "newIsolatedTabError": "新しい独立タブ作成エラー：{{detail}}",
+      "newSessionError": "新しいセッションのエラー：{{detail}}",
+      "notAFolder": "プロジェクトとして開けません — フォルダーではありません：{{path}}",
+      "notGitRepository": "このプロジェクトは Git リポジトリではありません。別の会話を始めるには「新しいセッション」を使用し、独立したタブを使うには Git プロジェクトを開いてください。",
+      "openFolderError": "フォルダーを開く際のエラー：{{detail}}",
+      "pinError": "ピン留めエラー：{{detail}}",
+      "removedPackage": "{{spec}} を削除しました",
+      "removePackageFailed": "削除に失敗しました",
+      "removeWorkspaceError": "ワークスペース削除エラー：{{detail}}",
+      "retrying": "再試行中（{{attempt}}/{{maxAttempts}} 回目）：{{detail}}",
+      "reusedWorktree": "関連する既存の Git ワークツリーが見つかったため、そこでタスクを続行しました。",
+      "steerError": "ステアリングエラー：{{detail}}",
+      "switchSessionError": "セッション切り替えエラー：{{detail}}",
+      "switchWorkspaceError": "ワークスペース切り替えエラー：{{detail}}",
+      "tabClosedWorktreePreserved": "タブを閉じましたが、未コミットの変更があるワークツリーは {{path}} に保持されました",
+      "tabFromLastCommit": "このタブは最後のコミットから開始します。未コミットのファイルは元のタブに残ります。",
+      "taskLaunchError": "タスク起動エラー：{{detail}}",
+      "truncatedHistory_other": "パフォーマンスのため、{{total}} 件中最新の {{count}} 件のメッセージを表示しています。古いターンはディスク上のセッションファイルに残っています。",
+      "unarchiveError": "アーカイブ解除エラー：{{detail}}",
+      "unknownError": "不明なエラー",
+      "unpinError": "ピン留め解除エラー：{{detail}}",
+      "updatedAllPackages": "パッケージを更新しました。読み込むには Pi を再起動してください。",
+      "updatedPackage": "{{spec}} を更新しました。読み込むには Pi を再起動してください。",
+      "updatePackageFailed": "更新に失敗しました",
+      "writeFailed": "書き込みに失敗しました"
+    },
+    "promptsWaiting_other": "{{count}} 件の Pi プロンプトが待機中"
+  },
+  "taskLauncher": {
+    "closeAriaLabel": "タスクランチャーを閉じる",
+    "footerNote": "タスクは新しいセッションで実行され、別の場所に切り替えてもバックグラウンドで続行されます。一致する既存の PR/タスクワークツリーは再利用されます。Ctrl/Cmd+Enter で開始します。",
+    "isolatedWorktree": {
+      "description": "一致するローカル PR/タスクワークツリーを再利用し、ない場合は新しく作成します。元のプロジェクトは変更されません。",
+      "label": "独立した Git ワークツリーを使用"
+    },
+    "openProjectFirst": "先にプロジェクトを開いてください",
+    "starting": "開始中…",
+    "startTask": "タスクを開始",
+    "subtitle": "新しい {{agent}} セッションを開始し、タスクをすぐに送信します。",
+    "task": "タスク",
+    "taskPlaceholder": "失敗しているテストを修正し、根本原因を説明し、レビュー用の変更を準備してください…"
+  },
+  "terminal": {
+    "clearAriaLabel": "ターミナルをクリア",
+    "clearTitle": "クリア",
+    "hideTitle": "ターミナルを隠す（シェルは実行を続けます）",
+    "maximizeLabel": "ターミナルを最大化",
+    "restartHint": "任意のキーを押して新しいシェルを起動",
+    "restoreLabel": "ターミナルを元に戻す",
+    "tabs": {
+      "editor": "エディター",
+      "shell": "ターミナル"
+    },
+    "title": "ターミナル"
+  },
+  "themes": {
+    "builtin": {
+      "breeze-claudius": "Breeze Claudius",
+      "breeze-dark": "Breeze Dark",
+      "breeze-light": "Breeze Light",
+      "dark": "ダーク",
+      "gruvbox": "Gruvbox",
+      "light": "ライト",
+      "nord": "Nord"
+    },
+    "editor": {
+      "advancedSummary": "詳細設定",
+      "authorLabel": "作成者（任意）",
+      "authorPlaceholder": "ギャラリーに表示されます",
+      "copySuffix": "{{name}} のコピー",
+      "createTitle": "テーマを作成",
+      "descriptionLabel": "説明（任意）",
+      "descriptionPlaceholder": "テーマについての1〜2文の説明",
+      "editTitle": "テーマを編集",
+      "kindLabel": "種類",
+      "nameLabel": "名前",
+      "renameCleanupWarning": "テーマは「{{name}}」として保存されましたが、古いバージョンを削除できず、一覧に残る可能性があります。",
+      "resetToDerivedTitle": "派生値にリセット",
+      "savingLabel": "保存中…",
+      "seedLabels": {
+        "accent": "アクセント",
+        "app": "アプリの背景",
+        "error": "エラー",
+        "success": "成功",
+        "surface": "サーフェス",
+        "text": "テキスト",
+        "warning": "警告"
+      },
+      "syntaxColorsSummary": "構文の色"
+    },
+    "gallery": {
+      "authorScreenshotLabel": "作成者のスクリーンショット",
+      "backAriaLabel": "すべてのテーマに戻る",
+      "detailSubtitle": "テーマの実際の色によるライブプレビュー",
+      "empty": "利用できるテーマはまだありません。",
+      "installingLabel": "インストール中…",
+      "loadError": "ギャラリーを読み込めませんでした: {{error}}",
+      "loading": "テーマを読み込み中…",
+      "screenshotAlt": "{{name}} のスクリーンショット",
+      "screenshotError": "スクリーンショットを読み込めませんでした。",
+      "screenshotLoading": "スクリーンショットを読み込み中…",
+      "showMore_other": "さらに表示（{{count}}）",
+      "subtitle": "pi-desktop-themes ギャラリーより — テーマをクリックすると詳細を表示します",
+      "title": "コミュニティテーマ",
+      "viewDetailsAria": "{{name}} の詳細を表示"
+    },
+    "kind": {
+      "dark": "ダーク",
+      "light": "ライト"
+    }
+  },
+  "thinking": {
+    "effort": "思考の強さ",
+    "effortWithLevel": "思考の強さ: {{level}}"
+  },
+  "time": {
+    "justNow": "たった今"
+  },
+  "timeline": {
+    "agentFinished": "エージェントが完了しました",
+    "agentStarted": "エージェントが処理を開始しました",
+    "assistantResponseComplete": "アシスタントの応答が完了しました",
+    "assistantResponseFailed": "アシスタントの応答に失敗しました",
+    "branchesHeading": "ブランチ",
+    "clearButton": "クリア",
+    "cloneBranchButton": "ブランチを複製",
+    "cloneBranchTitle": "現在のブランチを新しいセッションに複製",
+    "compactionComplete": "圧縮が完了しました",
+    "compactionStarted": "圧縮が開始されました",
+    "emptyHint": "エージェントのイベントがここにリアルタイムで表示されます",
+    "emptyTitle": "アクティビティはまだありません",
+    "externalPromptReceived": "外部プロンプトを受信しました",
+    "forkButton": "フォーク",
+    "forkFromTitle": "このメッセージから新しいセッションをフォーク",
+    "heading": "エージェントタイムライン",
+    "noForkMessages": "フォーク元にできる以前のメッセージはありません。",
+    "retryAttempt": "再試行 {{attempt}} 回目",
+    "retryComplete": "再試行が完了しました",
+    "sessionTreeHeading": "セッションツリー",
+    "tool": "ツール: {{tool}}"
+  },
+  "tools": {
+    "edit": {
+      "done": "{{target}} を編集しました",
+      "doneWithoutTarget": "ファイルを編集しました",
+      "label": "ファイルを編集",
+      "summaryFirst_other": "{{count}} 個のファイルを編集しました",
+      "summaryNext_other": "{{count}} 個のファイルを編集"
+    },
+    "fetch": {
+      "done": "{{target}} を取得しました",
+      "doneWithoutTarget": "URL を取得しました",
+      "label": "URL を取得",
+      "summaryFirst_other": "{{count}} 個の URL を取得しました",
+      "summaryNext_other": "{{count}} 個の URL を取得"
+    },
+    "list": {
+      "done": "{{target}} を一覧表示しました",
+      "doneWithoutTarget": "場所を一覧表示しました",
+      "label": "ファイルを一覧表示",
+      "summaryFirst_other": "{{count}} 個の場所を一覧表示しました",
+      "summaryNext_other": "{{count}} 個の場所を一覧表示"
+    },
+    "other": {
+      "summaryFirst_other": "{{count}} 個のツールを実行しました",
+      "summaryNext_other": "{{count}} 個のツールを実行"
+    },
+    "read": {
+      "done": "{{target}} を読み取りました",
+      "doneWithoutTarget": "ファイルを読み取りました",
+      "label": "ファイルを読み取り",
+      "summaryFirst_other": "{{count}} 個のファイルを読み取りました",
+      "summaryNext_other": "{{count}} 個のファイルを読み取り"
+    },
+    "run": {
+      "doneWithoutTarget": "コマンドを実行しました",
+      "label": "コマンドを実行",
+      "summaryFirst_other": "{{count}} 個のコマンドを実行しました",
+      "summaryNext_other": "{{count}} 個のコマンドを実行"
+    },
+    "search": {
+      "done": "{{target}} を検索しました",
+      "doneWithoutTarget": "クエリを検索しました",
+      "label": "検索",
+      "summaryFirst_other": "{{count}} 件のクエリを検索しました",
+      "summaryNext_other": "{{count}} 件のクエリを検索"
+    },
+    "summarySeparator": ", ",
+    "write": {
+      "done": "{{target}} を作成しました",
+      "doneWithoutTarget": "ファイルを作成しました",
+      "label": "ファイルを作成",
+      "summaryFirst_other": "{{count}} 個のファイルを作成しました",
+      "summaryNext_other": "{{count}} 個のファイルを作成"
+    }
+  },
+  "tray": {
+    "appearance": "外観",
+    "appearanceDark": "ダーク",
+    "appearanceLight": "ライト",
+    "language": "言語",
+    "show": "Pi Desktop を表示",
+    "stillRunningBody": "ウィンドウはシステムトレイに隠れました。トレイアイコンをクリックして再度開くか、終了を選択して終了してください。",
+    "stillRunningTitle": "Pi Desktop は実行中です",
+    "unavailableBody": "このデスクトップにはシステムトレイがないため、Pi Desktop はトレイに最小化されず通常どおり終了します。",
+    "unavailableTitle": "システムトレイを利用できません"
+  },
+  "voice": {
+    "models": {
+      "moonshine-base": {
+        "name": "Moonshine Base",
+        "note": "小型で高速な英語の音声入力。サイズと精度のバランスに優れています。"
+      },
+      "moonshine-tiny": {
+        "name": "Moonshine Tiny",
+        "note": "最小の英語モデル。低スペックなコンピューターでも最速です。"
+      },
+      "parakeet-v2": {
+        "name": "Parakeet V2",
+        "note": "英語で非常に高精度です。ダウンロードサイズは大きめです。"
+      },
+      "parakeet-v3": {
+        "name": "Parakeet V3",
+        "note": "最高精度。25言語に対応し自動検出機能があります。ダウンロードサイズは大きめです。"
+      },
+      "whisper-base": {
+        "name": "Whisper Base",
+        "note": "多くの言語に対応した小型モデル。"
+      },
+      "whisper-small": {
+        "name": "Whisper Small",
+        "note": "多くの言語でより高精度です。ダウンロードサイズは大きめです。"
+      }
+    }
+  },
+  "workflows": {
+    "agentGrid": {
+      "noTranscriptCaptured": "トランスクリプトは記録されていません",
+      "openTranscript": "トランスクリプトを開く"
+    },
+    "card": {
+      "activeCount_other": "· {{count}} 件アクティブ",
+      "agentsProgress": "{{done}}/{{total}} エージェント"
+    },
+    "control": {
+      "abortAriaLabel": "実行を中止",
+      "abortButtonLabel": "中止",
+      "dispatchFailed": "制御コマンドを {{agent}} に送信できませんでした。",
+      "extensionMissing": "このワークスペースの {{agent}} プロセスにワークフロー拡張機能が読み込まれていません。",
+      "notPermittedResume": "この実行は現在の状態では再開できません。",
+      "notPermittedStop": "この実行は現在の状態では中止できません。",
+      "notRunning": "このワークスペースでは {{agent}} が実行されていないため、ここから実行を制御できません。",
+      "pausedFallback": "一時停止",
+      "resumeAriaLabel": "実行を再開",
+      "resumeButtonLabel": "再開",
+      "resumeRequested": "再開をリクエストしました — ワークスペースで実行を再起動しています…",
+      "resumeTitle": "ワークスペースでワークフローを再開",
+      "stopRequested": "中止をリクエストしました — ワークスペースで実行を停止しています…",
+      "stopTitle": "ワークスペースでワークフローを停止",
+      "timeout": "{{agent}} から応答がありません。実行の状態が変わっている可能性があります — 更新して最新の状態を確認してください。",
+      "unavailable": "このワークスペースでは現在ワークフロー制御を利用できません。",
+      "unreachable": "このワークスペースのワークフロー制御パスに接続できませんでした。"
+    },
+    "detail": {
+      "backAriaLabel": "すべてのワークフロー実行",
+      "refreshAriaLabel": "実行を更新",
+      "statAgents": "エージェント",
+      "statCostTime": "コスト/時間",
+      "statTokens": "トークン",
+      "stepsHeading": "ステップ"
+    },
+    "panel": {
+      "activeCount_other": "{{count}} 件アクティブ",
+      "closeAriaLabel": "ワークフロー実行を閉じる",
+      "loading": "ワークフローを読み込み中…",
+      "maximizeAriaLabel": "ワークフローナビゲーターを最大化",
+      "noRunsForProject": "このプロジェクトの実行はありません",
+      "noRunsForSession": "このセッションの実行はありません",
+      "noRunsProjectDetail": "{{name}} のワークフロー実行は記録されていません。他のプロジェクトの実行はグローバル一覧に表示されます。",
+      "noRunsSessionDetail": "このセッションのワークフロー実行は記録されていません。以前のセッションの実行はグローバル一覧に表示されます。",
+      "noRunsYet": "実行はまだありません",
+      "recordedCount_other": "{{count}} 件記録",
+      "refreshAriaLabel": "ワークフロー実行を更新",
+      "restoreAriaLabel": "ワークフローナビゲーターを復元",
+      "runCommandHint": "チャットで <cmd>/workflows run …</cmd> を実行します。",
+      "stepTranscriptTitle": "ステップのトランスクリプト",
+      "thisProjectFallback": "このプロジェクト",
+      "workflowDetailTitle": "ワークフロー詳細"
+    },
+    "phaseStepper": {
+      "agentsProgress": "{{done}}/{{total}} エージェント"
+    },
+    "result": {
+      "characterCount_other": "{{count}} 文字",
+      "detailCount_other": "{{count}} 件の詳細",
+      "emptyObject": "ワークフローは空のオブジェクトを返しました。",
+      "emptyShape": "空",
+      "emptyValue": "空",
+      "fieldCount_other": "{{count}} 個のフィールド",
+      "itemCount_other": "{{count}} 件の項目",
+      "itemTitle": "項目 {{index}}",
+      "markdownReport": "Markdown レポート",
+      "moreItems_other": "他 {{count}} 件の項目",
+      "nestedHidden": "ネストされた詳細は非表示です",
+      "no": "いいえ",
+      "noAdditionalDetails": "追加の詳細はありません。",
+      "noDetails": "詳細なし",
+      "noItems": "項目なし",
+      "none": "なし",
+      "outputLabel": "出力",
+      "outputTitle": "ワークフロー出力",
+      "sectionCount_other": "{{count}} 個のセクション",
+      "yes": "はい"
+    },
+    "status": {
+      "aborted": "停止"
+    },
+    "tabs": {
+      "logs": "ログ",
+      "overview": "概要",
+      "results": "結果",
+      "script": "スクリプト"
+    },
+    "transcript": {
+      "backAriaLabel": "実行に戻る",
+      "defaultPhaseLabel": "ワークフローステップ",
+      "enableFullTranscriptsButton": "今後の実行で完全なトランスクリプトを有効にする",
+      "historyNotice": "ワークフローのキャプト履歴を表示しています。今後の実行では、すべての生の {{agent}} メッセージとツール結果を保持できます。",
+      "noTranscriptMessage": "このステップのトランスクリプトは保存されていません。",
+      "persistenceEnabled": "グローバルで有効になっています。次のワークフロー実行の前に {{agent}} を再読み込みしてください。",
+      "settingsUpdateFailed": "ワークフロー設定を更新できませんでした。",
+      "sourceCapturedHistory": "キャプトされたワークフロー履歴",
+      "sourceFullSession": "完全なセッショントランスクリプト",
+      "sourceNone": "トランスクリプトなし",
+      "stepPromptLabel": "ステップのプロンプト",
+      "stepResultLabel": "ステップの結果",
+      "subtitle": "{{phase}} · {{source}}"
+    }
+  },
+  "workspaceTabs": {
+    "closeSessionTab": "セッションタブを閉じる",
+    "closeTabAriaLabel": "{{name}} を閉じる",
+    "closeTools": "ツールを閉じる",
+    "newIsolatedTabAriaLabel": "新しい分離された Git タブ",
+    "newIsolatedTabTitle": "新しい分離された Git タブ（Git プロジェクトが必要）",
+    "newLinkedTaskAriaLabel": "新しいリンクされたタスク",
+    "newLinkedTaskTitle": "複数のリポジトリにわたる新しいリンクされたタスク",
+    "newSessionAriaLabel": "このプロジェクトで新しいセッション",
+    "newSessionFallback": "新しいセッション",
+    "sessions": "セッション",
+    "sessionTabTitleRenamable": "{{path}}\n\nダブルクリックで名前を変更 · 右クリックで操作",
+    "tools": "ツール"
+  }
+}

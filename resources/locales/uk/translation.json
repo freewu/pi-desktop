@@ -2385,6 +2385,10 @@
     }
   },
   "tray": {
+    "appearance": "Оформлення",
+    "appearanceDark": "Темна",
+    "appearanceLight": "Світла",
+    "language": "Мова",
     "show": "Показати Pi Desktop",
     "stillRunningBody": "Вікно згорнуто до системного трея. Натисніть значок у треї, щоб відкрити його, або виберіть «Вийти» для завершення роботи.",
     "stillRunningTitle": "Pi Desktop продовжує працювати",

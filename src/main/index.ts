@@ -1,4 +1,4 @@
-import { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, protocol, session, shell } from 'electron'
+import { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, protocol, session, shell } from 'electron'
 import { mkdirSync } from 'fs'
 import { dirname, join } from 'path'
 import { isTrustedRendererUrl, RENDERER_INDEX_PATH, RENDERER_INDEX_URL } from './renderer-origin'
@@ -25,7 +25,7 @@ import {
   migrateLegacyGuiData,
   usesOwnInstanceLock,
 } from './app-data-paths'
-import { setupTray, setTrayEnabled, isTrayEnabled, isTrayAvailable, destroyTray, notifyFirstHide } from './tray-manager'
+import { setupTray, setTrayEnabled, isTrayEnabled, isTrayAvailable, destroyTray, notifyFirstHide, refreshTrayMenu } from './tray-manager'
 import { shouldHideToTray } from './tray-decision'
 import { applyKeepAwakeMode } from './keep-awake-service'
 import { readWindowHints, windowTitle } from './window-hints'
@@ -34,11 +34,11 @@ import { appLog } from './app-log'
 import { CLEAN_EXIT_REASON, crashRecoveryAction } from './renderer-crash-recovery'
 import { RENDERER_LOG_SCOPE } from './renderer-error-log'
 import { PI_DESKTOP_PRODUCT_NAME } from '../shared/product-name'
-import { IPC_CHANNELS } from '../shared/ipc-contracts'
+import { IPC_CHANNELS, type AppSettings } from '../shared/ipc-contracts'
 import { VOICE_PROTOCOL_SCHEME, handleVoiceProtocolRequest } from './voice-protocol'
 import { getVoiceModelsDir } from './voice-model-store'
 import { applyVoiceGpuSwitches, readVoiceDeviceSync } from './voice-gpu-switches'
-import { applyOmpLaunchArgs, getSettingsPath, onUnreadableSettings } from './ipc/settings'
+import { applyOmpLaunchArgs, getSettingsPath, onSettingsSaved, onUnreadableSettings } from './ipc/settings'
 import { isAppWindowSender, restrictIpcToAppWindows } from './ipc-sender-guard'
 import { disableCwdExecutableSearch } from './windows-exe-search'
 import { WINDOW_BACKGROUND_COLOR } from './window-appearance'
@@ -708,6 +708,29 @@ app.whenReady().then(async () => {
   // Create main window
   createMainWindow()
 
+  // The tray menu shows the saved theme's check mark, and a setting saved from
+  // any renderer (not only the tray) refreshes it.
+  let traySettings = settings
+  onSettingsSaved((updated) => {
+    traySettings = updated
+    refreshTrayMenu()
+  })
+  nativeTheme.on('updated', () => refreshTrayMenu())
+
+  const updateTrayPreference = async (patch: Partial<AppSettings>): Promise<void> => {
+    try {
+      await saveAppSettings(patch)
+      const manager = workspaceManager
+      if (!manager) return
+      const updated = await loadAppSettings(manager)
+      if ('language' in patch) applyLanguageSetting(updated.language)
+      ipcRegistration?.broadcastSettings(updated)
+      refreshTrayMenu()
+    } catch (err) {
+      appLog.error('settings', 'Failed to apply tray preference', err)
+    }
+  }
+
   // System tray: inject deps once, then enable it if the setting is on. The
   // one-time "still running" hint reads/persists via app settings.
   setupTray({
@@ -721,6 +744,12 @@ app.whenReady().then(async () => {
       void saveAppSettings({ hasSeenTrayHint: true }).catch(() => {})
     },
     toggleQuickChat: toggleQuickChatWindow,
+    getMenuState: () => ({
+      theme: traySettings.theme,
+      systemPrefersDark: nativeTheme.shouldUseDarkColors,
+    }),
+    selectLanguage: (code) => updateTrayPreference({ language: code }),
+    selectAppearance: (mode) => updateTrayPreference({ theme: mode }),
   })
   setTrayEnabled(settings.minimizeToTrayOnClose)
   void applyKeepAwakeMode(settings.keepAwakeMode).catch((err) => {

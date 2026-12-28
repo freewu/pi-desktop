@@ -328,6 +328,24 @@ export function SettingsPanel(): React.JSX.Element {
     await loadSettings()
   }
 
+  // The tray menu can switch language and theme while this panel is open.
+  // Track only those two saved values so the form follows an external change
+  // without re-syncing (and clobbering) the other unsaved fields.
+  const externalThemeLanguageRef = useRef<{ theme?: string; language?: string }>({})
+  useEffect(() => {
+    if (!settings) return
+    const previous = externalThemeLanguageRef.current
+    if (previous.theme !== undefined && previous.theme !== settings.theme) {
+      setTheme(settings.theme)
+      setSettingsDraft({ theme: settings.theme })
+    }
+    if (previous.language !== undefined && previous.language !== settings.language) {
+      setLanguage(settings.language)
+      setSettingsDraft({ language: settings.language })
+    }
+    externalThemeLanguageRef.current = { theme: settings.theme, language: settings.language }
+  }, [settings, setSettingsDraft])
+
   // Populate the form once, when settings first load. We deliberately do NOT
   // re-sync on every settings change: the UI font previews live and the
   // terminal/editor sizes are staged in store state, so re-syncing would

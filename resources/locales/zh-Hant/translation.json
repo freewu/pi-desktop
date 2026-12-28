@@ -1,0 +1,2358 @@
+{
+  "activity": {
+    "completed": "已在背景完成",
+    "completedInAnotherWorkspace": "已在另一個工作區的背景完成",
+    "failed": "因錯誤而停止",
+    "failedInAnotherWorkspace": "在另一個工作區因錯誤而停止",
+    "working": "Pi 正在作業",
+    "workingInAnotherWorkspace": "Pi 正在另一個工作區作業"
+  },
+  "app": {
+    "crashScreen": {
+      "copyDetails": "複製詳細資料",
+      "message": "{{product}} 發生錯誤，已停止繪製此視窗。您的工作階段仍在執行。重新載入即可繼續。",
+      "reload": "重新載入",
+      "title": "發生錯誤"
+    },
+    "dropFolder": {
+      "description": "將該資料夾開啟為工作區（如有需要會建立一個）",
+      "title": "拖放資料夾以開啟為專案"
+    },
+    "errorBoundary": {
+      "fallback": "無法顯示內容"
+    },
+    "quit": "結束 Pi Desktop",
+    "resizeHandle": {
+      "title": "拖曳以調整大小"
+    },
+    "updateBanner": {
+      "available": "Pi Desktop <strong>v{{latestVersion}}</strong> 已推出 — 您目前使用 v{{currentVersion}}。",
+      "dismissAriaLabel": "關閉更新通知",
+      "downloadButton": "下載"
+    }
+  },
+  "browserPane": {
+    "addressLabel": "網址",
+    "addressPlaceholder": "輸入網址或 localhost:port",
+    "back": "上一頁",
+    "close": "關閉瀏覽器",
+    "downloadRefused": "瀏覽器窗格已停用下載功能。請在您的預設瀏覽器中開啟此頁面以下載。",
+    "emptyHint": "輸入網址即可在此開啟頁面。選取元素不會送出任何內容：它只會將該元素加入您的訊息。",
+    "forward": "下一頁",
+    "invalidAddress": "此處只能開啟 http 與 https 頁面。",
+    "loadFailed": "無法載入 {{url}}。",
+    "openExternal": "在預設瀏覽器中開啟",
+    "pick": "選取元素",
+    "pickImageTooLarge": "元素截圖過大，無法附加。已加入其文字。",
+    "reload": "重新載入",
+    "stopPicking": "停止選取 (Esc)"
+  },
+  "chat": {
+    "activity": {
+      "stalled": "模型已 {{silent}} 沒有回應。供應商可能回應緩慢。",
+      "stop": "停止",
+      "working": "正在處理…",
+      "workingFor": "正在處理 · {{elapsed}}"
+    },
+    "attach": {
+      "allFilesFilter": "所有檔案",
+      "attachFailed": "無法附加檔案",
+      "dropHint": "拖放檔案以附加",
+      "imagesFilter": "圖片",
+      "onlyImagesPasted": "只能將圖片貼上至輸入區",
+      "pasteFailed": "無法貼上圖片",
+      "readImageFailed": "無法讀取圖片資料",
+      "reading": "正在加入附件…",
+      "unknownMimeType": "未知",
+      "unsupportedImageType": "不支援的圖片類型 ({{mimeType}})。請使用 PNG、JPEG、GIF 或 WebP。"
+    },
+    "closeFileTree": "關閉檔案樹",
+    "commandPopup": {
+      "selectHint": "↑↓ 移動 · Enter/Tab 選取 · Esc 關閉"
+    },
+    "composer": {
+      "placeholderIdle": "向 {{agent}} 提問任何事 — 輸入 / 使用指令",
+      "placeholderNotRunning": "{{agent}} 代理程式未在執行...",
+      "placeholderQueue": "輸入以排入訊息 — Ctrl+Enter 立即傳送"
+    },
+    "continueTurn": {
+      "hint": "繼續已停止的回合（或傳送 . 或 c）",
+      "label": "繼續"
+    },
+    "council": {
+      "planWithCouncil": "與 Council 一起規劃",
+      "startEngineFirst": "與 Council 規劃前，請先啟動 Pi/OMP"
+    },
+    "emptyState": {
+      "chooseProject": "選擇專案 — 傳送後即啟動 {{agent}}。",
+      "pickProject": "挑選一個專案並描述您想完成的事。",
+      "startFailed": "無法啟動 {{agent}}。請檢查設定。",
+      "starting": "正在啟動 {{agent}} 代理程式…",
+      "title": "{{agent}} 應該處理什麼？",
+      "waitingOnEngine": "{{agent}} 已啟動 — 正在等待引擎載入完成。本機模型可能需要一些時間…"
+    },
+    "extensionUi": {
+      "editFallbackTitle": "編輯",
+      "hideForNowWithShortcut": "暫時隱藏 ({{shortcut}})",
+      "inputFallbackTitle": "輸入",
+      "notificationFallback": "通知",
+      "selectFallbackTitle": "選取",
+      "showWithShortcut": "顯示 ({{shortcut}})",
+      "waitingForAnswer": "Pi 正在等待回應"
+    },
+    "insertNote": {
+      "ariaLabel": "插入備註",
+      "titleWithShortcut": "插入備註 (Ctrl+Shift+P)"
+    },
+    "loadingSession": "正在載入工作階段…",
+    "mentionPopup": {
+      "insertHint": "↑↓ 移動 · Enter/Tab 插入路徑 · Esc 關閉"
+    },
+    "message": {
+      "branchFromHere": "從此處分支",
+      "editAndResend": "編輯並重新傳送",
+      "stopped": "已停止"
+    },
+    "nextSteps": {
+      "title": "建議的後續步驟"
+    },
+    "permissionModeRestart": {
+      "idle": "{{agent}} 仍以舊的權限模式執行。請重新啟動以使用 {{mode}}。",
+      "restart": "重新啟動 {{agent}}",
+      "working": "{{agent}} 仍在作業中。在您重新啟動前，它會保持舊的權限模式。待其完成後重新啟動即可使用 {{mode}}。"
+    },
+    "projectPicker": {
+      "noProject": "無專案",
+      "noProjectHomeDirectory": "無專案 — 家目錄",
+      "openFolder": "開啟資料夾…",
+      "yourHomeDirectory": "您的家目錄"
+    },
+    "reattached": {
+      "responseWillAppear": "回應完成後會立即顯示於此。",
+      "stillWorking": "{{agent}} 仍在此工作階段中作業。"
+    },
+    "scrollToBottom": "捲動至底部",
+    "search": {
+      "closeWithShortcut": "關閉 (Esc)",
+      "nextMatch": "下一個符合項 (Enter)",
+      "placeholder": "在頁面中尋找",
+      "previousMatch": "上一個符合項 (Shift+Enter)"
+    },
+    "searchWorkspace": {
+      "ariaLabel": "搜尋工作區",
+      "titleWithShortcut": "搜尋工作區 (Ctrl+Shift+F)"
+    },
+    "sendButton": {
+      "ariaLabel": "傳送訊息",
+      "titleWithShortcut": "傳送 (Enter)"
+    },
+    "sendQueue": {
+      "count_other": "{{count}} 則已排隊",
+      "edit": "編輯",
+      "files_other": "{{count}} 個檔案",
+      "held": "已暫停。您的下一則訊息或「立即傳送」會讓它繼續",
+      "heldOffScreen": "您離開期間已暫停。請按「立即傳送」將其送出",
+      "next": "代理程式完成後會送出",
+      "sendNow": "立即傳送",
+      "sendNowHint": "立即將此訊息送入正在執行的回合",
+      "title": "已排隊的訊息"
+    },
+    "startingAgent": "正在啟動代理程式…",
+    "stopButton": {
+      "ariaLabel": "停止產生",
+      "title": "停止",
+      "titleWithShortcut": "停止 (Esc)"
+    },
+    "subagentPanel": {
+      "back": "返回清單",
+      "close": "關閉",
+      "empty": "此對話中尚無子代理程式。",
+      "finalOutput": "最終輸出",
+      "finished": "已完成",
+      "liveViewUnavailable": "此執行無法使用即時檢視。",
+      "loading": "正在載入…",
+      "progressOnly": "此執行完成後才會顯示完整逐字稿。",
+      "refreshFailed": "無法重新整理。",
+      "running": "執行中",
+      "status": {
+        "done": "完成",
+        "failed": "失敗",
+        "running": "執行中",
+        "stopped": "已停止"
+      },
+      "title": "子代理程式",
+      "transcriptUnavailable": "逐字稿無法使用。"
+    },
+    "subagentProgress": {
+      "done_other": "{{count}} 個子代理程式已完成",
+      "finishedWithFailures_other": "{{count}} 個子代理程式已完成，其中 {{failed}} 個失敗",
+      "openPanel": "開啟子代理程式面板",
+      "running_other": "{{count}} 個子代理程式執行中"
+    },
+    "svgBlock": {
+      "renderedSvgAlt": "已算繪的 SVG",
+      "renderSvg": "算繪 SVG",
+      "viewSource": "檢視原始碼"
+    },
+    "toolbar": {
+      "browser": "瀏覽器",
+      "diffViewer": "差異檢視器",
+      "fileTree": "檔案樹",
+      "reviewPanel": "審閱面板",
+      "subagents": "子代理程式",
+      "subagentsRunning_other": "子代理程式，{{count}} 個執行中",
+      "terminal": "終端機"
+    },
+    "toolCall": {
+      "status": {
+        "done": "完成",
+        "error": "錯誤",
+        "running": "執行中"
+      }
+    },
+    "voice": {
+      "errorTitle": "語音聽寫失敗：{{error}}",
+      "needsGpu": "此模型版本需要顯示卡 (GPU)，但找不到。請在「設定 > 語音」中選擇 CPU，以取得 CPU 版本。",
+      "setUpTitle": "在設定中設定語音聽寫",
+      "startTitle": "開始語音聽寫",
+      "stopTitle": "停止並插入文字",
+      "transcribing": "正在轉錄您的語音"
+    },
+    "waitingForResponse": "正在等待回應..."
+  },
+  "commandGroups": {
+    "commands": "指令",
+    "extensions": "擴充功能",
+    "other": "其他",
+    "prompts": "提示詞"
+  },
+  "commands": {
+    "addRepo": {
+      "description": "將儲存庫加入此連結的任務"
+    },
+    "clone": {
+      "description": "將目前分支複製到新的工作階段"
+    },
+    "compact": {
+      "description": "精簡對話以釋出上下文空間"
+    },
+    "fork": {
+      "description": "開啟「分支」以從訊息分岔"
+    },
+    "linkedTask": {
+      "description": "跨儲存庫集啟動連結任務"
+    },
+    "model": {
+      "description": "選擇模型"
+    },
+    "new": {
+      "description": "開始新工作階段"
+    },
+    "newRepoSet": {
+      "description": "建立儲存庫集：一組供連結任務使用的儲存庫"
+    },
+    "resume": {
+      "description": "開啟工作階段清單"
+    },
+    "settings": {
+      "description": "開啟設定"
+    },
+    "task": {
+      "description": "在新的 {{agent}} 工作階段中啟動任務"
+    }
+  },
+  "commandSources": {
+    "builtin": "內建",
+    "extension": "擴充功能",
+    "prompt": "提示詞",
+    "skill": "技能"
+  },
+  "common": {
+    "attachFile": "附加檔案",
+    "cancel": "取消",
+    "changedFilesHeading": "已變更的檔案",
+    "close": "關閉",
+    "collapse": "摺疊",
+    "confirm": "確認",
+    "copied": "已複製",
+    "copy": "複製",
+    "cut": "剪下",
+    "delete": "刪除",
+    "dismiss": "關閉",
+    "export": "匯出",
+    "global": "全域",
+    "import": "匯入",
+    "install": "安裝",
+    "installed": "已安裝",
+    "loading": "載入中…",
+    "moreCount_other": "+{{count}} 項",
+    "newSession": "新工作階段",
+    "no": "否",
+    "noWorkingTreeChanges": "沒有工作樹變更。",
+    "paste": "貼上",
+    "project": "專案",
+    "refresh": "重新整理",
+    "remove": "移除",
+    "retry": "重試",
+    "save": "儲存",
+    "selectAll": "全選",
+    "send": "傳送",
+    "settings": "設定",
+    "showSidebar": "顯示側邊欄",
+    "skills": "技能",
+    "submit": "提交",
+    "thinking": "思考中",
+    "workflowRuns": "工作流程執行",
+    "yes": "是"
+  },
+  "composer": {
+    "permissionMenu": {
+      "title": "權限"
+    }
+  },
+  "contextMenu": {
+    "addMessageToNotes": "將訊息加入筆記",
+    "addSelectionToNotes": "將選取內容加入筆記",
+    "archive": "封存",
+    "copyAbsolutePath": "複製絕對路徑",
+    "copyAllVisibleText": "複製所有可見文字",
+    "copyCodeBlock": "複製程式碼區塊",
+    "copyLink": "複製連結",
+    "copyMessage": "複製訊息",
+    "copyPath": "複製路徑",
+    "copySelection": "複製選取內容",
+    "deleteSessionConfirmMessage": "要刪除工作階段「{{name}}」嗎？\n\n.jsonl 工作階段檔案會移至系統垃圾桶，因此可以還原。如果垃圾桶無法使用，該檔案將永久移除。",
+    "deleteSessionConfirmTitle": "刪除工作階段",
+    "deleteSessionLabel": "刪除…",
+    "openLink": "開啟連結",
+    "openSession": "開啟工作階段",
+    "pin": "釘選",
+    "rename": "重新命名…",
+    "searchSelection": "搜尋選取內容",
+    "shortcuts": {
+      "copy": "Ctrl+C",
+      "copyCodeBlock": "Ctrl+Shift+C",
+      "cut": "Ctrl+X",
+      "paste": "Ctrl+V",
+      "selectAll": "Ctrl+A"
+    },
+    "unarchive": "取消封存",
+    "unpin": "取消釘選",
+    "workflowRuns": "工作流程執行"
+  },
+  "conveyor": {
+    "branches": {
+      "agentWorking": "請等待此工作區中的所有代理程式完成後，再切換分支。",
+      "createBranch": "建立分支",
+      "description": "切換專案的本機分支，而不強制或暫存變更",
+      "label": "專案分支",
+      "nameRequired": "請輸入新分支的名稱。",
+      "newBranchHint": "從 {{branch}} 開始。未提交的變更會移至新分支。",
+      "newBranchOption": "新分支…",
+      "newBranchPlaceholder": "feature/my-change",
+      "newBranchTitle": "新分支",
+      "saveEditor": "請先儲存或還原編輯器中的變更，再切換分支。"
+    },
+    "branchStatusClean": "{{branch}}",
+    "branchStatusDirty_other": "{{branch}} · {{count}} 項變更",
+    "commit": "提交",
+    "commitAndPush": "提交 + 推送",
+    "commitAndPushTitle": "一步提交變更並推送分支",
+    "commitButtonTitle": "提交已暫存的變更或此工作區中的變更",
+    "createPrButton": "建立 PR",
+    "detachedBranch": "已分離",
+    "dialog": {
+      "baseBranchLabel": "基底分支",
+      "baseBranchPlaceholder": "留空以使用儲存庫預設值",
+      "closeAriaLabel": "關閉對話方塊",
+      "commitMessageLabel": "提交訊息",
+      "commitTitle": "提交變更",
+      "descriptionLabel": "描述",
+      "newFilesLabel": "新檔案：勾選要包含的檔案",
+      "newFilesLeftOut_other": "將不會提交 {{count}} 個新檔案。",
+      "prTitle": "建立提取要求",
+      "titleLabel": "標題"
+    },
+    "draft": {
+      "engineUnavailable": "代理程式執行檔無法使用。請檢查代理程式設定，或手動撰寫訊息。",
+      "failed": "無法產生訊息。請再次嘗試「建議訊息」或自行撰寫。",
+      "generating": "正在產生英文提交訊息…",
+      "suggest": "建議訊息",
+      "suggestTitle": "將選取的變更傳送給工作階段模型，以建議提交訊息",
+      "timedOut": "產生訊息逾時。請再次嘗試「建議訊息」或自行撰寫。"
+    },
+    "errors": {
+      "branchRequired": "建立提取要求需要具名分支。",
+      "chooseNewFiles": "請至少勾選一個要提交的新檔案。",
+      "commitBeforePr": "請先提交變更，再建立提取要求。",
+      "commitBeforePush": "請先提交工作樹，再推送。",
+      "commitMessageRequired": "必須填寫提交訊息。",
+      "committedPushFailed": "提交 {{sha}} 已儲存於本機，但推送未完成：{{detail}}",
+      "operationInProgress": "另一個 Git 操作正在進行中。請等待其完成。",
+      "prBaseMissing": "遠端尚無基底分支。請先推送基底分支，或執行 git remote set-head origin --auto。",
+      "prNeedsGitHub": "提取要求需要 GitHub 遠端。此分支推送到的遠端不在 GitHub 上。",
+      "prNothingToMerge": "此分支沒有 {{base}} 所缺少的提交，因此沒有可合併的內容。",
+      "prOnBaseBranch": "您目前位於基底分支 {{base}}。請切換到其他分支以建立提取要求。",
+      "prTitleRequired": "必須填寫提取要求標題。",
+      "pushBeforePr": "請先推送分支，再建立提取要求。",
+      "workspaceChanged": "使用中的工作區已變更。Git 操作已停止。"
+    },
+    "feedback": {
+      "branchPushed": "分支已推送。",
+      "committed": "已提交 {{sha}}。",
+      "committedAndPushed": "已提交 {{sha}} 並推送分支。",
+      "openLinkTitle": "在瀏覽器中開啟",
+      "prCreated": "已建立提取要求。",
+      "pushedCommits_other": "已推送 {{count}} 個提交。"
+    },
+    "openPrButtonLabel": "開啟 PR #{{number}}",
+    "openPrButtonTitle": "在 GitHub 上開啟此分支的提取要求 #{{number}}",
+    "openRepositoryTitle": "在 GitHub 上開啟儲存庫",
+    "prButtonLabel": "PR",
+    "prButtonTitle": "使用 GitHub CLI 建立提取要求",
+    "push": "推送",
+    "pushButtonTitle": "確認後推送目前分支",
+    "pushConfirm": {
+      "branchNameFallback": "目前分支",
+      "currentBranchFallback": "目前分支",
+      "message": "要將 {{branch}} 推送至 {{target}} 嗎？",
+      "remoteFallback": "遠端",
+      "title": "要推送分支嗎？"
+    }
+  },
+  "council": {
+    "consensusPlan": {
+      "heading": "共識計畫",
+      "implementButton": "實作此計畫",
+      "reviseButton": "修訂",
+      "reviseInputPlaceholder": "要求修改計畫…"
+    },
+    "header": "評議會規劃 — {{phase}}",
+    "phase": {
+      "awaitingApproval": "等待核准",
+      "consulting": "諮詢中",
+      "detecting": "偵測中",
+      "merging": "整合中",
+      "refused": "已拒絕"
+    },
+    "status": {
+      "contributed": "已貢獻",
+      "errored": "發生錯誤",
+      "merging": "整合中…",
+      "readyForReview": "可供審查",
+      "streaming": "串流中…",
+      "timedOut": "逾時",
+      "working": "處理中…"
+    }
+  },
+  "crashRecovery": {
+    "detail": "原因：{{reason}}",
+    "message": "{{product}} 視窗重新載入後不久又再次停止運作。",
+    "title": "視窗已停止運作"
+  },
+  "customModels": {
+    "addModelButton": "新增模型",
+    "addProviderButton": "新增提供者",
+    "apiKeyPlaceholder": "apiKey — 常值、$ENV_VAR 或 !shell-command",
+    "baseUrlPlaceholder": "baseUrl",
+    "capabilityHint": "提醒：匯入的模型載入時可能未設定功能旗標。若模型支援思考，請勾選 <reasoning>推理</reasoning>；若可接收影像，請勾選 <vision>視覺</vision>。重新啟動 {{engine}} 以套用。",
+    "contextWindowLabel": "上下文",
+    "defaultFileName": "模型檔案",
+    "description": "<code>{{path}}</code> 中的自訂供應商與模型。{{engine}} 重新啟動後套用。",
+    "errors": {
+      "duplicateKeys": "供應商鍵值必須唯一",
+      "emptyKey": "每個供應商都必須有非空的鍵值",
+      "saveFailed": "儲存失敗"
+    },
+    "loadError": {
+      "message": "無法安全載入 {{fileName}}，因此已停用編輯，以避免覆寫檔案。"
+    },
+    "maxTokensLabel": "最大",
+    "modelIdPlaceholder": "模型 ID（必填）",
+    "modelNamePlaceholder": "名稱",
+    "providerKeyPlaceholder": "供應商鍵（例如 ollama）",
+    "reasoningLabel": "推理",
+    "removeModelTitle": "移除模型",
+    "removeProviderTitle": "移除供應商",
+    "saveButton": "儲存 {{fileName}}",
+    "savedRestartButton": "已儲存 — 重新啟動 {{engine}} 以套用",
+    "supportsReasoningEffortLabel": "支援推理強度",
+    "visionLabel": "視覺"
+  },
+  "diagnostics": {
+    "exportLogs": "匯出日誌",
+    "exportLogsFailed": "無法匯出日誌：{{error}}",
+    "exportLogsSaved": "日誌已儲存至 {{path}}",
+    "fields": {
+      "appVersion": "應用程式版本",
+      "binaryFound": "找到二進位檔",
+      "chromium": "Chromium",
+      "electron": "Electron",
+      "engineVersion": "{{agent}} 版本",
+      "gitFailed": "未執行：{{detail}}",
+      "gitNotFound": "找不到",
+      "gitVersion": "Git 版本",
+      "globalRules": "全域規則",
+      "globalRulesInvalid": "檔案無效：{{error}}",
+      "guiDataDir": "GUI 資料目錄",
+      "mode": "模式",
+      "needsShell": "需要 shell",
+      "node": "Node",
+      "nodeBinary": "Node 二進位檔",
+      "pathEntriesSearched": "已搜尋的 PATH 項目",
+      "platform": "平台",
+      "rejectedOverride": "已忽略設定的路徑（不存在）：{{path}}",
+      "resolutionSource": "解析來源",
+      "script": "指令碼",
+      "sessionsRoot": "工作階段根目錄",
+      "settingsFile": "設定檔",
+      "unknownError": "未知錯誤",
+      "unknownVersion": "未知",
+      "workspaceRules": "工作區規則",
+      "workspaceRulesNone": "無",
+      "workspaceRulesPresent": "存在",
+      "workspaceRulesPresentWithAllowRules": "存在，含允許規則",
+      "workspaceTrust": "工作區信任"
+    },
+    "keyState": {
+      "envMissing": "缺少環境變數",
+      "envSet": "已設定環境變數",
+      "literal": "已設定金鑰",
+      "none": "沒有金鑰",
+      "shell": "shell 指令"
+    },
+    "loadErrorTitle": "無法建立報告",
+    "noCustomProviders": "未設定自訂供應商（models.json）。",
+    "noRecentErrors": "本次執行未記錄任何警告或錯誤。",
+    "noWorkspaces": "沒有工作區。",
+    "providerModelCount_other": "{{count}} 個模型",
+    "refreshAriaLabel": "重新整理診斷資訊",
+    "resolutionSource": {
+      "commonLocation": "常見安裝位置",
+      "engineInstall": "{{agent}} 安裝位置",
+      "fallback": "備援（找不到）",
+      "npmPrefix": "npm 全域前綴",
+      "override": "設定的路徑",
+      "path": "PATH",
+      "versionManager": "版本管理工具"
+    },
+    "sections": {
+      "application": "應用程式",
+      "binaryTitle": "{{agent}} 二進位檔",
+      "git": "Git",
+      "permissions": "權限",
+      "providers": "供應商",
+      "recentErrors": "最近錯誤",
+      "storage": "儲存空間",
+      "workspaces": "工作區"
+    },
+    "title": "診斷資訊",
+    "workspaceNotTrustedBadge": "未受信任",
+    "workspacePathMissing": "不存在",
+    "workspaceTrustedBadge": "受信任"
+  },
+  "dialogs": {
+    "logExport": {
+      "fileFilterName": "JSON",
+      "title": "匯出日誌"
+    },
+    "openFolder": {
+      "title": "開啟資料夾"
+    },
+    "openProject": {
+      "title": "開啟專案"
+    },
+    "permissionRules": {
+      "exportTitle": "匯出權限規則",
+      "fileFilterName": "權限規則",
+      "importTitle": "匯入權限規則"
+    },
+    "selectWorkspaceFolder": {
+      "title": "選取工作區資料夾"
+    },
+    "theme": {
+      "exportTitle": "匯出主題",
+      "fileFilterName": "主題",
+      "importTitle": "匯入主題"
+    }
+  },
+  "diff": {
+    "closeAriaLabel": "關閉差異檢視器",
+    "deletedFileBadge": "已刪除",
+    "discard": {
+      "agentWorking": "請等待此專案中的所有代理完成後再捨棄變更。",
+      "all": "捨棄顯示檔案中的變更",
+      "busy": "已有捨棄作業正在執行。",
+      "confirm": "拒絕",
+      "failed": "Git 無法捨棄所選變更。請重新整理差異並再次檢視。",
+      "file": "捨棄 {{path}} 中的變更",
+      "message_other": "要捨棄這些檔案中顯示的未暫存變更嗎？這包含相同檔案中來自其他工作階段的變更。新檔案將被刪除。已暫存的變更與提交不會受到影響。此操作無法復原。\n\n{{files}}",
+      "saveEditor": "捨棄變更前，請儲存或關閉未儲存的編輯器。",
+      "stale": "所選變更已不是最新狀態。請重新整理差異並再次檢視。",
+      "title_other": "要捨棄顯示的變更嗎？",
+      "unsupported": "無法在此捨棄此差異。不支援二進位檔案、符號連結、子模組，以及非有效 UTF-8 的檔案名稱。",
+      "workingOnly": "請切換至「工作」以捨棄未暫存的變更。"
+    },
+    "fileCount_other": "{{count}} 個檔案",
+    "heading": "差異檢視器",
+    "loadErrorTitle": "無法載入差異",
+    "newFileBadge": "新增",
+    "noChanges": "沒有變更",
+    "noStagedChanges": "沒有已暫存的變更",
+    "openFile": "開啟檔案",
+    "refreshAriaLabel": "重新整理差異",
+    "sessionFilter": {
+      "description": "篩選此對話中由編輯／寫入呼叫觸及過的檔案。整檔差異可能包含其他工作階段的內容。可能缺少 shell 與子代理的變更。關閉此選項可查看整個專案。推送一律套用至整個分支。",
+      "label": "此工作階段觸及的檔案",
+      "noMatches": "此工作階段沒有符合的變更"
+    },
+    "stagedToggle": "已暫存",
+    "workingToggle": "工作",
+    "workingTreeClean": "工作樹乾淨"
+  },
+  "editorGuard": {
+    "discard": "要捨棄未儲存的變更嗎？",
+    "discardButton": "捨棄變更",
+    "discardFile": "要捨棄對 {{fileName}} 的未儲存變更嗎？",
+    "keepEditing": "繼續編輯",
+    "title": "未儲存的變更"
+  },
+  "errors": {
+    "attachments": {
+      "notText": "附件不是文字檔或支援的影像",
+      "pathNotPermitted": "不允許此附件路徑",
+      "tooLarge": "附件過大（上限 {{limit}} MB）"
+    },
+    "chatImport": {
+      "busy": "已有對話匯入作業正在執行。"
+    },
+    "council": {
+      "agentNotFound": "找不到 {{agent}}。請安裝它，或從設定中的評議會成員移除它。",
+      "arbiterFailed": "仲裁者失敗",
+      "arbiterTimedOut": "仲裁者逾時",
+      "cancelled": "評議會執行已取消",
+      "notEnoughMembers": "評議會至少需要 {{min}} 個代理。請安裝或啟用 Pi、Claude 或 Codex，或關閉評議會。",
+      "planningDisabled": "設定中已停用評議會規劃。",
+      "timeoutNotNumber": "評議會逾時時間必須是有限數值",
+      "timeoutRange": "評議會逾時時間必須介於 {{min}} 至 {{max}} 秒之間",
+      "unknownConsensusMode": "未知的共識模式：{{mode}}",
+      "unknownError": "未知錯誤"
+    },
+    "fileService": {
+      "refusedRead": "拒絕讀取使用中工作區以外的內容",
+      "refusedWrite": "拒絕寫入使用中工作區以外的內容"
+    },
+    "fs": {
+      "blockedWrite": "無法寫入「{{path}}」（{{code}}）。在 Windows 上，這通常是「受控資料夾存取權」（勒索軟體防護）封鎖了變更。請在 Windows 安全性 → 病毒與威脅防護 → 勒索軟體防護 →「允許應用程式透過受控資料夾存取權」中允許 Pi Desktop，或將此專案從文件/桌面移至未受保護的資料夾（例如 C:\\\\dev）。"
+    },
+    "git": {
+      "branchExists": "已有名為「{{name}}」的分支。請在分支選單中選擇它以切換",
+      "branchNameInvalid": "「{{name}}」不是有效的分支名稱",
+      "commandFailed": "{{command}} 失敗",
+      "commandFailedWithDetail": "{{command}} 失敗：{{detail}}",
+      "commitBeforePullRequest": "建立提取要求前，請先提交工作樹",
+      "commitBeforePush": "推送前，請先提交工作樹",
+      "commitBeforeSwitch": "切換分支前，請先提交或捨棄您的變更",
+      "commitMessageRequired": "必須填寫提交訊息",
+      "commitMessageTooLong": "提交訊息不得超過 {{max}} 個字元",
+      "commitSelectionEmpty": "未選取要提交的檔案",
+      "commitSelectionOutsideWorkspace": "選取要提交的檔案必須位於使用中的工作區內",
+      "detachedHeadCommit": "無法從分離的 HEAD 提交",
+      "detachedHeadPush": "無法從分離的 HEAD 推送",
+      "ignoredFilesBlockSwitch": "切換至 {{branch}} 會覆寫或刪除這些本機檔案，而 Git 不會將其顯示為變更。請先將它們移開，再重新切換：\n{{files}}",
+      "localBranchRequired": "請選擇現有的本機分支",
+      "namedBranchRequired": "建立提取要求時需要具名分支",
+      "newFileNotCommittable": "{{path}} 無法提交：它不是所選變更中的新檔案，或 Git 忽略了它",
+      "notInstalled": "未安裝 Git",
+      "noTrackedChanges": "此工作區中沒有可提交的已追蹤變更。請先暫存未追蹤的檔案以將其納入。",
+      "operationInProgressCommit": "Git {{operation}} 進行中時無法提交",
+      "operationInProgressCreateBranch": "Git {{operation}} 進行中時無法建立分支",
+      "operationInProgressPush": "Git {{operation}} 進行中時無法推送",
+      "operationInProgressSwitch": "Git {{operation}} 進行中時無法切換分支",
+      "pullRequestBaseMissing": "遠端沒有提取要求的基底分支。請先推送基底分支，或輸入基底分支",
+      "pullRequestExists": "此分支已有提取要求 #{{number}}：{{url}}",
+      "pullRequestTitleRequired": "必須填寫提取要求標題",
+      "pushBeforePullRequest": "建立提取要求前，請先推送分支",
+      "pushUpstreamIsLocal": "無法推送上游為本機儲存庫的分支",
+      "stagedOutsideWorkspace": "索引包含使用中工作區以外的已暫存檔案",
+      "subprocessTimedOut": "{{command}} 逾時",
+      "workingTreeClean": "工作樹是乾淨的"
+    },
+    "models": {
+      "duplicateModelId": "提供者「{{key}}」：模型 ID「{{id}}」重複",
+      "fieldNotFiniteNumber": "提供者「{{key}}」，模型「{{id}}」：{{field}} 必須是有限數值",
+      "modelMissingId": "提供者「{{key}}」：有模型缺少 ID",
+      "providerKeyEmpty": "提供者金鑰不得為空"
+    },
+    "notes": {
+      "bodyRequired": "必須填寫筆記內容",
+      "notFound": "找不到筆記：{{id}}",
+      "titleRequired": "必須填寫筆記標題"
+    },
+    "ompUsage": {
+      "unreadable": "OMP 輸出的用量資訊無法由應用程式讀取"
+    },
+    "packages": {
+      "invalidSpec": "無效的套件規格",
+      "listFailed": "無法讀取 OMP 外掛清單：{{detail}}",
+      "missingBun": "OMP 需要 bun 才能安裝或更新 npm 外掛。請從 https://bun.sh 安裝 bun，然後再試一次。",
+      "pinnedOrNotFromNpm": "{{spec}} 已固定版本或不是從 npm 安裝的，因此無法在此更新。"
+    },
+    "permissionRules": {
+      "fileTooLarge": "規則檔案過大（上限 {{limit}} 位元組）"
+    },
+    "pi": {
+      "commandFailedFallback": "命令失敗",
+      "commandTimedOut": "命令 {{commandType}} 在 {{timeoutMs}}ms 後逾時",
+      "configuredPathMissing": "在 {{settingsHint}} 中設定的 Pi 可執行檔路徑不存在：\n  {{path}}\n\n請將其指向 Pi 的 cli.js（或其安裝目錄），或清除該欄位以自動偵測。自動偵測也未找到任何項目。\n\n{{installHint}}",
+      "crashedBeforeReady": "Pi 在準備就緒前當機。",
+      "cwdMissing": "Pi 工作目錄不存在或不是目錄：\n  {{cwd}}",
+      "exitedBeforeReady": "Pi 在準備就緒前以代碼 {{code}} 結束。",
+      "failedToCreateManager": "無法建立 Pi 管理員",
+      "installHint": "使用以下指令安裝 Pi：\n  {{npmCommand}}\n或使用以下指令安裝 OMP：\n  {{bunCommand}}",
+      "nodeNotFound": "在解析後的路徑找不到 Node 二進位檔：\n  {{node}}\n\nPi 的 .js 進入點需要 Node。請從 https://nodejs.org 安裝 Node，或將 NODE 環境變數設為您的 Node 二進位檔路徑。",
+      "noManagerForWorkspace": "此工作區沒有 Pi 管理員",
+      "notFound": "找不到 Pi 二進位檔。已搜尋登入 Shell 的 PATH、npm 的全域前綴、Node 版本管理員（nvm、fnm、volta、asdf、mise、nodenv、n）以及常見安裝位置。\n\n{{installHint}}\n\n已經安裝了嗎？請在 {{settingsHint}} 中設定 Pi 的 cli.js 完整路徑。",
+      "nothingToContinue": "尚無可繼續的內容：此工作階段沒有訊息。",
+      "processExited": "Pi 程序已結束",
+      "processKilled": "Pi 程序已終止",
+      "processNotRunning": "Pi 程序未在執行",
+      "settingsHint": "設定 > 代理程式設定 > 代理程式安裝",
+      "spawnError": "啟動錯誤：{{detail}}",
+      "startupTimeoutBusy": "Pi 已啟動，但未在 {{seconds}} 秒內準備就緒。\n\nPi 仍在運作並產生輸出，但一直未回應就緒檢查。擴充功能啟動掛鉤會在 Pi 讀取命令前執行，而呼叫本機模型伺服器的掛鉤可能會在模型載入或預填大型提示時等待這麼久。請檢查引擎與模型伺服器日誌，然後重試。",
+      "startupTimeoutBusyWithStderr": "{{message}}\n\n啟動期間擷取的 Pi stderr：\n{{detail}}",
+      "startupTimeoutSilentNoOutput": "Pi 在 {{seconds}} 秒內未產生任何輸出。\n\n未擷取到輸出。請檢查應用程式日誌以取得確切的啟動命令，並嘗試在終端機中直接執行 `pi --mode rpc`。",
+      "startupTimeoutSilentWithStderr": "Pi 在 {{seconds}} 秒內未產生任何輸出。\n\n啟動期間擷取的 Pi stderr：\n{{detail}}"
+    },
+    "session": {
+      "alreadyAttached": "工作階段檔案已附加至執行中的執行階段",
+      "attachedToDifferentWorkspace": "工作階段已附加至不同的工作區執行階段",
+      "ompNoClone": "OMP 引擎不支援複製工作階段",
+      "openInAnotherWindow": "此工作階段已在另一個 Pi Desktop 視窗中開啟。請先在該視窗中關閉它。",
+      "pathMustExist": "{{field}} 必須指向現有的 Pi 工作階段檔案",
+      "projectMismatch": "工作階段專案與使用中的工作區不符",
+      "runtimeNotFound": "找不到工作階段執行階段：{{runtimeId}}"
+    },
+    "settings": {
+      "unreadable": "設定未儲存：無法讀取「{{path}}」。請修正或移除該檔案，然後再次儲存。"
+    },
+    "system": {
+      "externalUrlHttpOnly": "僅允許 http(s) URL"
+    },
+    "theme": {
+      "downloadFailed": "佈景主題下載失敗：{{status}}",
+      "exportWriteFailed": "無法將佈景主題寫入 {{path}}",
+      "fileTooLarge": "佈景主題檔案過大（上限 {{limit}} 位元組）",
+      "galleryIndexDownloadFailed": "圖庫索引下載失敗：{{status}}",
+      "galleryIndexNotArray": "圖庫索引不是 JSON 陣列",
+      "hostBlockedIPv4": "佈景主題 URL 主機「{{host}}」已遭封鎖（私人/保留的 IPv4 位址）",
+      "hostBlockedIPv6": "佈景主題 URL 主機「{{host}}」已遭封鎖（私人/保留的 IPv6 位址）",
+      "hostBlockedLocal": "佈景主題 URL 主機「{{host}}」已遭封鎖（本機/迴路主機名稱）",
+      "kindInvalid": "kind 必須是 \"dark\" 或 \"light\"",
+      "missingKey": "{{label}} 缺少「{{key}}」",
+      "mustBeJsonObject": "佈景主題必須是 JSON 物件",
+      "mustBeObject": "{{label}} 必須是物件",
+      "mustUseHttps": "佈景主題 URL 必須使用 https，但收到 {{protocol}}",
+      "notValidColor": "{{label}}.{{key}} 不是有效的色彩",
+      "redirectMissingLocation": "佈景主題 URL 重新導向（{{status}}）沒有 location 標頭",
+      "screenshotDownloadFailed": "截圖下載失敗：{{status}}",
+      "screenshotPathNotAllowed": "截圖 URL 不是允許的圖庫路徑",
+      "screenshotTooLarge": "截圖過大（上限 {{limit}} 位元組）",
+      "screenshotTypeMissing": "螢幕擷取畫面不是允許的圖片類型（content-type：無）",
+      "screenshotTypeNotAllowed": "螢幕擷取畫面不是允許的圖片類型（content-type：{{contentType}}）",
+      "textFieldInvalid": "{{label}} 必須是非空字串，且最多 {{max}} 個字元",
+      "tooManyRedirects": "主題 URL 的重新導向次數超過 {{max}} 次",
+      "unknownKey": "{{label}} 含有未知的鍵 \"{{key}}\"",
+      "unsupportedSchema": "不支援的 $schema（預期為 {{expected}}）"
+    },
+    "typesafe": {
+      "skillChecksumMismatch": "{{file}} 與預期的校驗和不符，因此 Pi Desktop 未安裝它。",
+      "skillDownloadFailed": "無法下載 {{file}}（HTTP {{status}}）。",
+      "skillInstalledElsewhere": "{{directory}} 中已存在一個並非由 Pi Desktop 安裝的 TypeSafe 技能。Pi Desktop 未對其進行變更。"
+    },
+    "voice": {
+      "serverBadResponse": "語音伺服器的回應中沒有文字。",
+      "serverNotConfigured": "請在「設定 > 語音聽寫」中輸入語音伺服器的位址與模型。",
+      "serverNotSelected": "語音聽寫目前設定為在這台電腦上執行。若要使用您的語音伺服器，請在「設定 > 語音聽寫」中選擇「在您選擇的伺服器上」。",
+      "serverStatus": "語音伺服器回傳錯誤 {{status}}：{{detail}}",
+      "serverTimeout": "位於 {{url}} 的語音伺服器在 {{seconds}} 秒內未回應。",
+      "serverUnreachable": "無法連線至位於 {{url}} 的語音伺服器（{{reason}}）。"
+    },
+    "workflow": {
+      "runNotFound": "找不到工作流程執行"
+    },
+    "workspace": {
+      "folderMissing": "資料夾不存在：{{path}}",
+      "managedWorktreeCannotChangeFolder": "受管理的工作樹分頁無法變更資料夾；請關閉該分頁並建立新的分頁",
+      "noneActive": "沒有作用中的工作區",
+      "noSourceForNewTab": "沒有可用於新分頁的來源工作區",
+      "notFound": "找不到工作區：{{workspaceId}}",
+      "notFoundPlain": "找不到工作區",
+      "pullRequestNotCheckedOut": "此任務所參照的 GitHub 提取要求尚未簽出至本機工作樹",
+      "repoSetCannotChangeFolder": "連結任務分頁會保留其儲存庫的資料夾；若要使用其他資料夾，請開始新的連結任務",
+      "sourceFolderMissing": "來源資料夾不存在：{{path}}"
+    }
+  },
+  "files": {
+    "preview": {
+      "closeTitle": "關閉編輯器",
+      "modifiedBadge": "已修改",
+      "previewViewTitle": "預覽",
+      "readFailed": "讀取檔案失敗",
+      "revertTitle": "還原變更",
+      "savedBadge": "已儲存",
+      "saveFailed": "儲存檔案失敗",
+      "saveTitle": "儲存檔案",
+      "scriptsDisabledNotice": "此不受信任工作區的預覽已停用指令碼。",
+      "sourceViewTitle": "原始碼"
+    },
+    "search": {
+      "contentPlaceholder": "搜尋檔案內容...",
+      "contentToggle": "內容",
+      "escToClose": "按 Esc 關閉",
+      "filesToggle": "檔案",
+      "lineSnippet": "第 {{line}} 行：{{snippet}}",
+      "namePlaceholder": "依名稱搜尋檔案...",
+      "noResults": "找不到結果",
+      "resultCount_other": "{{count}} 個結果",
+      "typeToSearch": "輸入以搜尋..."
+    },
+    "tree": {
+      "folderMissingHint": "該資料夾可能已移動或遭到刪除。請在側邊欄的工作區上按一下滑鼠右鍵，並選擇「變更資料夾…」以指向其他位置。",
+      "folderNotFound": "找不到資料夾",
+      "noWorkspaceHint": "請從側邊欄的工作區切換器切換至專案資料夾。",
+      "noWorkspaceOpen": "未開啟工作區"
+    }
+  },
+  "gitCheck": {
+    "banner": {
+      "checkAgain": "再次檢查",
+      "dismissAriaLabel": "關閉 Git 通知",
+      "failedTitle": "Git 未執行",
+      "howToInstall": "如何安裝",
+      "missingDescription": "提交、分支、差異與工作樹都需要 Git。請安裝後再次檢查。"
+    }
+  },
+  "home": {
+    "actions": {
+      "linkedTask": {
+        "description": "一個任務橫跨多個儲存庫",
+        "title": "連結任務"
+      },
+      "newSession": {
+        "inWorkspace": "於 {{project}}",
+        "pickFolderFirst": "請先選擇資料夾"
+      },
+      "newTask": {
+        "description": "在全新的 {{agent}} 工作階段中開始工作",
+        "title": "新任務"
+      },
+      "openFolder": {
+        "description": "瀏覽並選取要開啟為工作區的專案",
+        "title": "開啟資料夾"
+      }
+    },
+    "changedFiles": {
+      "moreOpenDiff_other": "另有 +{{count}} 項 — 開啟差異檢視",
+      "noWorkspace": "未選取工作區。"
+    },
+    "errorBanner": {
+      "checkInstalled": "請檢查 {{agent}} 是否已安裝，以及其路徑是否正確。",
+      "couldntStart": "無法啟動 {{agent}}"
+    },
+    "recentSessions": {
+      "empty": "尚無工作階段。",
+      "title": "最近的工作階段"
+    },
+    "recentWorkspaces": {
+      "empty": "尚無工作區。",
+      "last": "上次",
+      "title": "最近的工作區"
+    },
+    "subtitle": "開啟工作區，或從上次停下的地方繼續。"
+  },
+  "imageViewer": {
+    "closeTitle": "關閉圖片",
+    "readFailed": "讀取圖片失敗",
+    "unsupportedFile": "不支援的圖片檔案"
+  },
+  "language": {
+    "nativeName": "繁體中文"
+  },
+  "menu": {
+    "actualSize": "實際大小",
+    "close": "關閉視窗",
+    "edit": "編輯",
+    "file": "檔案",
+    "forceReload": "強制重新載入",
+    "minimize": "最小化",
+    "newWorkspace": "新增工作區...",
+    "openProject": "開啟專案...",
+    "redo": "重做",
+    "reload": "重新載入",
+    "toggleDevTools": "切換開發人員工具",
+    "toggleFullScreen": "切換全螢幕",
+    "undo": "復原",
+    "view": "檢視",
+    "window": "視窗",
+    "zoom": "縮放",
+    "zoomIn": "放大",
+    "zoomOut": "縮小"
+  },
+  "missionControl": {
+    "controlUnavailable": "無法控制",
+    "idle": "{{agent}} 閒置",
+    "liveSessions": "即時工作階段",
+    "needsAttention_other": "{{count}} 項需要注意",
+    "newTask": "新任務",
+    "noLiveRuntimes": "尚無即時工作階段執行環境。開始任務，讓 Pi 在背景中工作。",
+    "noWorkflowRuns": "尚無工作流程執行。",
+    "open": "開啟",
+    "openAllWorkflows": "開啟所有工作流程",
+    "proceed": "繼續",
+    "proceedWithWorkflow": "繼續此工作流程",
+    "refreshWorkflowRuns": "重新整理工作流程執行",
+    "resumeFailed": "無法繼續 {{workflow}}：{{reason}}",
+    "resumeFailedGeneric": "無法繼續 {{workflow}}。請開啟該次執行以查看詳細資料。",
+    "retryWithWorkflow": "以此工作流程重試",
+    "review": "檢閱",
+    "runtimeState": {
+      "completed": "已完成",
+      "failed": "失敗",
+      "idle": "閒置",
+      "needsApproval": "需要核准",
+      "stopped": "已停止",
+      "working": "運作中"
+    },
+    "startingSession": "正在啟動工作階段",
+    "subtitle": "來自所有專案的背景工作階段與工作流程執行。",
+    "title": "任務控制中心",
+    "unknownProject": "未知專案",
+    "workflowActivity": "工作流程活動",
+    "workflowStatus": {
+      "aborted": "已中止",
+      "completed": "已完成",
+      "failed": "失敗",
+      "paused": "已暫停",
+      "pending": "待處理",
+      "running": "執行中",
+      "unknown": "未知"
+    }
+  },
+  "models": {
+    "readFailure": {
+      "invalidJson": "{{file}} 不是有效的 JSON：{{detail}}",
+      "invalidJsonNoDetail": "{{file}} 不是有效的 JSON",
+      "invalidYaml": "{{file}} 不是有效的 YAML：{{detail}}",
+      "invalidYamlNoDetail": "{{file}} 不是有效的 YAML",
+      "missingProviders": "{{file}} 不是有效的模型設定（缺少 \"providers\"）",
+      "unreadable": "無法讀取 {{file}}：{{detail}}"
+    },
+    "selector": {
+      "current": "目前",
+      "currentModelTitle": "{{model}}\n{{hint}}",
+      "loadFailed": "無法載入模型",
+      "noModelsMatch": "沒有符合的模型",
+      "searchPlaceholder": "搜尋模型…",
+      "selectModel": "選取模型",
+      "selectModelCycleHint": "選取模型（{{agent}} 執行中時用 Ctrl+P 循環切換）",
+      "selectModelWithShortcut": "選取模型（{{shortcut}}，或在 {{agent}} 執行中時按 Ctrl+P 循環切換）"
+    }
+  },
+  "notes": {
+    "backButton": "返回",
+    "backTitle": "返回筆記",
+    "deleteNoteTitle": "刪除筆記",
+    "editNoteTitle": "編輯筆記",
+    "empty": {
+      "noMatch": "沒有符合搜尋條件的筆記。",
+      "noneYet": "尚無筆記。建立一則筆記以重複使用提示詞。"
+    },
+    "form": {
+      "bodyLabel": "提示詞 / 指令",
+      "bodyPlaceholder": "可重複使用的提示詞或指令文字...",
+      "editHeading": "編輯筆記",
+      "saveFailed": "儲存筆記失敗",
+      "saving": "儲存中...",
+      "scopeLabel": "範圍",
+      "tagsLabel": "標籤",
+      "tagsPlaceholder": "以空格或逗號分隔",
+      "thisWorkspaceFallback": "此工作區",
+      "titleLabel": "標題",
+      "titlePlaceholder": "例如：含測試的重構"
+    },
+    "insertButton": "插入",
+    "insertIntoChatTitle": "插入至聊天輸入框",
+    "newNoteButton": "新增筆記",
+    "picker": {
+      "createNote": "建立筆記",
+      "navigationHint": "↑↓ 瀏覽 · Enter 插入 · Esc 關閉",
+      "noMatchingNotes": "沒有符合的筆記",
+      "noSavedNotes": "尚無已儲存的筆記。",
+      "notComposeBox": "此選擇器用於插入您已儲存的筆記——它不是撰寫框。",
+      "searchPlaceholder": "搜尋已儲存的筆記以插入..."
+    },
+    "scope": {
+      "other": "其他工作區",
+      "workspaceFallback": "工作區"
+    },
+    "searchPlaceholder": "搜尋標題、內文或標籤...",
+    "title": "筆記",
+    "viewNoteTitle": "檢視筆記"
+  },
+  "notifications": {
+    "completed": "Pi 已完成工作。",
+    "failed": "Pi 因錯誤而停止。",
+    "needs-approval": "Pi 正在等待您的核准。",
+    "withSession": "{{body}} 按一下以開啟已完成的工作階段。"
+  },
+  "openPath": {
+    "followUp": {
+      "reveal": "在資料夾中顯示",
+      "system": "以系統應用程式開啟"
+    },
+    "openInEditor": "在編輯器中開啟",
+    "openWithSystem": "以系統應用程式開啟",
+    "refusal": {
+      "editorRunning": "此專案的終端機中已有編輯器開啟。請關閉它，然後再試一次。",
+      "launchFailed": "編輯器未啟動。",
+      "noTerminalWorkspace": "請先開啟專案。終端機編輯器會在專案的終端機面板中開啟。",
+      "notFound": "此檔案或資料夾已不存在。",
+      "outsideRoots": "此路徑位於已開啟的專案之外。",
+      "runnableFile": "此檔案可作為程式執行，因此不會以系統應用程式開啟。",
+      "systemOpenFailed": "系統無法開啟此檔案或資料夾。"
+    },
+    "refusalTitle": "無法開啟",
+    "showInFolder": "在資料夾中顯示"
+  },
+  "packages": {
+    "catalog": {
+      "emptyHint": "造訪 <link>pi.dev/packages</link> 以瀏覽",
+      "emptyTitle": "找不到套件",
+      "resultsCap": "顯示 {{shown}} 個，共 {{total}} 個 — 請調整搜尋條件以縮小結果範圍。",
+      "searchPlaceholder": "搜尋套件...",
+      "viewRepo": "檢視儲存庫"
+    },
+    "installBar": {
+      "placeholder": "npm:package-name 或 git:github.com/user/repo"
+    },
+    "installed": {
+      "checkingUpdates": "正在檢查更新…",
+      "checkUpdatesButton": "檢查更新",
+      "emptyHint": "瀏覽目錄或使用上方的安裝列",
+      "emptyTitle": "尚未安裝套件",
+      "removeButton": "移除套件",
+      "updateAllButton": "全部更新",
+      "updatePackageAria": "更新 {{name}}",
+      "updatesAvailable_other": "{{count}} 項更新可用",
+      "updateToVersion": "更新至 v{{version}}",
+      "versionUpdateArrow": "v{{from}} → v{{to}}"
+    },
+    "tabs": {
+      "catalog": "目錄",
+      "installed": "已安裝"
+    },
+    "title": "套件與技能",
+    "type": {
+      "extension": "擴充功能",
+      "package": "套件",
+      "prompt": "提示詞",
+      "skill": "技能",
+      "theme": "主題"
+    },
+    "viewOnNpm": "在 npm 上檢視"
+  },
+  "palette": {
+    "navigationHint": "↑↓ 瀏覽 · Enter/Tab 執行 · / 僅限指令 · Esc 關閉",
+    "noMatches": "沒有符合項目",
+    "searchPlaceholder": "搜尋指令、工作區、工作階段、檔案...",
+    "sections": {
+      "files": "檔案",
+      "sessions": "工作階段",
+      "workspaces": "工作區"
+    }
+  },
+  "permissionMode": {
+    "ask-commands": {
+      "description": "{{agent}} 會在執行 shell 指令前詢問。",
+      "label": "執行指令前詢問",
+      "shortLabel": "詢問指令"
+    },
+    "ask-edits": {
+      "description": "{{agent}} 會在編輯檔案及可變更檔案的 shell 指令前詢問。",
+      "label": "編輯前詢問",
+      "shortLabel": "詢問編輯"
+    },
+    "plan-readonly": {
+      "description": "僅啟用讀取／搜尋／列出工具。檔案編輯與 shell 指令皆被封鎖。",
+      "label": "規劃／唯讀",
+      "shortLabel": "唯讀"
+    },
+    "trusted": {
+      "description": "所有 {{agent}} 工具皆已啟用，適用於您信任的工作流程。",
+      "label": "受信任",
+      "shortLabel": "受信任"
+    }
+  },
+  "permissionRules": {
+    "action": {
+      "allow": "允許",
+      "deny": "拒絕"
+    },
+    "addRuleButton": "新增規則",
+    "copyFromGlobalButton": "從全域複製",
+    "copyFromGlobalTitle": "將全域規則清單複製到此工作區（在您儲存前會取代下方清單）",
+    "exportTitle": "將下方清單匯出為 JSON 檔案",
+    "importTitle": "從 JSON 檔案匯入規則（在您儲存前會取代下方清單）",
+    "legend": "拒絕一律優先，其次為允許，接著由上方模式決定。使用 * 作為萬用字元。",
+    "loadErrorMessage": "已儲存的規則檔案無效，因此遭到忽略：{{error}}",
+    "noRules": "尚無規則 — 上方模式會決定所有事項。",
+    "patternPlaceholder": "模式，例如 npm test*（留空 = 任何輸入）",
+    "removeRuleAria": "移除規則 {{index}}",
+    "removeRuleTitle": "移除規則",
+    "removeWorkspaceRulesButton": "移除工作區規則",
+    "removeWorkspaceRulesTitle": "刪除此工作區的 .pi-desktop/permission-rules.json；全域規則將再次適用",
+    "revokeTrustButton": "撤銷信任",
+    "rowActionAria": "規則 {{index}} 的動作",
+    "rowPatternAria": "規則 {{index}} 的模式",
+    "rowToolAria": "規則 {{index}} 的工具",
+    "toolPlaceholder": "工具（* = 任何）",
+    "toolRequiredError": "規則 {{index}}：必須指定工具（任何工具請使用 *）",
+    "trustedMessage": "受信任 — 此工作區的允許規則會生效，且 HTML 預覽會執行指令碼。",
+    "trustWorkspaceButton": "信任工作區",
+    "untrustedMessage": "此工作區的 HTML 預覽為靜態（已停用指令碼）。信任此工作區即可啟用互動式預覽及任何允許規則。",
+    "untrustedWithAllowRulesMessage": "在您信任此工作區前，其允許規則不會生效，且 HTML 預覽為靜態。其拒絕規則仍會套用。請只信任來自可信來源的工作區。",
+    "workspaceOverrideNotice": "此工作區有自己的規則檔案（.pi-desktop/permission-rules.json）。其拒絕規則會套用於這些全域規則之上；其允許規則僅在您信任此工作區時生效 — 請參閱「此工作區」分頁。"
+  },
+  "permissions": {
+    "prompt": {
+      "body": "{{agent}} 想要執行 {{tool}} 工具。",
+      "command": "指令：\n{{command}}",
+      "target": "目標：{{path}}",
+      "title": "允許 {{tool}}？"
+    }
+  },
+  "quickChat": {
+    "activeTasksCount_other": "{{count}} 項進行中的任務",
+    "chooseProject": "選取專案",
+    "chooseProjectFirst": "傳送前請先選擇專案資料夾。",
+    "chooseSession": "選擇工作階段",
+    "completed": "已完成",
+    "errors": {
+      "runtimeBusy": "工作階段忙碌、已停止或正在等待回答時，無法切換。",
+      "staleApproval": "此確認已無法使用。",
+      "staleBinding": "選取的工作階段已變更。請再試一次。",
+      "stateUnavailable": "無法讀取工作階段狀態。請再試一次。",
+      "submitting": "已有訊息正在提交。",
+      "targetUnavailable": "此工作階段已無法使用。請選取其他工作階段。"
+    },
+    "failed": "失敗",
+    "hide": "隱藏快速聊天（任務會繼續執行）",
+    "loading": "正在載入工作階段…",
+    "needsApproval": "正在等待您的回答",
+    "newTask": "新任務",
+    "newTaskDescription": "描述要做的事；代理程式會在背景中工作。",
+    "noMatchingSessions": "沒有符合的工作階段",
+    "noProject": "無專案",
+    "open": "開啟",
+    "openInMain": "在主視窗中檢視",
+    "pickWorkspace": "開啟專案資料夾…",
+    "ready": "就緒",
+    "retry": "重試",
+    "savedSession": "已儲存的工作階段",
+    "searchSessions": "搜尋工作階段",
+    "sendRejected": "引擎未接受此訊息。",
+    "sessions": "工作階段",
+    "startConversation": "傳送訊息至此工作階段。",
+    "starting": "正在啟動…",
+    "steerHint": "為目前執行加入指示，不會將新任務排入佇列。",
+    "stopFailed": "無法停止此任務，請再試一次。",
+    "stopped": "已由您停止",
+    "targetUnavailable": "此工作階段已無法使用。請重新選擇工作階段；您的草稿已保留。",
+    "title": "快速聊天",
+    "untitledSession": "未命名工作階段",
+    "working": "處理中"
+  },
+  "repoSets": {
+    "bar": {
+      "addRepository": "新增儲存庫",
+      "addRepositoryTitle": "為此任務新增儲存庫",
+      "ariaLabel": "此任務中的儲存庫",
+      "changed_other": "{{count}} 項變更",
+      "clean": "乾淨",
+      "main": "主要",
+      "missing": "資料夾不存在",
+      "openPullRequest": "開啟拉取請求",
+      "openPullRequestAriaLabel": "開啟 {{name}} 的拉取請求",
+      "shipAll": "全部交付",
+      "shipAllTitle": "在每個有變更的儲存庫中提交、推送並開啟連結的拉取請求",
+      "sourceWasDirty": "您自己的簽出副本有未提交的變更。此工作樹從最後一次提交開始，因此不包含那些變更。"
+    },
+    "dialog": {
+      "closeAriaLabel": "關閉"
+    },
+    "edit": {
+      "addRepository": "新增儲存庫",
+      "back": "返回",
+      "delete": "刪除集合",
+      "deleteConfirmMessage": "要刪除「{{name}}」嗎？已開啟的連結任務會繼續運作，您的儲存庫不會變更。",
+      "deleteConfirmTitle": "刪除儲存庫集合？",
+      "editTitle": "編輯儲存庫集合",
+      "hint": "新增兩個或更多 git 儲存庫，並選擇主要儲存庫。",
+      "mainLabel": "主要",
+      "mainTitle": "代理程式會在主要儲存庫中啟動，並遵循其專案規則。",
+      "nameLabel": "集合名稱",
+      "newTitle": "新增儲存庫集合",
+      "pickFolderTitle": "選擇 git 儲存庫",
+      "removeRepositoryAriaLabel": "移除 {{name}}",
+      "repositoriesLabel": "儲存庫",
+      "repositoryNameAriaLabel": "儲存庫名稱"
+    },
+    "errors": {
+      "alreadyInTask": "此儲存庫已在此任務中：{{path}}",
+      "checkoutFailed": "無法為此任務準備「{{name}}」。未變更任何儲存庫。{{detail}}",
+      "duplicateFolder": "此資料夾在集合中出現兩次：{{path}}",
+      "duplicateName": "有兩個儲存庫名為「{{name}}」。請為每個儲存庫設定各自的名稱。",
+      "folderMissing": "此資料夾不存在：{{path}}",
+      "nameRequired": "請為集合命名。",
+      "notFound": "此儲存庫集合已不存在。",
+      "notGitRepository": "此資料夾不在 git 儲存庫中：{{path}}",
+      "notLinkedTask": "此分頁不是連結任務。",
+      "oneMainRepository": "請選擇一個主要儲存庫。",
+      "repositoryNameRequired": "請為每個儲存庫命名。",
+      "repositoryNotInTask": "「{{name}}」不在此任務中。",
+      "sameRepository": "「{{name}}」是已在集合中的儲存庫的另一個簽出副本。",
+      "tooFewRepositories": "請至少新增 {{minimum}} 個儲存庫。"
+    },
+    "mode": {
+      "inPlace": {
+        "description": "代理程式會在您自己的簽出副本上，於目前的分支中編輯。",
+        "label": "就地",
+        "short": "就地"
+      },
+      "isolated": {
+        "description": "在每個儲存庫中建立新的工作樹，全部位於同一個新分支上。您的簽出副本不會變更。",
+        "label": "隔離（建議）",
+        "short": "隔離"
+      }
+    },
+    "ship": {
+      "errors": {
+        "agentWorking": "代理程式仍在處理中。請在其停止後再交付。",
+        "onBaseBranch": "變更位於基礎分支 {{branch}} 上。請先建立另一個分支：全部交付會開啟拉取請求，且不會推送到基礎分支。"
+      },
+      "intro": "每個有變更的儲存庫都會獲得一次提交、一次推送和一個拉取請求。這些拉取請求會互相連結。",
+      "outcome": {
+        "failed": "在「{{step}}」步驟失敗",
+        "missing": "資料夾不存在",
+        "shipped": "已交付",
+        "unchanged": "無需交付"
+      },
+      "repositoriesLabel": "儲存庫",
+      "resultsLabel": "各儲存庫的結果",
+      "retry": "重試失敗項目",
+      "shipping": "正在交付…",
+      "step": {
+        "commit": "提交",
+        "link": "連結",
+        "pullRequest": "拉取請求",
+        "push": "推送"
+      },
+      "submit": "全部交付",
+      "title": "交付所有儲存庫"
+    },
+    "start": {
+      "editSet": "編輯",
+      "editSetAriaLabel": "編輯 {{name}}",
+      "empty": "尚無儲存庫集合。請建立一個以開始。",
+      "modeLabel": "代理程式的工作位置",
+      "nameLabel": "任務名稱",
+      "namePlaceholder": "留空時使用集合名稱",
+      "newSet": "新增儲存庫集合",
+      "repositoryCount_other": "{{count}} 個儲存庫",
+      "setLabel": "儲存庫集合",
+      "starting": "正在準備儲存庫…",
+      "submit": "開始任務",
+      "subtitle": "一個任務跨越多個 git 儲存庫，並以連結的拉取請求交付。",
+      "title": "新增連結任務"
+    }
+  },
+  "review": {
+    "gitStatusUnavailable": "無法取得 git 狀態",
+    "heading": "審查",
+    "openDiffButton": "開啟差異審查",
+    "openDiffHint": "檢視工作樹變更。",
+    "pendingApprovals": {
+      "none": "沒有等待中的核准請求。",
+      "queued_other": "有 {{count}} 個佇列項目正在等待目前的工作階段。"
+    },
+    "pendingApprovalsHeading": "待核准",
+    "permissionsHeading": "權限",
+    "sessionStatus": {
+      "idle": "{{agent}} 在目前的工作階段中閒置。",
+      "working": "{{agent}} 正在目前的工作階段中處理。"
+    },
+    "sessionStatusHeading": "工作階段狀態",
+    "subtitle": "在變更繼續進行前，控制 {{agent}} 可以執行哪些操作。"
+  },
+  "sessions": {
+    "activeBadge": "使用中",
+    "archivedBadge": "已封存",
+    "archivedToggle": {
+      "hideTitle": "隱藏已封存的工作階段",
+      "hidingNone": "未隱藏任何項目",
+      "showTitle": "顯示已封存的工作階段"
+    },
+    "currentProjectBadge": "目前",
+    "currentWorkspaceLabel": "目前工作區：",
+    "deleteConfirm": {
+      "message": "要刪除此工作階段嗎？它會移至系統資源回收筒；若資源回收筒無法使用，則會永久移除。"
+    },
+    "deleteEllipsis": "刪除...",
+    "empty": {
+      "createFirst": "建立您的第一個工作階段",
+      "noMatch": "沒有符合搜尋條件的工作階段",
+      "noneInProject": "此專案尚無工作階段",
+      "noneYet": "尚無工作階段",
+      "openProjectToSee": "開啟專案以查看其工作階段"
+    },
+    "engineSession": "{{engine}} 工作階段",
+    "header": {
+      "projectCount_other": "{{count}} 個專案",
+      "sessionCount_other": "{{count}} 個工作階段"
+    },
+    "pinnedBadge": "已釘選",
+    "runtime": {
+      "completed": "{{agent}} 已完成",
+      "failed": "{{agent}} 因錯誤而停止",
+      "needsApproval": "{{agent}} 正在等待核准",
+      "working": "{{agent}} 正在處理"
+    },
+    "scopeToggle": {
+      "allSessions": "所有工作階段",
+      "currentOnly": "僅限目前",
+      "showCurrentProjectOnly": "僅顯示目前專案的工作階段",
+      "showEveryProject": "顯示所有專案的工作階段"
+    },
+    "searchPlaceholder": "搜尋工作階段或專案...",
+    "sessionActions": {
+      "ariaLabel": "工作階段動作",
+      "title": "工作階段動作（或右鍵點擊該列）"
+    },
+    "tags": {
+      "add": "新增",
+      "addPlaceholder": "新增標籤...",
+      "addTag": "新增標籤",
+      "autoTagHint": "依聊天內容自動標記 — 新增您自己的標籤即可取代",
+      "removeAutoTag": "移除自動標籤 {{tag}}",
+      "removeTag": "移除標籤 {{tag}}"
+    },
+    "time": {
+      "days_other": "{{count}} 天前",
+      "hours_other": "{{count}} 小時前",
+      "minutes_other": "{{count}} 分鐘前"
+    },
+    "title": "工作階段",
+    "unknownProject": "未知",
+    "unreadDot": "新活動"
+  },
+  "settings": {
+    "actions": {
+      "reset": "重設為預設值",
+      "save": "儲存設定",
+      "saved": "已儲存！"
+    },
+    "agentInstallation": {
+      "appliesToNewSessions": "此變更會套用至新的工作階段。已開啟的工作階段會繼續使用其啟動時的引擎。",
+      "autoDetectOption": "自動偵測（優先 Pi，其次 OMP）",
+      "chooseExecutableTitle": "選擇執行檔或安裝目錄",
+      "customPathOption": "自訂路徑…",
+      "description": "自動偵測 Pi 與 OMP、選擇已安裝的引擎，或使用自訂的執行檔/路徑。",
+      "detectedCount_other": "偵測到 {{count}} 個已安裝的引擎",
+      "engineAriaLabel": "代理引擎",
+      "engineAutoOption": "自動",
+      "installedOption": "{{engine}} — {{path}}",
+      "label": "代理安裝",
+      "noneDetected": "尚未偵測到 Pi 或 OMP 安裝",
+      "ompNotFoundOption": "OMP（找不到）",
+      "pathPlaceholder": "可執行檔、cli.js 或安裝目錄的路徑",
+      "rescanTitle": "重新掃描已安裝的代理",
+      "scanningStatus": "正在掃描常見安裝位置與 PATH…",
+      "selectDialogTitle": "選取代理可執行檔或目錄"
+    },
+    "autoScroll": {
+      "description": "自動捲動至新訊息",
+      "label": "自動捲動"
+    },
+    "chatImport": {
+      "alreadyImported": "已匯入",
+      "empty": "找不到聊天。",
+      "engine": "匯入為",
+      "failure": {
+        "folderMissing": "該聊天的專案資料夾已不存在。",
+        "invalidPath": "此檔案不在聊天資料夾中。",
+        "noMessages": "該聊天沒有可匯入的訊息。",
+        "unreadable": "無法讀取聊天檔案。",
+        "writeFailed": "無法寫入工作階段檔案。"
+      },
+      "folderMissing": "資料夾不存在",
+      "import_other": "匯入 {{count}} 個聊天",
+      "intro": "將聊天複製到 {{agent}} 工作階段。原始檔案僅會被讀取。",
+      "loading": "正在尋找聊天…",
+      "progress": "{{done}} / {{total}}",
+      "results": {
+        "failed_other": "失敗：{{count}}",
+        "imported_other": "已匯入：{{count}}",
+        "skipped_other": "已略過（已匯入）：{{count}}"
+      },
+      "selectFolder": "選取此資料夾中的所有聊天",
+      "sourceRoot": "讀取 {{path}}",
+      "unknownFolder": "未知資料夾",
+      "untitled": "未命名的聊天"
+    },
+    "chatWidth": {
+      "description": "訊息與提示框可成長的寬度",
+      "fullOption": "全寬",
+      "label": "聊天寬度",
+      "normalOption": "一般"
+    },
+    "codeEditorFontSize": {
+      "description": "程式碼編輯器／檔案檢視器的字型大小",
+      "label": "程式碼編輯器字型大小"
+    },
+    "consensusMode": {
+      "arbiterOption": "仲裁者合併（快速）",
+      "debateOption": "一輪辯論（較慢，約 2 倍成本）",
+      "description": "議會成員如何達成共識",
+      "label": "共識模式"
+    },
+    "councilEnabled": {
+      "confirmButton": "啟用",
+      "confirmMessage": "每次執行除了 {{engine}} 之外，還會啟動 Claude 與 Codex。這可能會大幅增加 token 用量與額度／API 費用。僅在您能接受額外支出時才啟用。",
+      "confirmTitle": "啟用議會規劃？",
+      "description": "與 Pi 並行啟動 Claude／Codex 來規劃任務。會增加 token 用量與額度／API 費用。",
+      "label": "啟用議會規劃"
+    },
+    "councilMembers": {
+      "description": "哪些代理參與議會規劃",
+      "label": "成員",
+      "notDetected": "（未偵測到）"
+    },
+    "councilTimeout": {
+      "description": "等待每個代理的時間（{{min}}-{{max}}）",
+      "label": "每位成員逾時（秒）"
+    },
+    "customTheme": {
+      "createButton": "建立主題",
+      "description": "複製目前的主題，或編輯您建立的主題",
+      "editButton": "編輯主題",
+      "label": "自訂主題"
+    },
+    "darkTheme": {
+      "description": "系統處於深色模式時使用",
+      "label": "深色主題"
+    },
+    "desktopNotifications": {
+      "description": "當 Pi 在您未檢視的工作區中完成、失敗或等待核准時通知",
+      "label": "桌面通知"
+    },
+    "editor": {
+      "description": "在此電腦上找到的編輯器。終端機編輯器會在專案終端機面板的「編輯器」分頁中開啟。",
+      "label": "開啟檔案的方式",
+      "missingNote": "找不到已儲存的編輯器。檔案將以系統預設程式開啟。",
+      "rescan": "重新掃描",
+      "systemDefault": "系統預設",
+      "terminalOption": "{{name}}（{{tag}}）",
+      "terminalTag": "終端機"
+    },
+    "keepAwake": {
+      "description": "避免此電腦進入睡眠。螢幕仍可關閉。闔上筆電上蓋仍會使電腦進入睡眠。",
+      "label": "讓此電腦保持喚醒",
+      "modes": {
+        "always": "總是",
+        "off": "關閉",
+        "whileWorking": "代理工作時"
+      },
+      "status": {
+        "holding": "狀態：讓此電腦保持喚醒",
+        "off": "狀態：關閉",
+        "unsupported": "狀態：Pi Desktop 無法在此系統上阻止睡眠。找不到電源管理程式與 systemd 睡眠鎖定。",
+        "waitingForWork": "狀態：等待工作"
+      }
+    },
+    "language": {
+      "description": "選單、按鈕與訊息的語言",
+      "label": "語言",
+      "labelWithEnglish": "{{label}}（{{english}}）",
+      "optionLabel": "{{nativeName}}（{{name}}）",
+      "system": "系統預設（{{language}}）"
+    },
+    "lightTheme": {
+      "description": "系統處於淺色模式時使用",
+      "label": "淺色主題"
+    },
+    "minimizeToTrayOnClose": {
+      "description": "關閉視窗時讓 Pi Desktop 繼續在系統匣中執行，而非結束程式（Windows 與 Linux）",
+      "label": "關閉時最小化至系統匣"
+    },
+    "openToHomeOnLaunch": {
+      "description": "開啟：完整首頁啟動器（統計、最近項目、開啟資料夾）。關閉：開啟聊天，顯示空白工作階段中央提示與專案選擇器。",
+      "label": "啟動時開啟首頁"
+    },
+    "permissionMode": {
+      "description": "Pi 動作的預設安全模式",
+      "label": "權限模式"
+    },
+    "permissionRules": {
+      "description": "針對上述模式的個別工具精細覆寫",
+      "exportFailed": "匯出失敗",
+      "importFailed": "匯入失敗",
+      "label": "權限規則",
+      "removeWorkspaceConfirmMessage": "要刪除此工作區的 .pi-desktop/permission-rules.json 嗎？全域權限規則將重新生效。",
+      "removeWorkspaceConfirmTitle": "移除工作區規則",
+      "saveError_global": "設定已儲存，但全域權限規則未儲存：{{error}}",
+      "saveError_workspace": "設定已儲存，但工作區權限規則未儲存：{{error}}",
+      "scopeTabListAriaLabel": "權限規則範圍",
+      "workspaceScopeTab": "此工作區"
+    },
+    "resumeLastSession": {
+      "description": "開啟工作區時，繼續其最近的工作階段，而非開始新的工作階段",
+      "label": "繼續上次工作階段"
+    },
+    "runOnStartup": {
+      "description": "登入電腦時自動啟動 Pi Desktop（僅在已安裝的版本中生效）",
+      "label": "登入時啟動",
+      "ownDataFolder": "此視窗使用自己的資料夾。只有主要的 Pi Desktop 能在您登入時啟動。"
+    },
+    "sections": {
+      "agentConfiguration": "代理設定",
+      "appearance": "外觀",
+      "behavior": "行為",
+      "chatImport": "匯入聊天",
+      "customModels": "自訂模型",
+      "editor": "編輯器",
+      "multiAgentCouncilPlanning": "多代理議會規劃",
+      "typesafe": "TypeSafe Jev",
+      "voiceDictation": "語音聽寫"
+    },
+    "shortcuts": {
+      "actionWithShortcut": "{{action}}（{{shortcut}}）",
+      "commandPalette": "命令面板",
+      "commitPush": "檢閱／提交並推送",
+      "description": "點擊快速鍵並按下包含 Cmd 或 Ctrl 的新組合。變更會立即套用；「儲存」會讓變更在重新啟動後保留。工作階段導覽會循環切換目前專案中開啟的工作階段。其他原生選單與編輯器快速鍵維持不變。Escape 可取消錄製。從任何應用程式語音聽寫的快速鍵在其他應用程式位於前景時仍可運作，並在儲存時套用。",
+      "disable": "停用",
+      "disableAction": "停用 {{action}} 的快速鍵",
+      "disabled": "已停用",
+      "duplicate": "{{action}} 與 {{other}} 使用相同的快速鍵。請選擇其他組合。",
+      "globalDictation": "從任何應用程式使用語音聽寫：按一下即可開始或停止",
+      "globalUnsaved": "儲存以套用此變更。下方的系統註冊仍使用已儲存的設定。",
+      "heading": "鍵盤快速鍵",
+      "inUse": "{{shortcut}} 已被「{{action}}」使用。請選擇其他組合。",
+      "invalid": "請使用 Cmd 或 Ctrl 搭配字母、數字、標點符號鍵、Space 或 F1–F12。",
+      "modelSelector": "模型選擇器",
+      "nextProject": "下一個專案",
+      "nextSession": "下一個開啟的工作階段",
+      "notes": "筆記選擇器",
+      "openQuickChat": "開啟 Quick Chat",
+      "pressKeys": "請按下組合鍵…",
+      "previousProject": "上一個專案",
+      "previousSession": "上一個開啟的工作階段",
+      "pushToTalk": "語音聽寫：按住即可說話",
+      "quickChat": "Quick Chat（全域）",
+      "quickChatDescription": "從任何應用程式顯示或隱藏 Quick Chat。在您選擇快速鍵之前為關閉狀態。",
+      "registrationActive": "已儲存並註冊的系統快速鍵：{{shortcut}}",
+      "registrationDisabled": "已儲存的快速鍵：已停用。未註冊任何系統快速鍵。",
+      "registrationFailed": "已儲存的快速鍵 {{shortcut}} 未生效：可能有其他應用程式正在使用，或系統快速鍵註冊功能無法使用。請選擇其他快速鍵，或儲存後再試。",
+      "registrationLoading": "正在檢查系統快速鍵註冊…",
+      "registrationUnknown": "無法讀取系統註冊狀態。儲存快速鍵不代表它一定生效。",
+      "reserved": "此組合已保留給原生選單或編輯器動作使用。",
+      "reset": "重設快速鍵",
+      "sidebar": "側邊欄",
+      "thinkingBlocks": "思考區塊：全部收合或展開"
+    },
+    "showThinking": {
+      "description": "在回應中顯示模型的思考區塊",
+      "label": "顯示思考"
+    },
+    "singleDollarMath": {
+      "description": "將單個錢幣符號之間的文字（例如 $x$）視為數學式。像 $5 和 $10 這樣的金額可能會因此被誤判為數學式。",
+      "label": "單 $ 數學式"
+    },
+    "suggestNextSteps": {
+      "description": "在每回合結束時，{{agent}} 最多可建議三個後續步驟，例如缺少的測試或無法檢查的工作。若要將某個步驟放入訊息輸入框，請點選該步驟。此設定會套用於儲存後才開始的工作階段。",
+      "label": "建議後續步驟"
+    },
+    "terminalFontSize": {
+      "description": "終端機面板的字型大小",
+      "label": "終端機字型大小"
+    },
+    "theme": {
+      "deleteConfirmMessage": "要刪除主題「{{themeName}}」嗎？此動作無法復原。",
+      "deleteConfirmTitle": "刪除主題",
+      "description": "應用程式配色方案",
+      "editNotFoundError": "找不到目前的主題可供編輯",
+      "exportNotFoundError": "找不到目前的主題可供匯出",
+      "label": "主題",
+      "systemOption": "系統"
+    },
+    "themeActions": {
+      "browseGalleryButton": "瀏覽圖庫",
+      "description": "匯入、匯出或從 URL 安裝主題",
+      "label": "主題動作"
+    },
+    "typesafe": {
+      "apiKey": {
+        "environment": "Pi Desktop 啟動時的環境中已設定 TYPESAFE_API_KEY。Pi 和 OMP 會使用該值。",
+        "invalid": "這不是有效的 API 金鑰。請重新貼上，且不要包含空格。",
+        "label": "API 金鑰",
+        "nextSession": "新工作階段會取得金鑰。請重新啟動已開啟的工作階段，讓它取得金鑰。",
+        "placeholder": "貼上您的 TypeSafe API 金鑰",
+        "remove": "移除金鑰",
+        "save": "儲存",
+        "saved": "已儲存。只有您的使用者帳戶可以讀取。"
+      },
+      "intro": "Jev 是 TypeSafe 的判斷模型。請在此儲存您的 API 金鑰並安裝 Jev 技能。之後 Pi 和 OMP 便會使用該金鑰，而不會再詢問。Pi Desktop 本身不會呼叫 TypeSafe。",
+      "links": {
+        "agentSkill": "Jev 技能指南",
+        "apiKeys": "取得 API 金鑰",
+        "introduction": "TypeSafe 文件"
+      },
+      "skill": {
+        "install": "安裝",
+        "installed": "已安裝（{{version}}）",
+        "installedElsewhere": "已安裝於 Pi Desktop 之外。請使用當初安裝它的工具來管理。",
+        "label": "Jev 技能",
+        "location": "位置：{{directory}}",
+        "notInstalled": "未安裝。它會教導 Pi 和 OMP 如何使用 TypeSafe。",
+        "remove": "移除技能",
+        "update": "更新至 {{version}}"
+      }
+    },
+    "uiFontFamily": {
+      "description": "從清單中選擇字型。若字型未安裝，會退回使用系統字型。選擇「預設字型」即可還原預設值。終端機與程式碼編輯器不會改變。",
+      "label": "介面字型",
+      "placeholder": "預設字型"
+    },
+    "uiFontSize": {
+      "description": "聊天、面板與側邊欄 — 不包括終端機或程式碼編輯器",
+      "label": "介面字型大小"
+    },
+    "unreadableFile": {
+      "detail": "檔案：{{path}}\n\n請修正此檔案，或將其移除，以使用預設設定重新開始。",
+      "message": "{{product}} 無法讀取其設定檔案。它會使用預設設定，且無法儲存設定變更。",
+      "title": "設定檔案問題"
+    },
+    "voice": {
+      "device": {
+        "auto": "自動",
+        "cpu": "CPU",
+        "gpu": "GPU"
+      },
+      "downloading": "正在下載 {{done}} / {{total}} 個檔案",
+      "englishOnly": "僅英文",
+      "getVersion": "取得 {{version}}",
+      "gpuUnnamed": "GPU",
+      "install": "安裝",
+      "intro": "對著麥克風說話，Pi Desktop 會將您的語音轉換成文字，並在您的電腦上處理。請選擇要下載的模型。在您選擇之前，不會下載任何模型。",
+      "multilingual": "多國語言",
+      "precision": {
+        "fp16": "GPU 版本（fp16）",
+        "int8": "CPU 版本（int8）"
+      },
+      "remove": "移除",
+      "restartRequired": "重新啟動 Pi Desktop 以套用此變更。",
+      "runOn": "執行於",
+      "runtimeCpu": "使用各模型的 CPU 版本，在處理器（CPU）上執行。",
+      "runtimeCpuNoGpu": "找不到可用的顯示卡，因此語音功能會使用各模型的 CPU 版本，在處理器（CPU）上執行。",
+      "runtimeGpu": "使用各模型的 GPU 版本，在您的顯示卡（{{name}}）上執行。",
+      "selected": "使用中",
+      "server": {
+        "address": "伺服器位址",
+        "addressInvalid": "請輸入 http:// 或 https:// 位址，且不包含使用者名稱、查詢字串或 #。",
+        "addressPlaceholder": "https://speech.example.com/v1",
+        "addressTip": "您錄製的語音會傳送至此位址以轉換成文字。",
+        "intro": "每次您暫停時，Pi Desktop 會將您所說的內容傳送至此伺服器，並加入伺服器回傳的文字。伺服器必須接受 OpenAI 相容的轉錄請求。",
+        "key": "API 金鑰（選填）",
+        "keyInvalid": "這看起來不像 API 金鑰。請貼上金鑰，且不要包含空格或換行。",
+        "keyPlaceholder": "貼上伺服器的 API 金鑰",
+        "keyRemove": "移除",
+        "keySave": "儲存金鑰",
+        "keySaved": "金鑰已儲存",
+        "language": "語言",
+        "languagePlaceholder": "自動偵測",
+        "model": "模型",
+        "modelPlaceholder": "伺服器上的模型名稱",
+        "notReady": "請輸入位址和模型，才能使用此伺服器進行聽寫。",
+        "prompt": "提示詞",
+        "promptPlaceholder": "轉錄文字的選填字詞或風格",
+        "ready": "聽寫功能使用此伺服器。",
+        "save": "儲存"
+      },
+      "sizeMb": "~{{mb}} MB",
+      "transcribe": "轉錄",
+      "transcriber": {
+        "local": "在這部電腦上",
+        "server": "在您選擇的伺服器上"
+      },
+      "use": "使用"
+    }
+  },
+  "sidebar": {
+    "archived": {
+      "collapseTitle": "收合已封存的工作階段",
+      "expandTitle": "展開已封存的工作階段",
+      "heading_other": "已封存（{{count}}）"
+    },
+    "header": {
+      "closeSidebar": "關閉側邊欄",
+      "homeAriaLabel": "首頁",
+      "homeTitle": "首頁（按 Esc 開啟啟動器）"
+    },
+    "nav": {
+      "activitySection": "活動",
+      "chat": "聊天",
+      "missionControl": "Mission Control",
+      "missionControlTitle": "所有背景工作階段與工作流程",
+      "newTaskTitle": "在全新的 {{agent}} 工作階段中開始工作",
+      "sessions": "工作階段",
+      "sessionsTitle": "此專案中的工作階段",
+      "timeline": "時間軸",
+      "timelineTitleWithProject": "{{project}} 的時間軸",
+      "workflows": "工作流程",
+      "workflowsTitleNoProject": "所有工作流程執行記錄（未開啟專案）",
+      "workflowsTitleWithProject": "{{project}} 中的工作流程執行記錄",
+      "workspaceSection": "工作區"
+    },
+    "newSessionButton": {
+      "label": "新工作階段",
+      "openProjectToBegin": "先開啟專案以開始",
+      "shortcutKbd": "Ctrl N",
+      "startsIn": "開始於 {{project}}",
+      "titleNoProject": "請先開啟專案",
+      "titleWithShortcut": "在此專案中開始新工作階段（Ctrl/Cmd+N）"
+    },
+    "openProjectFolder": {
+      "ariaLabel": "開啟專案資料夾",
+      "titleWithShortcut": "開啟專案資料夾（Ctrl/Cmd+O）"
+    },
+    "promptsWaitingInOtherWorkspaces_other": "其他工作區中有 {{count}} 個 Pi 提示等待處理",
+    "recentSessions": {
+      "emptyInProject": "此專案中尚無工作階段。",
+      "emptyNoProject": "開啟專案以檢視其工作階段。",
+      "headingNoProject": "最近的工作階段",
+      "headingWithProject": "{{project}} 中的最近項目",
+      "startOneNow": "立即開始",
+      "viewAll": "檢視全部"
+    },
+    "sessionNamePlaceholder": "工作階段名稱",
+    "sessionRow": {
+      "tooltipActive": "{{title}}\n\n按一下開啟 · 按兩下重新命名 · 按右鍵執行動作",
+      "tooltipInactive": "{{title}}\n\n按一下開啟 · 按右鍵執行動作"
+    },
+    "tools": {
+      "allWorkflows": "所有工作流程",
+      "allWorkflowsTitle": "所有專案的工作流程執行記錄",
+      "diagnostics": "診斷",
+      "notes": "備忘錄",
+      "packages": "套件",
+      "quickChatTitleNoShortcut": "開啟快速聊天。在「設定 > 鍵盤快速鍵」中設定快速鍵。",
+      "quickChatTitleWithShortcut": "開啟快速聊天（{{shortcut}}）",
+      "sectionLabel": "工具"
+    },
+    "workflowRunsForSession": "此工作階段的工作流程執行記錄",
+    "workspaceMenu": {
+      "changeFolder": "變更資料夾…",
+      "rename": "重新命名"
+    },
+    "workspaceSwitcher": {
+      "namePlaceholder": "工作區名稱",
+      "noWorkspace": "沒有工作區",
+      "openProjectEllipsis": "開啟專案…",
+      "tabClosedTitle": "分頁已關閉 · 按一下可重新開啟",
+      "triggerTitle": "按一下切換 · 按兩下重新命名 · 按右鍵開啟選項"
+    }
+  },
+  "skills": {
+    "emptyHint": "安裝技能套件，或在 .pi/skills/ 中建立技能",
+    "emptyOmp": "在 ~/.omp/agent/skills、~/.claude/skills 或專案 .omp/skills 中找不到技能",
+    "emptyPi": "在 ~/.pi/agent/skills 或專案 .pi/skills 中找不到技能",
+    "emptyTitle": "找不到技能",
+    "groups": {
+      "actions": "群組動作",
+      "delete": "刪除群組",
+      "deleteConfirmMessage": "要刪除群組「{{name}}」嗎？其中的技能會保持安裝狀態並回到主要清單。",
+      "deleteConfirmTitle": "刪除群組？",
+      "emptyGroup": "尚無技能。選取技能並選擇此群組。",
+      "groupLabel": "群組",
+      "moveDown": "下移",
+      "moveUp": "上移",
+      "namePlaceholder": "群組名稱",
+      "newGroup": "新增群組",
+      "newGroupOption": "新增群組…",
+      "noGroup": "不屬於群組",
+      "noMatches": "沒有符合搜尋條件的技能",
+      "noneAvailable": "目前引擎未安裝這些技能中的任何一個。",
+      "rename": "重新命名群組",
+      "searchPlaceholder": "搜尋技能",
+      "tip": "將技能分類到群組中。"
+    },
+    "providedByPlugin": "由已安裝的外掛程式提供",
+    "refreshAriaLabel": "重新整理技能",
+    "runButton": "執行",
+    "selectPrompt": "選取技能以檢視其 SKILL.md"
+  },
+  "stats": {
+    "heatmap": {
+      "dayTooltip_other": "{{date}} — {{count}} 則訊息"
+    },
+    "modelLegend": {
+      "empty": "此範圍內沒有模型使用紀錄。",
+      "tokenBreakdown": "{{input}} 輸入 · {{output}} 輸出 · {{cache}} 快取"
+    },
+    "overview": {
+      "activeDaysLabel": "活躍天數",
+      "currentStreakLabel": "目前連續",
+      "favoriteModelLabel": "常用模型",
+      "longestStreakLabel": "最長連續",
+      "messagesLabel": "訊息數",
+      "peakHourLabel": "尖峰時段",
+      "sessionsLabel": "工作階段數",
+      "streakDays_other": "{{count}} 天",
+      "totalTokensLabel": "總 Token 數"
+    },
+    "ranges": {
+      "oneYear": "1年",
+      "sevenDays": "7天",
+      "sixMonths": "6個月",
+      "thirtyDays": "30天",
+      "threeMonths": "3個月"
+    },
+    "tabs": {
+      "models": "模型",
+      "overview": "總覽"
+    },
+    "tokenChart": {
+      "barTooltip": "{{label}} — {{tokens}} 個 Token",
+      "empty": "此範圍內沒有 Token 使用紀錄。"
+    }
+  },
+  "status": {
+    "agentSection": {
+      "title": "{{agent}} 代理"
+    },
+    "compactButton": {
+      "compact": "壓縮內容",
+      "compacting": "正在壓縮…",
+      "title": "摘要並壓縮對話以釋出內容空間"
+    },
+    "contextSection": {
+      "title": "內容用量"
+    },
+    "errorCopied": "已複製",
+    "errorCopy": "複製",
+    "extensionsSection": {
+      "title": "擴充功能"
+    },
+    "header": {
+      "title": "系統狀態"
+    },
+    "mcpSection": {
+      "title": "MCP 伺服器"
+    },
+    "noExtensionsOrSkills": "未載入任何擴充功能或技能",
+    "noMcpServers": "尚未設定 MCP 伺服器",
+    "pidLabel": "（PID：{{pid}}）",
+    "processStatus": {
+      "error": "錯誤",
+      "running": "執行中",
+      "starting": "啟動中",
+      "stopped": "已停止"
+    },
+    "promptTemplatesSection": {
+      "title": "提示範本"
+    },
+    "row": {
+      "cost": "成本",
+      "error": "錯誤",
+      "messages": "訊息",
+      "model": "模型",
+      "name": "名稱",
+      "path": "路徑",
+      "provider": "供應商",
+      "session": "工作階段",
+      "status": "狀態",
+      "tokens": "Token",
+      "usage": "用量",
+      "window": "視窗"
+    },
+    "scope": {
+      "cli": "CLI",
+      "global": "全域",
+      "package": "套件",
+      "project": "專案"
+    },
+    "skillCommandsSection": {
+      "title": "技能命令"
+    },
+    "trigger": {
+      "title": "系統狀態"
+    },
+    "usage": {
+      "accountNumber": "帳號 {{number}}",
+      "accountsWithoutUsage_other": "{{count}} 個帳號沒有用量資料",
+      "capacity_other": "已使用 {{used}} / {{count}} 個帳號",
+      "disabled": "已停用。請重新登入以恢復。",
+      "disabledSince": "已於 {{time}} 停用。請重新登入以恢復。",
+      "fetched": "擷取時間：{{time}}",
+      "noAccounts": "沒有已登入的帳號回報用量",
+      "noLimits": "未回報任何限制",
+      "resetsExpire": "最快將於 {{duration}} 後到期",
+      "resetsIn": "{{duration}} 後重設",
+      "savedResets_other": "{{count}} 個已儲存的重設",
+      "unknownAmount": "未知",
+      "usableNow_other": "目前有 {{count}} 個可用"
+    },
+    "usageSection": {
+      "title": "用量限制"
+    },
+    "workspaceSection": {
+      "title": "工作區"
+    }
+  },
+  "statusBar": {
+    "compact": "壓縮",
+    "compactContextTitle": "壓縮內容 — 摘要對話以釋出空間",
+    "compacting": "正在壓縮…",
+    "contextUsage": "內容：{{tokens}} / {{contextWindow}} 個 Token",
+    "followUpQueued_other": "已排入 {{count}} 則後續訊息",
+    "gitBranch": "Git 分支：{{branch}}",
+    "hideTerminal": "隱藏終端機",
+    "openWorkflowRuns": "開啟工作流程執行記錄",
+    "piError": "{{agent}} 錯誤",
+    "piRunning": "{{agent}} 執行中（PID：{{pid}}）",
+    "piStarting": "{{agent}} 啟動中",
+    "piStopped": "{{agent}} 已停止",
+    "showTerminal": "顯示終端機",
+    "steerQueued_other": "已排入 {{count}} 則引導訊息",
+    "streaming": "串流中",
+    "waitingOnPromptElsewhere": "{{agent}} 正在另一個工作區等待提示；請切換至該工作區以回應",
+    "workflowCount_other": "{{count}} 個工作流程",
+    "workflowsFallback": "工作流程"
+  },
+  "store": {
+    "confirm": {
+      "changeAnywayLabel": "仍要變更",
+      "changeFolderMessage": "Pi 尚未完成此工作階段中的回應。變更專案資料夾會重新啟動 Pi，因而使其停止：Pi 已寫入工作階段的內容會保留，但回應的其餘部分（包括仍在執行中的工具呼叫）將會被捨棄。",
+      "cloneAnywayLabel": "仍要複製",
+      "cloneMessage": "Pi 在此工作階段尚未完成回應。複製此分支會停止它：Pi 已寫入工作階段的內容會保留，但回應的其餘部分——包括仍在執行的工具呼叫——會被捨棄。",
+      "closeInPlaceLinkedTaskMessage": "關閉「{{name}}」？你的儲存庫及其檔案不會變更。",
+      "closeIsolatedLinkedTaskMessage": "關閉「{{name}}」？此任務的乾淨工作樹會被移除；有未提交變更的工作樹會保留在磁碟上。分支會保留。",
+      "closeManagedWorktreeMessage": "關閉「{{name}}」？乾淨的工作樹會被移除；有未提交變更的分頁會保留在磁碟上。",
+      "closeSessionTabMessage": "Pi 仍在此工作階段中工作。關閉分頁會停止其執行階段；已儲存的訊息仍可從「工作階段」取得。",
+      "closeSessionTabTitle": "關閉工作階段分頁？",
+      "closeTabLabel": "關閉分頁",
+      "closeUnmanagedWorktreeMessage": "關閉「{{name}}」？此現有工作樹及其檔案會保留在磁碟上。",
+      "forkAnywayLabel": "仍要建立分支",
+      "forkMessage": "Pi 在此工作階段尚未完成回應。為此工作階段建立分支會停止它：Pi 已寫入工作階段的內容會保留，但回應的其餘部分——包括仍在執行的工具呼叫——會被捨棄。",
+      "keepInSidebarHint": "「保留在側邊欄」只會關閉分頁：「{{name}}」會留在側邊欄，其 {{agent}} 會繼續執行。在側邊欄中點選它即可再次開啟分頁。",
+      "keepInSidebarLabel": "保留在側邊欄",
+      "keepUntrustedLabel": "維持不信任",
+      "keepWorkingLabel": "繼續工作",
+      "newMessage": "Pi 在此工作階段尚未完成回應。開始新的工作階段會停止它：Pi 已寫入工作階段的內容會保留，但回應的其餘部分——包括仍在執行的工具呼叫——會被捨棄。",
+      "okLabel": "確定",
+      "permissionModeMessage": "Pi 在此工作階段尚未完成回應。變更權限模式會重新啟動 Pi，這會停止它：Pi 已寫入工作階段的內容會保留，但回應的其餘部分——包括仍在執行的工具呼叫——會被捨棄。",
+      "removeWorkspaceMessage": "從側邊欄移除「{{name}}」？其 {{agent}} 程序會停止；磁碟上的檔案不會被更動。",
+      "removeWorkspaceTitle": "移除工作區",
+      "startAnywayLabel": "仍要開始",
+      "stillWorkingTitle": "Pi 仍在工作",
+      "switchAnywayLabel": "仍要切換",
+      "switchMessage": "Pi 在此工作階段尚未完成回應。開啟其他工作階段會停止它：Pi 已寫入工作階段的內容會保留，但回應的其餘部分——包括仍在執行的工具呼叫——會被捨棄。",
+      "trustWorkspaceMessage": "此工作區定義了權限規則（.pi-desktop/permission-rules.json），其中的允許規則可讓 Pi 略過確認提示。在你信任此工作區之前，這些規則會被忽略；其拒絕規則一律適用。僅信任來自你可信任來源的工作區。",
+      "trustWorkspaceTitle": "信任此工作區？",
+      "workspaceMessage": "Pi 在此工作階段尚未完成回應。切換後它會繼續工作：回應會儲存到工作階段，並在你回來時還原；你離開期間 Pi 提出的任何提示都會被保留，並在你返回時顯示。",
+      "workspaceRulesNoticeMessage": "此工作區定義了自身的權限規則（.pi-desktop/permission-rules.json）。其拒絕規則會在你於此工作期間限制 Pi；其他情況下則套用你的全域規則。",
+      "workspaceRulesNoticeTitle": "工作區權限規則"
+    },
+    "messages": {
+      "addRepositoryError": "無法新增儲存庫：{{detail}}",
+      "arbiterFailed": "仲裁者失敗：{{detail}}",
+      "archiveError": "封存錯誤：{{detail}}",
+      "cannotActivateSession": "無法啟用工作階段",
+      "cannotCreateSession": "無法建立工作階段",
+      "changeFolderError": "變更資料夾錯誤：{{detail}}",
+      "cloneError": "無法複製工作階段：{{detail}}",
+      "closeSessionError": "關閉工作階段錯誤：{{detail}}",
+      "compactingContext": "正在精簡上下文（{{reason}}）...",
+      "compactionAborted": "上下文精簡已中止。",
+      "contextCompacted": "上下文已精簡。",
+      "councilFailed": "評議會失敗：{{detail}}",
+      "councilNoQuorum": "沒有任何顧問產出計畫（全部逾時或發生錯誤）。評議會已中止。",
+      "councilOpenElsewhere": "另一個聊天中已有進行中的評議會。請先在該處核准或取消。",
+      "createWorkspaceError": "建立工作區錯誤：{{detail}}",
+      "defaultTaskLabel": "任務",
+      "deleteError": "刪除錯誤：{{detail}}",
+      "editedSessionName": "{{title}}（已編輯）",
+      "editResendError": "無法編輯並重新傳送訊息：{{detail}}",
+      "error": "錯誤：{{detail}}",
+      "followUpError": "後續追問錯誤：{{detail}}",
+      "forkError": "無法為工作階段建立分支：{{detail}}",
+      "imageFallbackName": "圖片 {{index}}",
+      "installedPackage": "已安裝 {{spec}}。請重新啟動 Pi 以載入。",
+      "installFailed": "安裝失敗",
+      "messageNotInSession": "已儲存的工作階段不包含此訊息。",
+      "modelError": "模型錯誤：{{detail}}",
+      "modelsFileNotLoaded": "模型檔案尚未載入。請再試一次。",
+      "newIsolatedTabError": "新增隔離分頁錯誤：{{detail}}",
+      "newSessionError": "新增工作階段錯誤：{{detail}}",
+      "notAFolder": "無法作為專案開啟——這不是資料夾：{{path}}",
+      "notGitRepository": "此專案不是 Git 儲存庫。請使用「新增工作階段」開始其他對話，或開啟 Git 專案以使用隔離分頁。",
+      "openFolderError": "開啟資料夾錯誤：{{detail}}",
+      "pinError": "釘選錯誤：{{detail}}",
+      "removedPackage": "已移除 {{spec}}",
+      "removePackageFailed": "移除失敗",
+      "removeWorkspaceError": "移除工作區錯誤：{{detail}}",
+      "retrying": "正在重試（第 {{attempt}}/{{maxAttempts}} 次）：{{detail}}",
+      "reusedWorktree": "找到相關的現有 Git 工作樹，並在該處繼續任務。",
+      "steerError": "引導錯誤：{{detail}}",
+      "switchSessionError": "切換工作階段錯誤：{{detail}}",
+      "switchWorkspaceError": "切換工作區錯誤：{{detail}}",
+      "tabClosedWorktreePreserved": "分頁已關閉，但其未提交的工作樹已保留於 {{path}}",
+      "tabFromLastCommit": "此分頁從最後一次提交開始。未提交的檔案會留在來源分頁中。",
+      "taskLaunchError": "啟動任務錯誤：{{detail}}",
+      "truncatedHistory_other": "為提升效能，僅顯示最新 {{count}} 則訊息（共 {{total}} 則）。較早的回合仍保留在工作階段檔案中。",
+      "unarchiveError": "取消封存錯誤：{{detail}}",
+      "unknownError": "未知錯誤",
+      "unpinError": "取消釘選錯誤：{{detail}}",
+      "updatedAllPackages": "已更新套件。請重新啟動 Pi 以載入。",
+      "updatedPackage": "已更新 {{spec}}。請重新啟動 Pi 以載入。",
+      "updatePackageFailed": "更新失敗",
+      "writeFailed": "寫入失敗"
+    },
+    "promptsWaiting_other": "有 {{count}} 個等候中的 Pi 提示"
+  },
+  "taskLauncher": {
+    "closeAriaLabel": "關閉任務啟動器",
+    "footerNote": "任務會在新的工作階段中執行，並在你切換離開時於背景繼續。現有相符的 PR/任務工作樹會被重複使用。Ctrl/Cmd+Enter 可啟動任務。",
+    "isolatedWorktree": {
+      "description": "會重複使用相符的本機 PR/任務工作樹；否則建立一個新的。來源專案會保持不變。",
+      "label": "使用隔離的 Git 工作樹"
+    },
+    "openProjectFirst": "請先開啟專案",
+    "starting": "正在啟動…",
+    "startTask": "開始任務",
+    "subtitle": "開始全新的 {{agent}} 工作階段，並立即傳送任務。",
+    "task": "任務",
+    "taskPlaceholder": "修正失敗的測試、說明根本原因，並準備變更以供審查…"
+  },
+  "terminal": {
+    "clearAriaLabel": "清除終端機",
+    "clearTitle": "清除",
+    "hideTitle": "隱藏終端機（Shell 會繼續執行）",
+    "maximizeLabel": "最大化終端機",
+    "restartHint": "按任意鍵以啟動新的 Shell",
+    "restoreLabel": "還原終端機",
+    "tabs": {
+      "editor": "編輯器",
+      "shell": "終端機"
+    },
+    "title": "終端機"
+  },
+  "themes": {
+    "builtin": {
+      "breeze-claudius": "Breeze Claudius",
+      "breeze-dark": "Breeze 深色",
+      "breeze-light": "Breeze 淺色",
+      "dark": "深色",
+      "gruvbox": "Gruvbox",
+      "light": "淺色",
+      "nord": "Nord"
+    },
+    "editor": {
+      "advancedSummary": "進階",
+      "authorLabel": "作者（選填）",
+      "authorPlaceholder": "顯示於主題庫",
+      "copySuffix": "{{name}} 複本",
+      "createTitle": "建立主題",
+      "descriptionLabel": "描述（選填）",
+      "descriptionPlaceholder": "用一兩句話說明這個主題",
+      "editTitle": "編輯主題",
+      "kindLabel": "類型",
+      "nameLabel": "名稱",
+      "renameCleanupWarning": "主題已儲存為「{{name}}」，但舊版本無法移除，可能仍會出現在清單中。",
+      "resetToDerivedTitle": "重設為衍生值",
+      "savingLabel": "儲存中…",
+      "seedLabels": {
+        "accent": "強調色",
+        "app": "應用程式背景",
+        "error": "錯誤",
+        "success": "成功",
+        "surface": "表面",
+        "text": "文字",
+        "warning": "警告"
+      },
+      "syntaxColorsSummary": "語法顏色"
+    },
+    "gallery": {
+      "authorScreenshotLabel": "作者截圖",
+      "backAriaLabel": "返回所有主題",
+      "detailSubtitle": "使用主題實際顏色的即時預覽",
+      "empty": "尚無可用主題。",
+      "installingLabel": "安裝中…",
+      "loadError": "無法載入主題庫：{{error}}",
+      "loading": "載入主題中…",
+      "screenshotAlt": "{{name}} 的截圖",
+      "screenshotError": "無法載入截圖。",
+      "screenshotLoading": "載入截圖中…",
+      "showMore_other": "顯示更多（{{count}}）",
+      "subtitle": "來自 pi-desktop-themes 主題庫 — 點選主題查看詳細資訊",
+      "title": "社群主題",
+      "viewDetailsAria": "檢視 {{name}} 詳細資訊"
+    },
+    "kind": {
+      "dark": "深色",
+      "light": "淺色"
+    }
+  },
+  "thinking": {
+    "effort": "思考投入程度",
+    "effortWithLevel": "思考投入程度：{{level}}"
+  },
+  "time": {
+    "justNow": "剛剛"
+  },
+  "timeline": {
+    "agentFinished": "代理程式已完成",
+    "agentStarted": "代理程式開始處理",
+    "assistantResponseComplete": "助理回應完成",
+    "assistantResponseFailed": "助理回應失敗",
+    "branchesHeading": "分支",
+    "clearButton": "清除",
+    "cloneBranchButton": "複製分支",
+    "cloneBranchTitle": "將目前分支複製到新工作階段",
+    "compactionComplete": "壓縮完成",
+    "compactionStarted": "壓縮開始",
+    "emptyHint": "代理程式事件會即時顯示於此",
+    "emptyTitle": "尚無活動",
+    "externalPromptReceived": "已收到外部提示",
+    "forkButton": "衍生",
+    "forkFromTitle": "從此訊息衍生新工作階段",
+    "heading": "代理程式時間軸",
+    "noForkMessages": "沒有較早的訊息可供衍生。",
+    "retryAttempt": "重試第 {{attempt}} 次",
+    "retryComplete": "重試完成",
+    "sessionTreeHeading": "工作階段樹狀結構",
+    "tool": "工具：{{tool}}"
+  },
+  "tools": {
+    "edit": {
+      "done": "已編輯 {{target}}",
+      "doneWithoutTarget": "已編輯檔案",
+      "label": "編輯檔案",
+      "summaryFirst_other": "已編輯 {{count}} 個檔案",
+      "summaryNext_other": "已編輯 {{count}} 個檔案"
+    },
+    "fetch": {
+      "done": "已擷取 {{target}}",
+      "doneWithoutTarget": "已擷取 URL",
+      "label": "擷取 URL",
+      "summaryFirst_other": "已擷取 {{count}} 個 URL",
+      "summaryNext_other": "已擷取 {{count}} 個 URL"
+    },
+    "list": {
+      "done": "已列出 {{target}}",
+      "doneWithoutTarget": "已列出位置",
+      "label": "列出檔案",
+      "summaryFirst_other": "已列出 {{count}} 個位置",
+      "summaryNext_other": "已列出 {{count}} 個位置"
+    },
+    "other": {
+      "summaryFirst_other": "已執行 {{count}} 個工具",
+      "summaryNext_other": "已執行 {{count}} 個工具"
+    },
+    "read": {
+      "done": "已讀取 {{target}}",
+      "doneWithoutTarget": "已讀取檔案",
+      "label": "讀取檔案",
+      "summaryFirst_other": "已讀取 {{count}} 個檔案",
+      "summaryNext_other": "已讀取 {{count}} 個檔案"
+    },
+    "run": {
+      "doneWithoutTarget": "已執行命令",
+      "label": "執行命令",
+      "summaryFirst_other": "已執行 {{count}} 個命令",
+      "summaryNext_other": "已執行 {{count}} 個命令"
+    },
+    "search": {
+      "done": "已搜尋 {{target}}",
+      "doneWithoutTarget": "已搜尋查詢",
+      "label": "搜尋",
+      "summaryFirst_other": "已搜尋 {{count}} 個查詢",
+      "summaryNext_other": "已搜尋 {{count}} 個查詢"
+    },
+    "summarySeparator": ", ",
+    "write": {
+      "done": "已建立 {{target}}",
+      "doneWithoutTarget": "已建立檔案",
+      "label": "寫入檔案",
+      "summaryFirst_other": "已建立 {{count}} 個檔案",
+      "summaryNext_other": "已建立 {{count}} 個檔案"
+    }
+  },
+  "tray": {
+    "appearance": "外觀",
+    "appearanceDark": "深色",
+    "appearanceLight": "淺色",
+    "language": "語言",
+    "show": "顯示 Pi Desktop",
+    "stillRunningBody": "視窗已隱藏至系統匣。按一下匣圖示即可重新開啟，或使用「結束」來退出。",
+    "stillRunningTitle": "Pi Desktop 仍在執行",
+    "unavailableBody": "此桌面環境沒有系統匣，因此 Pi Desktop 會正常關閉，而不是最小化至系統匣。",
+    "unavailableTitle": "系統匣無法使用"
+  },
+  "voice": {
+    "models": {
+      "moonshine-base": {
+        "name": "Moonshine Base",
+        "note": "輕巧快速的英文聽寫模型。在大小與準確度之間取得良好平衡。"
+      },
+      "moonshine-tiny": {
+        "name": "Moonshine Tiny",
+        "note": "最小的英文模型。在效能較差的電腦上速度最快。"
+      },
+      "parakeet-v2": {
+        "name": "Parakeet V2",
+        "note": "英文辨識非常準確。下載檔案較大。"
+      },
+      "parakeet-v3": {
+        "name": "Parakeet V3",
+        "note": "最準確。支援 25 種語言並可自動偵測。下載檔案較大。"
+      },
+      "whisper-base": {
+        "name": "Whisper Base",
+        "note": "涵蓋多種語言的輕巧模型。"
+      },
+      "whisper-small": {
+        "name": "Whisper Small",
+        "note": "在多種語言中更為準確。下載檔案較大。"
+      }
+    }
+  },
+  "workflows": {
+    "agentGrid": {
+      "noTranscriptCaptured": "未擷取逐字稿",
+      "openTranscript": "開啟逐字稿"
+    },
+    "card": {
+      "activeCount_other": "· {{count}} 個進行中",
+      "agentsProgress": "{{done}}/{{total}} 個代理程式"
+    },
+    "control": {
+      "abortAriaLabel": "中止執行",
+      "abortButtonLabel": "中止",
+      "dispatchFailed": "無法傳送控制命令至 {{agent}}。",
+      "extensionMissing": "此工作區的 {{agent}} 處理程序未載入 workflows 擴充功能。",
+      "notPermittedResume": "此執行目前狀態無法繼續。",
+      "notPermittedStop": "此執行目前狀態已無法中止。",
+      "notRunning": "此工作區的 {{agent}} 未在執行中，因此無法從這裡控制執行。",
+      "pausedFallback": "已暫停",
+      "resumeAriaLabel": "繼續執行",
+      "resumeButtonLabel": "繼續",
+      "resumeRequested": "已要求繼續 — 正在其工作區重新啟動執行…",
+      "resumeTitle": "在其工作區繼續工作流程",
+      "stopRequested": "已要求中止 — 正在其工作區停止執行…",
+      "stopTitle": "在其工作區停止工作流程",
+      "timeout": "{{agent}} 未回應。執行狀態可能已變更 — 重新整理以查看最新狀態。",
+      "unavailable": "此工作區目前無法使用工作流程控制。",
+      "unreachable": "無法連線至此工作區的工作流程控制路徑。"
+    },
+    "detail": {
+      "backAriaLabel": "所有工作流程執行",
+      "refreshAriaLabel": "重新整理執行",
+      "statAgents": "代理程式",
+      "statCostTime": "成本/時間",
+      "statTokens": "Token",
+      "stepsHeading": "步驟"
+    },
+    "panel": {
+      "activeCount_other": "{{count}} 個進行中",
+      "closeAriaLabel": "關閉工作流程執行",
+      "loading": "載入工作流程中…",
+      "maximizeAriaLabel": "最大化工作流程導覽器",
+      "noRunsForProject": "此專案尚無執行紀錄",
+      "noRunsForSession": "此工作階段尚無執行紀錄",
+      "noRunsProjectDetail": "{{name}} 尚無工作流程執行紀錄。其他專案的執行會顯示在全域清單中。",
+      "noRunsSessionDetail": "此工作階段尚無工作流程執行紀錄。較舊工作階段的執行會顯示在全域清單中。",
+      "noRunsYet": "尚無執行紀錄",
+      "recordedCount_other": "已記錄 {{count}} 筆",
+      "refreshAriaLabel": "重新整理工作流程執行",
+      "restoreAriaLabel": "還原工作流程導覽器",
+      "runCommandHint": "在聊天中執行 <cmd>/workflows run …</cmd>。",
+      "stepTranscriptTitle": "步驟逐字稿",
+      "thisProjectFallback": "此專案",
+      "workflowDetailTitle": "工作流程詳細資料"
+    },
+    "phaseStepper": {
+      "agentsProgress": "{{done}}/{{total}} 個代理"
+    },
+    "result": {
+      "characterCount_other": "{{count}} 個字元",
+      "detailCount_other": "{{count}} 項詳細資料",
+      "emptyObject": "工作流程傳回空物件。",
+      "emptyShape": "空",
+      "emptyValue": "空白",
+      "fieldCount_other": "{{count}} 個欄位",
+      "itemCount_other": "{{count}} 個項目",
+      "itemTitle": "項目 {{index}}",
+      "markdownReport": "Markdown 報告",
+      "moreItems_other": "+ 還有 {{count}} 個項目",
+      "nestedHidden": "已隱藏巢狀詳細資料",
+      "no": "否",
+      "noAdditionalDetails": "沒有其他詳細資料。",
+      "noDetails": "沒有詳細資料",
+      "noItems": "沒有項目",
+      "none": "無",
+      "outputLabel": "輸出",
+      "outputTitle": "工作流程輸出",
+      "sectionCount_other": "{{count}} 個區段",
+      "yes": "是"
+    },
+    "status": {
+      "aborted": "已停止"
+    },
+    "tabs": {
+      "logs": "日誌",
+      "overview": "概覽",
+      "results": "結果",
+      "script": "指令碼"
+    },
+    "transcript": {
+      "backAriaLabel": "返回執行",
+      "defaultPhaseLabel": "工作流程步驟",
+      "enableFullTranscriptsButton": "為日後的執行啟用完整逐字稿",
+      "historyNotice": "目前顯示工作流程擷取的歷程。日後的執行可保留所有原始 {{agent}} 訊息與工具結果。",
+      "noTranscriptMessage": "此步驟沒有保存逐字稿。",
+      "persistenceEnabled": "已全域啟用。請在下一次執行工作流程前重新載入 {{agent}}。",
+      "settingsUpdateFailed": "無法更新工作流程設定。",
+      "sourceCapturedHistory": "擷取的工作流程歷程",
+      "sourceFullSession": "完整工作階段逐字稿",
+      "sourceNone": "沒有逐字稿",
+      "stepPromptLabel": "步驟提示詞",
+      "stepResultLabel": "步驟結果",
+      "subtitle": "{{phase}} · {{source}}"
+    }
+  },
+  "workspaceTabs": {
+    "closeSessionTab": "關閉工作階段分頁",
+    "closeTabAriaLabel": "關閉 {{name}}",
+    "closeTools": "關閉工具",
+    "newIsolatedTabAriaLabel": "新增隔離的 Git 分頁",
+    "newIsolatedTabTitle": "新增隔離的 Git 分頁（需要 Git 專案）",
+    "newLinkedTaskAriaLabel": "新增連結任務",
+    "newLinkedTaskTitle": "新增跨多個儲存庫的連結任務",
+    "newSessionAriaLabel": "在此專案中新增工作階段",
+    "newSessionFallback": "新增工作階段",
+    "sessions": "工作階段",
+    "sessionTabTitleRenamable": "{{path}}\n\n按兩下即可重新命名 · 按一下右鍵以執行操作",
+    "tools": "工具"
+  }
+}

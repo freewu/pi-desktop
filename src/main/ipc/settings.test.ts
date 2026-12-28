@@ -4,6 +4,7 @@ import { createRequire } from 'node:module'
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import type { WorkspaceManager } from '../workspace-manager'
+import type { AppSettings } from '../../shared/ipc-contracts'
 import { configureGuiDataDir } from '../app-data-paths'
 import { t } from '../../shared/i18n'
 import { makeTempDir } from '../../shared/temp-dir.test-helper'
@@ -122,4 +123,33 @@ test('a missing settings file is not a problem to report', async () => {
   await settingsModule.saveAppSettings({ hasSeenTrayHint: true })
 
   assert.deepEqual(notices, [])
+})
+
+test('a successful save notifies subscribers with normalized settings', async () => {
+  await freshDataDir()
+  const seen: AppSettings[] = []
+  const dispose = settingsModule.onSettingsSaved((updated) => seen.push(updated))
+  try {
+    await settingsModule.saveAppSettings({ language: 'ja', theme: 'dark' })
+    dispose()
+    await settingsModule.saveAppSettings({ language: 'es', theme: 'light' })
+  } finally {
+    dispose()
+  }
+  assert.equal(seen.length, 1)
+  assert.equal(seen[0].language, 'ja')
+  assert.equal(seen[0].theme, 'dark')
+})
+
+test('a save that fails does not notify subscribers', async () => {
+  const dir = await freshDataDir()
+  await writeFile(join(dir, SETTINGS_FILE_NAME), UNREADABLE_SETTINGS, 'utf-8')
+  const seen: AppSettings[] = []
+  const dispose = settingsModule.onSettingsSaved((updated) => seen.push(updated))
+  try {
+    await assert.rejects(settingsModule.saveAppSettings({ language: 'ja' }))
+  } finally {
+    dispose()
+  }
+  assert.deepEqual(seen, [])
 })

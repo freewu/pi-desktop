@@ -2,6 +2,8 @@ import { Tray, Menu, Notification, nativeImage, type BrowserWindow } from 'elect
 import { trayIsSupported, parseDbusBoolean } from './tray-decision'
 import { dbusSend, dbusNameHasOwner } from './dbus-probe'
 import { i18n, t } from '../shared/i18n'
+import type { TrayAppearanceMode } from '../shared/tray-preferences'
+import { buildTrayMenuTemplate, type TrayMenuState } from './tray-menu'
 
 // System-tray lifecycle for "minimize to tray on close" (Windows/Linux; macOS
 // is excluded — see tray-decision.ts). Owns the single Tray instance, the
@@ -26,6 +28,11 @@ interface TrayDeps {
   // Persist that the hint has now been shown (fire-and-forget).
   onHintShown: () => void
   toggleQuickChat?: () => void
+  // Current theme state for the Appearance submenu's check mark.
+  getMenuState: () => TrayMenuState
+  // Persist and apply a language or appearance choice from the tray menu.
+  selectLanguage: (code: string) => void | Promise<void>
+  selectAppearance: (mode: TrayAppearanceMode) => void | Promise<void>
 }
 
 let deps: TrayDeps | null = null
@@ -42,7 +49,7 @@ export function setupTray(injected: TrayDeps): void {
   deps = injected
   hintSeen = injected.hasSeenHint
   i18n.on('languageChanged', () => {
-    if (tray) applyTrayText(tray)
+    refreshTrayMenu()
   })
 }
 
@@ -56,19 +63,21 @@ function showWindow(): void {
 
 // Tooltip is the product name (not translated); the menu follows the language.
 function applyTrayText(target: Tray): void {
-  if (deps) target.setToolTip(deps.tooltip)
-  const items: Electron.MenuItemConstructorOptions[] = [
-    { label: t('tray.show'), click: () => showWindow() },
-  ]
-  const toggleQuickChat = deps?.toggleQuickChat
-  if (toggleQuickChat) {
-    items.push({ label: t('quickChat.title'), click: () => toggleQuickChat() })
-  }
-  items.push(
-    { type: 'separator' },
-    { label: t('app.quit'), click: () => deps?.quit() },
-  )
-  target.setContextMenu(Menu.buildFromTemplate(items))
+  if (!deps) return
+  const current = deps
+  target.setToolTip(current.tooltip)
+  target.setContextMenu(Menu.buildFromTemplate(buildTrayMenuTemplate(current.getMenuState(), {
+    show: () => showWindow(),
+    ...(current.toggleQuickChat ? { toggleQuickChat: current.toggleQuickChat } : {}),
+    quit: () => current.quit(),
+    selectLanguage: (code) => { void current.selectLanguage(code) },
+    selectAppearance: (mode) => { void current.selectAppearance(mode) },
+  })))
+}
+
+/** Rebuild the tray context menu (language, theme, or OS appearance changed). */
+export function refreshTrayMenu(): void {
+  if (tray) applyTrayText(tray)
 }
 
 /** Create the tray icon. Returns whether it was created (false on failure). */

@@ -246,6 +246,8 @@ export const IPC_CHANNELS = {
   EVENT_KEEP_AWAKE_STATUS: 'event:keep-awake-status',
   EVENT_SESSION_RUNTIME: 'event:session-runtime',
   EVENT_UNREAD_SESSIONS: 'event:unread-sessions',
+  /** Settings were saved and should be re-read by every app window. */
+  EVENT_SETTINGS_CHANGED: 'event:settings-changed',
   /** A model/thinking switch changed a runtime's engine state; views bound to it refresh. */
   EVENT_RUNTIME_STATE_CHANGED: 'event:runtime-state-changed',
   EVENT_ACTIVATE_WORKSPACE: 'event:activate-workspace',
