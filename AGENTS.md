@@ -50,7 +50,7 @@ The project is in **alpha**. APIs, IPC contracts, on-disk config formats, and pa
 
 ## Project structure
 
-Modules have colocated `*.test.ts` files, and `resources/` has tests too. CI runs `npx tsx --test $(find src resources -name '*.test.ts')`.
+Modules have colocated `*.test.ts` files, and `resources/` has tests too. CI runs `npx tsx --test $(find src resources -name '*.test.ts')`; `just test` (or `npm test`) runs the same set cross-platform.
 
 ```
 src/
@@ -676,16 +676,45 @@ GitHub Actions (`.github/workflows/build.yml`) builds each OS on its own runner.
 
 ## Development
 
+The repository is managed with [`just`](https://just.systems/); `just --list` shows every recipe. The `package.json` scripts remain available as fallbacks.
+
 ```bash
-npm install --ignore-scripts=false  # Install dependencies (runs the postinstall native rebuild)
-npm run dev           # Build and launch (reliable)
-npm run dev:hot       # Dev mode with hot reload (may have race condition)
-npm run build         # Build only
-npm run preview       # Launch built app
-npm run typecheck     # TypeScript project check
-npm run lint          # ESLint, semantic colors, i18n checks
-npm run package       # Create installer
+just install          # Install dependencies (runs the postinstall native rebuild; same as npm install --ignore-scripts=false)
+just dev              # Build and launch (reliable)
+just dev-hot          # Dev mode with hot reload (may have race condition)
+just dev-pseudo       # Dev mode with the pseudo-language for spotting untranslated text
+just build            # Build only
+just preview          # Launch built app
+just typecheck        # TypeScript project check
+just lint             # ESLint, semantic colors, i18n checks
+just test             # Unit tests (all src/ and resources/ *.test.ts; pass paths to narrow)
+just check            # typecheck + lint + test
+just package          # Create installer for the current platform
+just clean            # Remove out/ and release/
 ```
+
+## Git and release workflow
+
+### Every completed change
+
+- When development is complete, run the checks, then stage only the files belonging to the task, make a clear Conventional Commit, and push the current branch to `origin` (`git push origin <branch>`). Do not leave finished work uncommitted or unpushed.
+- Never force-push or rewrite pushed history unless the user explicitly asks.
+
+### Version bump and release
+
+When the user asks to change the version:
+
+1. Update the version everywhere it is recorded: `package.json`, `package-lock.json` (the top-level `version` and `packages[""].version`), and `docs/index.html` (`softwareVersion`). Follow the version rules in Versioning below.
+2. Run `just check` and `just build`, then commit the version bump (for example `chore(release): v<version>`) and push the branch.
+3. Summarize everything developed for this version since the previous tag (for example `git log --oneline <previous-tag>..HEAD`) for the GitHub release notes.
+4. Create and push the tag matching the package version: `git tag v<version>` and `git push origin v<version>`. Pushing the `v*` tag triggers `.github/workflows/build.yml`.
+5. Publish the summarized notes as the GitHub prerelease for that tag: `gh release create v<version> --prerelease --title "v<version>" --notes-file <file>`. If the workflow already created the release, update it with `gh release edit v<version> --notes-file <file>` instead; the workflow preserves pre-created release notes.
+6. The workflow runs `verify` (lint and tests), then builds on Linux, Windows, and macOS in parallel and attaches the artifacts to the GitHub prerelease:
+   - Linux: AppImage
+   - Windows: NSIS installer (`-setup.exe`) + portable `.exe`
+   - macOS: dmg + zip (arm64)
+   Artifacts are named `Pi-Desktop-{version}-{os}-{arch}.{ext}` (the Windows installer adds `-setup`). Never run `npm publish`; Pi Desktop ships only as pre-built binaries.
+7. Confirm the GitHub Actions run succeeds and the release carries all three platforms' artifacts. If a build fails, fix it, commit and push the fix, then recreate and re-push the tag (or bump the version) and verify the new run.
 
 ## Pi integration
 
@@ -724,8 +753,9 @@ Before delivering a change:
 1. Read the relevant existing code first
 2. Reuse existing patterns and utilities
 3. Implement the full solution (no placeholders or partial work)
-4. Add or update tests (`npx tsx --test`)
+4. Add or update tests (`just test`)
 5. Remove dead code
 6. Ensure consistency (naming, API shape, structure)
-7. Run `npm run typecheck`, `npm run lint`, and `npm run build`
+7. Run `just check` and `just build`
 8. Update `MEMORY.md` when the work introduces decisions or known issues worth recording (it is a long-lived log, not a per-change requirement)
+9. Commit the finished change with a clear Conventional Commit and push the current branch to `origin` (see Git and release workflow)

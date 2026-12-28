@@ -302,6 +302,8 @@ npm run dev
 
 `--ignore-scripts=false` runs the install scripts that prepare Electron and the native modules, even if your npm configuration turns scripts off.
 
+With [just](https://just.systems/) installed, the repo's `justfile` wraps these and the other development commands: `just install` and `just dev` run the same steps, and `just --list` shows everything (build, typecheck, lint, tests, packaging, cleaning).
+
 ### Windows
 
 Windows needs extra steps because **node-pty** (the terminal backend) compiles a native module against Electron's ABI.

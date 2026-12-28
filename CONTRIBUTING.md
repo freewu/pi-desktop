@@ -15,7 +15,7 @@ At minimum, an agent's work must:
 - Reuse existing patterns and utilities instead of duplicating logic
 - Ship complete implementations (no placeholders, dead code, or deferred work)
 - Add or update the colocated `*.test.ts` tests for any changed module
-- Pass `npm run typecheck`, `npm run lint`, `npm run build`, and `npx tsx --test`
+- Pass `just typecheck`, `just lint`, `just build`, and `just test` (or the equivalent `npm` scripts)
 - Preserve the Electron security posture (see Electron security below)
 
 ## Contributor License Agreement
@@ -150,50 +150,54 @@ To add a language:
 2. Translate the values. Do not change keys, `{{placeholders}}`, `<tags>`, or the product names Pi Desktop, Pi, and OMP. If you are not sure of a value, leave it empty; the app shows English for it.
 3. Set `language.nativeName` to the language's own name, for example `Deutsch`.
 4. Add the file to `src/shared/i18n/resources.ts` (one import and one entry).
-5. Run `npm run lint` and the unit tests, then open a pull request. The CLA applies to translations.
+5. Run `just i18n-extract`, `just lint`, and `just test`, then open a pull request. The CLA applies to translations.
 
 To try a language, pick it in Settings > Appearance > Language.
 
-When you add interface text in code, use a key with `t()` and run `npx i18next-cli extract` to add the key to every language file. Then write the English text in `resources/locales/en/translation.json`.
+When you add interface text in code, use a key with `t()` and run `just i18n-extract` (or `npx i18next-cli extract`) to add the key to every language file. Then write the English text in `resources/locales/en/translation.json`.
 
 To find text that is not translated, start the app with the test language turned on:
 
 ```bash
-PI_DESKTOP_PSEUDO_LANGUAGE=1 npm run dev
+just dev-pseudo
 ```
 
 Pick the bracketed entry (`[Éñĝļîšĥ ~~~]`) in Settings > Appearance > Language and save. Every translated string then shows accented letters inside brackets and is longer than English. Plain English text on screen is not translated, unless it is data such as file names, model names, or chat content.
 
 ## Testing
 
+The repo uses [`just`](https://just.systems/) as its task runner; `just --list` lists all recipes. The `package.json` scripts still work too.
+
 Before submitting a pull request:
 
 1. Type check passes:
    ```bash
-   npm run typecheck
+   just typecheck
    ```
 
 2. Lint passes:
    ```bash
-   npm run lint
+   just lint
    ```
 
 3. Unit tests pass:
    ```bash
-   npx tsx --test
+   just test
    ```
 
 4. Build succeeds:
    ```bash
-   npm run build
+   just build
    ```
 
 5. App launches and works:
    ```bash
-   npm run dev
+   just dev
    ```
 
 6. No regressions in existing functionality
+
+`just check` runs steps 1-3 together. To run a single test file or a subset, pass paths, for example `just test src/main/foo.test.ts`.
 
 Process and file-watcher tests use real operating-system events. Wait for readiness signals instead of fixed startup sleeps, and avoid Linux-only programs or `ps` fields in POSIX fixtures. Fake-engine startup tests must not source the developer's interactive shell configuration: it changes the timing being tested.
 
