@@ -14,7 +14,7 @@ import { normalizeStoredSettings } from '../../shared/app-settings'
 import { applyLanguageSetting, getI18nEnvironment, isPseudoLanguageEnabled } from '../i18n'
 import { applyRunOnStartup, runOnStartupAvailable } from '../startup-launch'
 import { setOmpLaunchArgs } from '../omp-paths'
-import { setTrayEnabled } from '../tray-manager'
+import { setTrayMinimizeOnClose } from '../tray-manager'
 import { applyKeepAwakeMode } from '../keep-awake-service'
 import { readFile } from 'fs/promises'
 import { existsSync } from 'fs'
@@ -178,10 +178,10 @@ export function registerSettingsHandlers(ctx: IpcContext): void {
     if ('runOnStartup' in settings) {
       await applyRunOnStartup(Boolean((settings as Partial<AppSettings>).runOnStartup))
     }
-    // Reflect a "minimize to tray" change immediately: create/destroy the tray
-    // icon so the close behavior matches the new setting without a restart.
+    // Reflect a "minimize to tray" change immediately so the close behavior
+    // matches the new setting without a restart (the tray icon stays visible).
     if ('minimizeToTrayOnClose' in settings) {
-      setTrayEnabled(Boolean((settings as Partial<AppSettings>).minimizeToTrayOnClose))
+      setTrayMinimizeOnClose(Boolean((settings as Partial<AppSettings>).minimizeToTrayOnClose))
     }
     // Re-resolve the Pi binary so a corrected executable path or explicit engine
     // takes effect on the next runtime start without relying on filename sniffing.

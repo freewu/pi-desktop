@@ -5,12 +5,15 @@ import { i18n, t } from '../shared/i18n'
 import type { TrayAppearanceMode } from '../shared/tray-preferences'
 import { buildTrayMenuTemplate, type TrayMenuState } from './tray-menu'
 
-// System-tray lifecycle for "minimize to tray on close" (Windows/Linux; macOS
-// is excluded — see tray-decision.ts). Owns the single Tray instance, the
-// one-time "still running" hint, and — critically for cross-platform
-// robustness — a check of whether a usable tray actually exists this session.
-// Deps are injected once via setupTray so this module imports neither index.ts
-// nor ipc-handlers.ts (no cycles).
+// System-tray lifecycle (Windows/Linux; macOS is excluded — see
+// tray-decision.ts). The tray icon is shown whenever one can be created, so its
+// menu (language, appearance, Quick Chat) is always available; the
+// "minimize to tray on close" setting only controls whether closing the window
+// hides it instead of quitting. Owns the single Tray instance, the one-time
+// "still running" hint, and — critically for cross-platform robustness — a
+// check of whether a usable tray actually exists this session. Deps are
+// injected once via setupTray so this module imports neither index.ts nor
+// ipc-handlers.ts (no cycles).
 
 // D-Bus well-known name a StatusNotifierItem host claims when a system tray is
 // available (KDE, GNOME's AppIndicator extension, sni-qt, snixembed, etc.).
@@ -37,20 +40,23 @@ interface TrayDeps {
 
 let deps: TrayDeps | null = null
 let tray: Tray | null = null
-let enabled = false
+let minimizeToTrayOnClose = false
 // Whether a usable tray icon actually exists this session. Defaults false and
 // is only set true once confirmed, so the close handler never hides the window
 // to a tray that isn't really there.
 let trayAvailable = false
 let hintSeen = false
 let warnedNoTray = false
+let linuxHostProbe: Promise<boolean> | null = null
 
 export function setupTray(injected: TrayDeps): void {
   deps = injected
   hintSeen = injected.hasSeenHint
+  linuxHostProbe = null
   i18n.on('languageChanged', () => {
     refreshTrayMenu()
   })
+  ensureTray()
 }
 
 function showWindow(): void {
@@ -131,6 +137,38 @@ async function detectLinuxTrayHost(): Promise<boolean> {
   return parseDbusBoolean(hostReply ?? '') !== false
 }
 
+function probeLinuxTrayHost(): Promise<boolean> {
+  linuxHostProbe ??= detectLinuxTrayHost().then((ok) => {
+    trayAvailable = ok
+    return ok
+  })
+  return linuxHostProbe
+}
+
+/**
+ * Make sure the tray icon exists and update `trayAvailable`. On Linux the
+ * StatusNotifierItem probe is async; until it resolves `trayAvailable` stays
+ * false so a close during the probe cannot strand the window.
+ */
+function ensureTray(): boolean {
+  if (tray) return true
+  if (!createTray()) {
+    trayAvailable = false
+    if (minimizeToTrayOnClose) warnNoTrayOnce()
+    return false
+  }
+  if (process.platform !== 'linux') {
+    // Windows: the notification area is always present.
+    trayAvailable = true
+    return true
+  }
+  trayAvailable = false
+  void probeLinuxTrayHost().then((ok) => {
+    if (!ok && minimizeToTrayOnClose) warnNoTrayOnce()
+  })
+  return true
+}
+
 /** Warn once (best-effort) when the feature is on but no tray is available. */
 function warnNoTrayOnce(): void {
   if (warnedNoTray) return
@@ -147,55 +185,40 @@ function warnNoTrayOnce(): void {
   }
 }
 
-/** Fully release the tray icon (on quit, or when the feature is turned off). */
+/** Fully release the tray icon (on quit). */
 export function destroyTray(): void {
   if (tray) {
     tray.destroy()
     tray = null
   }
+  trayAvailable = false
 }
 
 /**
- * Turn the feature on/off. Creates/destroys the icon, determines whether the
- * tray is actually usable, and records the flags read by the window `close`
- * handler. Turning it off while the window is hidden re-shows the window so the
- * user is never stranded with no window and no icon.
+ * Record the user's "minimize to tray on close" setting. The tray icon itself
+ * stays visible either way; this only decides whether a window close hides the
+ * window into it. Turning it on also confirms a usable tray exists and warns
+ * once when none does, so the user is not left with a close that just quits.
  */
-export function setTrayEnabled(next: boolean): void {
-  enabled = next
-  if (!next) {
-    const hadTray = tray !== null
-    destroyTray()
-    trayAvailable = false
-    if (hadTray) showWindow()
-    return
-  }
+export function setTrayMinimizeOnClose(next: boolean): void {
+  minimizeToTrayOnClose = next
+  if (!next) return
 
-  const created = createTray()
-  if (!created) {
+  if (!ensureTray()) {
     trayAvailable = false
     warnNoTrayOnce()
     return
   }
-
-  if (process.platform !== 'linux') {
-    // Windows: the notification area is always present.
-    trayAvailable = true
-    return
+  if (process.platform === 'linux') {
+    void probeLinuxTrayHost().then((ok) => {
+      if (!ok && minimizeToTrayOnClose) warnNoTrayOnce()
+    })
   }
-
-  // Linux: the icon only truly appears if a StatusNotifierItem host exists.
-  // Stay false until confirmed so a close during the probe won't strand us.
-  trayAvailable = false
-  void detectLinuxTrayHost().then((ok) => {
-    trayAvailable = ok
-    if (!ok) warnNoTrayOnce()
-  })
 }
 
-/** Current setting value, for the close-decision helper. */
-export function isTrayEnabled(): boolean {
-  return enabled
+/** Current "minimize to tray on close" setting, for the close-decision helper. */
+export function isTrayMinimizeOnClose(): boolean {
+  return minimizeToTrayOnClose
 }
 
 /** Whether a usable tray icon actually exists this session. */

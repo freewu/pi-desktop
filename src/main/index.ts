@@ -25,7 +25,7 @@ import {
   migrateLegacyGuiData,
   usesOwnInstanceLock,
 } from './app-data-paths'
-import { setupTray, setTrayEnabled, isTrayEnabled, isTrayAvailable, destroyTray, notifyFirstHide, refreshTrayMenu } from './tray-manager'
+import { setupTray, setTrayMinimizeOnClose, isTrayMinimizeOnClose, isTrayAvailable, destroyTray, notifyFirstHide, refreshTrayMenu } from './tray-manager'
 import { shouldHideToTray } from './tray-decision'
 import { applyKeepAwakeMode } from './keep-awake-service'
 import { readWindowHints, windowTitle } from './window-hints'
@@ -366,7 +366,7 @@ function createMainWindow(): BrowserWindow {
   // window and keeps the app running instead of quitting. A real quit sets
   // `isQuitting` first (see before-quit), so this only intercepts user closes.
   window.on('close', (event) => {
-    if (shouldHideToTray({ isQuitting, enabled: isTrayEnabled(), platform: process.platform, trayAvailable: isTrayAvailable() })) {
+    if (shouldHideToTray({ isQuitting, enabled: isTrayMinimizeOnClose(), platform: process.platform, trayAvailable: isTrayAvailable() })) {
       event.preventDefault()
       window.hide()
       notifyFirstHide()
@@ -731,8 +731,9 @@ app.whenReady().then(async () => {
     }
   }
 
-  // System tray: inject deps once, then enable it if the setting is on. The
-  // one-time "still running" hint reads/persists via app settings.
+  // System tray: inject deps once; setupTray shows the icon on Windows/Linux
+  // so its menu is always available. The one-time "still running" hint
+  // reads/persists via app settings.
   setupTray({
     getWindow: () => mainWindow,
     quit: () => app.quit(),
@@ -751,7 +752,7 @@ app.whenReady().then(async () => {
     selectLanguage: (code) => updateTrayPreference({ language: code }),
     selectAppearance: (mode) => updateTrayPreference({ theme: mode }),
   })
-  setTrayEnabled(settings.minimizeToTrayOnClose)
+  setTrayMinimizeOnClose(settings.minimizeToTrayOnClose)
   void applyKeepAwakeMode(settings.keepAwakeMode).catch((err) => {
     appLog.error('power', 'Failed to apply the keep-awake setting', err)
   })
