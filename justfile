@@ -1,6 +1,10 @@
 # Pi Desktop task runner.
 # Run `just` to list recipes.
 
+# Use cmd.exe on Windows. Without this, just may find a WSL/MSYS bash and
+# fail to resolve Windows npm paths.
+set windows-shell := ["cmd.exe", "/d", "/c"]
+
 default:
     @just --list --unsorted
 
